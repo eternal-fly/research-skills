@@ -1,0 +1,35 @@
+{
+  "version": "1.3.1",
+  "date": "2026-12-01",
+  "base_tag": "v1.3.0",
+  "base_commit": "23710dcf478fd107214e3fefd3b397a870e28c8c",
+  "fresh_figure_checks": {
+    "plot_runtime": "Matplotlib 3.8.0, NumPy 1.26.4, Agg and PDF outputs",
+    "original_defect": "The v1.3.0 gallery title helper and Floquet readout hid the upper and right spines. The technical guide allowed exterior keys without an interior-fit condition.",
+    "rectangular_quantitative_panels": 31,
+    "four_vector_edges_per_panel_in_exported_pdfs": true,
+    "series_legends": {"inside": 9, "outside": 1},
+    "outside_example": "The two-entry Floquet readout key fits in the left margin. The interior search at single-column size found no clear rectangle for the full key.",
+    "visual_review": "Rendered the gallery data pages, the Floquet readout, and the quantitative style and mechanism examples. Inspected the exported pages for frame continuity, legend clearance and readable placement. Checked text bounds and data-frame edges directly in the PDFs.",
+    "data_comparison": "Compared the plotted arrays from the two versions for all four data pages of the gallery and both Floquet readout curves. The data matched exactly. The inset has extra horizontal clearance for its endpoint markers.",
+    "gallery_sha256": "58ca9db89c98d84c7743c83a13effd1368d70e9bfa89d0e54980703610516b89",
+    "layout_regression_tests_passed": 6,
+    "regression_file": "tests/test_plot_layout.py"
+  },
+  "release_integration": {
+    "scope": "Executed against the release source and independently extracted installation candidate on December 1.",
+    "source_skill_tests_passed": 44,
+    "extracted_skill_tests_passed": 44,
+    "layout_tests_included_in_each_suite": 6,
+    "release_builder_tests_passed": 18,
+    "skill_frontmatter": "Passed.",
+    "installable_files_including_manifest": 234,
+    "repository_source_files": 270,
+    "release_assets_including_checksum_file": 5,
+    "checks": "Read both ZIPs back against the Git index, verified the internal and external SHA-256 manifests and CRCs, checked member paths, validated the bundled figure plan, and regenerated the gallery from the extracted candidate. The regenerated gallery matched the shipped PDF byte for byte."
+  },
+  "inherited_evidence": {
+    "manuscript_and_revtex_evidence": "The 1.3.0 manuscript results, eleven complete layout fixtures and five public typography examples retain their dated validation. No TeX compilation or paper rereading was performed for 1.3.1.",
+    "historical_29_source_suite_rerun": false
+  }
+}

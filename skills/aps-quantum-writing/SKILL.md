@@ -19,6 +19,8 @@ This is one skill with three task-dependent branches. Do not load every referenc
 
 For quantitative artwork, reserve sparse scatter plots and jittered point overlays for a central finding that depends on individual positions, pairings or exceptions. For supporting comparisons, choose a distribution, an ordered trace, a bar or a compact numerical summary that preserves the evidence. [Choosing when to show individual points](references/data-figures.md#when-to-show-individual-points). Preserve an established color identity across related panels.
 
+Draw all four thin sides of each rectangular data panel, including quantitative insets. Put a frameless legend in clear space inside its panel first. Move it outside only when the complete key cannot fit inside at final print size without covering evidence or labels. Keep the manuscript figure caption below the artwork. [Frames and legend placement](references/figure-style.md#data-frames-and-legend-placement)
+
 When revising an introduction or conclusion, use the Writing branch to [close the introduction](references/branch-writing.md#closing-the-introduction) and [open the conclusion](references/branch-writing.md#opening-the-conclusion). Consult the selected journal profile for examples of how the order changes with the contribution.
 
 PLANNING coordinates WRITING and FIGURES for a complete manuscript. These are the only three top-level branches. The user's existing choices of journal, language, data, structure, and layout take precedence.

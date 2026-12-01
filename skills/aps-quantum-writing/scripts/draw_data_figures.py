@@ -12,7 +12,7 @@ from matplotlib.patches import PathPatch, Rectangle
 from matplotlib.path import Path as Curve
 import numpy as np
 
-from aps_figure_style import data_colormap, data_palette, style
+from aps_figure_style import data_colormap, data_legend, data_palette, style
 
 INK = '#283946'
 SECONDARY = '#4D606C'
@@ -30,7 +30,6 @@ def footer(fig, text):
 
 def label(ax, text):
     ax.set_title(text, loc='left', fontsize=9.5, weight='semibold', pad=5, color=INK)
-    ax.spines[['top', 'right']].set_visible(False)
 
 
 def swatch(fig, x, y, key):
@@ -193,7 +192,6 @@ def distribution_page():
     density.set(xticks=[0, 1], xticklabels=['A', 'B'], xlim=(-0.65, 1.65), ylim=(-3, 3), ylabel='Value')
     label(steps, '(b)  Empirical steps')
     steps.set(xlim=(-3, 3), ylim=(-0.04, 1.04), yticks=[0, 0.5, 1], xlabel='Value', ylabel='Fraction')
-    steps.legend(loc='lower right', fontsize=8)
     # Preserve the original joint sample after retiring one strip-jitter draw per observation.
     rng.bit_generator.advance(sum(len(sample) for sample in values))
     x = rng.normal(size=700)
@@ -212,6 +210,7 @@ def distribution_page():
         'Synthetic data. Violins and empirical steps share 35 values per group. Marks show medians.\n'
         'Gaussian bandwidth 0.30, equal peak widths. Both lower panels show the same 700 pairs.',
     )
+    data_legend(steps, preferred=(1, 0), fontsize=8)
     return fig
 
 

@@ -1,5 +1,7 @@
 # Validation and reproducibility
 
+The [1.3.1 release checks](../evidence/public-release-validation-1.3.1.json) cover rendered data frames, legend placement, the refreshed examples and distribution readback. [Release report](RELEASE-1.3.1.md)
+
 The [1.3.0 validation record](../evidence/public-release-validation-1.3.0.json) identifies the files compiled with REVTeX 4.2f and the distribution and figure checks run for this release. The [release report](RELEASE-1.3.0.md) links to the inputs.
 
 The [1.2.6 report](RELEASE-1.2.6.md) describes the introduction and conclusion revision. Its [validation record](../evidence/public-release-validation-1.2.6.json) distinguishes the 21-paper passage review and four editorial cases from the checks run during release integration.

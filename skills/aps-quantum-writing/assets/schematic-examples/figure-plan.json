@@ -31,7 +31,7 @@
       "raw_source": "The density-matrix recurrence in README.md.", "processed_source": "readout_trace in draw_floquet_example.py.",
       "transforms": "Direct Pauli trace after each channel application.", "script_parameters": "p = 0 and 0.18 with fixed angles.",
       "comparison": "Coherent evolution at p = 0.", "uncertainty": "Deterministic calculation at specified parameters.",
-      "challenge": "The two curves share a value at the initial period.", "visual_encoding": "Dashed line and open circles, solid line and filled squares."
+      "challenge": "The two curves share a value at the initial period. At the single-column width their oscillations leave too little space for the full legend inside the readout frame.", "visual_encoding": "Four thin spines enclose the readout. The key in the adjacent left margin identifies the dashed line with open circles and the solid line with filled squares."
     }
   ]
 }

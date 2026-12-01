@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 (2026-12-01)
+
+Four thin spines enclose rectangular data panels and quantitative insets. The plotting helper places a readable key inside the axes whenever a clear rectangle fits. A crowded panel uses an exterior gutter. The gallery and examples demonstrate both outcomes. [Plotting rules](references/figure-style.md#data-frames-and-legend-placement) · [Release checks](evidence/public-release-validation-1.3.1.json)
+
 ## 1.3.0 (2026-12-01)
 
 Sparse scatter and jittered overlays are reserved for point-level evidence central to the claim. The figure guide gives alternatives for continuous samples, ordered scans, group quantities and estimates with limits. [Figure choices](references/data-figures.md#when-to-show-individual-points)

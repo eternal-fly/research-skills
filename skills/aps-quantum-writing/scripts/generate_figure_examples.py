@@ -9,7 +9,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator
-from aps_figure_style import style, size, panel, export, COLORS
+from aps_figure_style import style, size, panel, data_legend, export, COLORS
 
 
 def axes_finish(ax, xlabel, ylabel):
@@ -42,8 +42,9 @@ def run(out):
             panel(ax, letter)
             ax.text(.95, .94, fr'$\gamma/J={gamma}$', transform=ax.transAxes, ha='right', va='top')
         axs[1].set_xlabel(r'Time $Jt$')
-        axs[1].legend(loc='upper right', bbox_to_anchor=(1,.8), labels=['Model', 'Comparison'])
-        note(fig); export(fig, out/'prl_compact', formats=('pdf','png','eps')); plt.close(fig)
+        note(fig)
+        data_legend(axs[1], preferred=(1, .78), labels=['Model', 'Comparison'])
+        export(fig, out/'prl_compact', formats=('pdf','png','eps')); plt.close(fig)
 
         # PRA: actual point positions shown; bars explicitly illustrative SD.
         fig, ax = plt.subplots(figsize=size('pra'))
@@ -55,7 +56,8 @@ def run(out):
                     elinewidth=.8,capthick=.7)
         ax.plot(x, .92/(1+np.exp(-(x-2))), '--', color=COLORS[1],label='Reference')
         axes_finish(ax,r'Detuning $\Delta/\kappa$',r'Population $P_e$')
-        ax.set_ylim(0,1.25); ax.legend(loc='upper left'); note(fig)
+        ax.set_ylim(0,1.25); note(fig)
+        data_legend(ax, preferred=(0, 1))
         export(fig,out/'pra_errorbars', formats=('pdf','png','eps')); plt.close(fig)
 
         # PRB: matched heatmap scales; bin boundaries preserved (no interpolation).
@@ -81,12 +83,10 @@ def run(out):
             d=np.arange(1,9); p=(1-err)**d
             ax.plot(d,p,ls,marker=marker,color=COLORS[i],label=fr'$\epsilon={err}$')
         axes_finish(ax,'Circuit depth',r'Fidelity $F$'); ax.set_ylim(.55,1.13)
-        ax.legend(loc='lower left')
         ax=axs[0,1]; q=np.linspace(0,1,21)
         ax.plot(q,.15+.75*q,color=COLORS[0],label='Protocol A')
         ax.plot(q,.2+.55*q,'--',color=COLORS[1],label='Protocol B')
         axes_finish(ax,'Control fraction',r'Success $P_s$');ax.set_ylim(0,1.1)
-        ax.legend(loc='lower right')
         ax=axs[1,0]; n=np.arange(1,7)
         ax.errorbar(n,.05*n,yerr=.015*np.ones(6),fmt='o',color=COLORS[0],elinewidth=.8)
         axes_finish(ax,'Noise strength (arb. units)',r'Infidelity $1-F$');ax.set_ylim(0,.4)
@@ -103,7 +103,10 @@ def run(out):
         for ax,letter in zip(axs.flat,'abcd'):
             tag=panel(ax,letter)
             if letter=='d': tag.set_color('white')
-        note(fig);export(fig,out/'prx_quantum_multipanel', formats=('pdf','png','eps'));plt.close(fig)
+        note(fig)
+        data_legend(axs[0,0], preferred=(0, 0))
+        data_legend(axs[0,1], preferred=(1, 0))
+        export(fig,out/'prx_quantum_multipanel', formats=('pdf','png','eps'));plt.close(fig)
 
         # Compact table visual: use native LaTeX tabular in the actual manuscript.
         fig,ax=plt.subplots(figsize=size('pra',height_mm=44));ax.axis('off')
@@ -126,7 +129,12 @@ def run(out):
             ax.plot([left,right],[y,y],transform=ax.transAxes,color='black',lw=.6,clip_on=False)
         note(fig);export(fig,out/'compact_table', formats=('pdf','png','eps'));plt.close(fig)
 
-        # A contact sheet for browsing only: never use it as the manuscript figure.
+    overview(out)
+
+
+def overview(out):
+    """Build the browsing sheet from the individual PNGs in the collection."""
+    with style():
         files=['prl_compact','pra_errorbars','prb_heatmaps','prx_quantum_multipanel','compact_table']
         fig,axs=plt.subplots(3,2,figsize=(10,10.5))
         for ax,name in zip(axs.flat,files):

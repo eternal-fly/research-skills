@@ -12,7 +12,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.colors import LogNorm
 from scipy.linalg import expm
-from aps_figure_style import style,export,COLORS
+from aps_figure_style import data_legend,style,export,COLORS
 
 
 def footprint(columns,height_mm,width_mm=None):
@@ -71,7 +71,8 @@ def run(out):
         cut.plot(w,abs(response(w,0,0))**2,'--',color=COLORS[1],label=r'$g=0$')
         cut.plot(w,abs(response(w,0,g))**2,color=COLORS[0],label=r'$g=0.1$')
         cut.set(xlim=(-.7,.7),ylim=(0,4.3),xlabel=r'$\omega/\kappa_a$',ylabel=r'$|a|^2$')
-        cut.legend(loc='lower right',fontsize=8);cut.set_xticks([-.5,0,.5]);label(ax,'a');label(cut,'b');stamp(fig)
+        cut.set_xticks([-.5,0,.5]);label(ax,'a');label(cut,'b');stamp(fig)
+        data_legend(cut, preferred=(1, 0), fontsize=8)
         export(fig,out/'response_map');plt.close(fig)
 
         # Eigenvalue trajectories are computed, not arbitrary arrows or cartoon poles.
@@ -87,7 +88,8 @@ def run(out):
         ax.plot(0,.27,'x',color='black',ms=6)
         ax.annotate(r'$g_{\rm EP}=0.23$',xy=(0,.27),xytext=(.09,.37),fontsize=8,arrowprops=dict(arrowstyle='-',lw=.6))
         ax.set(xlabel=r'Pole frequency $-\mathrm{Im}\lambda/\kappa_a$',ylabel=r'Amplitude decay $-\mathrm{Re}\lambda/\kappa_a$',xlim=(-.59,.59),ylim=(0,.55))
-        ax.set_xticks([-.5,0,.5]);ax.legend(loc='upper left',fontsize=8);stamp(fig)
+        ax.set_xticks([-.5,0,.5]);stamp(fig)
+        data_legend(ax, preferred=(0, 1), fontsize=8)
         export(fig,out/'pole_trajectory');plt.close(fig)
 
         # Time-domain cross-check: transfer and tail, with the identical uncoupled control.
@@ -101,12 +103,15 @@ def run(out):
         zoom.plot(t,abs(v[:,1])**2,color=COLORS[2]);zoom.set(xlim=(0,15),ylim=(0,.025))
         zoom.set_xticks([0,5,10,15]);zoom.set_yticks([0,.02]);zoom.tick_params(labelsize=7)
         zoom.set_title(r'$|b|^2$ (zoom)',fontsize=7,pad=3)
-        axs[0].set(xlim=(0,15),ylim=(0,1.04),xlabel=r'Time $\kappa_a t$',ylabel='Mode energy (normalized)');axs[0].legend(fontsize=8)
+        axs[0].set(xlim=(0,15),ylim=(0,1.04),xlabel=r'Time $\kappa_a t$',ylabel='Mode energy (normalized)')
         axs[1].semilogy(t,np.sum(abs(v)**2,axis=1),color=COLORS[0],label=r'Total, $g=0.1$')
         axs[1].semilogy(t,np.sum(abs(v0)**2,axis=1),'--',color=COLORS[1],label=r'Total, $g=0$')
-        axs[1].set(xlim=(0,80),ylim=(1e-8,1.2),xlabel=r'Time $\kappa_a t$',ylabel='Total energy (normalized)');axs[1].legend(fontsize=8)
+        axs[1].set(xlim=(0,80),ylim=(1e-8,1.2),xlabel=r'Time $\kappa_a t$',ylabel='Total energy (normalized)')
         for ax,l in zip(axs,'ab'):label(ax,l)
-        stamp(fig);export(fig,out/'dynamics');plt.close(fig)
+        stamp(fig)
+        for ax in axs:
+            data_legend(ax, fontsize=8)
+        export(fig,out/'dynamics');plt.close(fig)
     captions='''# Synthetic two-mode mechanism examples
 
 All figures are computed from A = [[-κa/2-iΔ, -ig], [-ig, -κb/2]], with κa=1 and κb=0.08. κ denotes an energy-decay rate or full linewidth; the amplitude-decay rate is κ/2. These are pedagogical calculations, not experiments or an established novelty claim. Couplings, detunings and frequencies are in units of κa.

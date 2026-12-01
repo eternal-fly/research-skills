@@ -2,6 +2,8 @@
 
 Marks, color and layout are independent choices. Present a general menu by mark, scale or layout. Reserve study-specific design choices for work on a supplied dataset or manuscript. An existing manuscript's visual identities can carry through a revision. The data provide the coordinates, sampling units and normalization for any selected form.
 
+Use a four-sided frame on each rectangular quantitative panel. At the final figure size, try the legend inside the panel before using exterior space. Apply the same rule to quantitative insets in a larger schematic. [Frames and legend placement](figure-style.md#data-frames-and-legend-placement)
+
 ## When to show individual points
 
 Use a sparse scatter or strip plot when readers need the individual coordinates to judge the paper's central claim. A paired relationship, a decisive observation on the other side of a boundary, or an influential residual can justify even a handful of points. Apply this test to background dots as well as standalone panels. When the same inference survives aggregation, choose the form that makes it easiest to see. This is an author-selected figure preference.

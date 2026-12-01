@@ -8,7 +8,7 @@ from matplotlib.patches import Arc, Circle, FancyArrowPatch, FancyBboxPatch
 from matplotlib.path import Path as VectorPath
 import numpy as np
 
-from aps_figure_style import export, schematic_palette, style
+from aps_figure_style import data_legend, export, schematic_palette, style
 
 
 def readout_trace(theta, phi, p, periods):
@@ -90,20 +90,15 @@ def draw(output):
             values = readout_trace(.74*np.pi, .36*np.pi, p, 8)
             trace.plot(n, values, color=c, ls=ls, lw=.8, marker=marker, markersize=3.1,
                        markerfacecolor=face, markeredgecolor=c, markeredgewidth=.7, clip_on=False,
-                       zorder=4 if p==0 else 3)
-        trace.set(xlim=(-.05,8.05), ylim=(-1.05,1.08), xticks=[0,4,8], yticks=[-1,0,1])
+                       label=fr'$p={p:g}$', zorder=4 if p==0 else 3)
+        trace.set(xlim=(-.2,8.2), ylim=(-1.05,1.08), xticks=[0,4,8], yticks=[-1,0,1])
         trace.tick_params(labelsize=8.0, colors=ink, length=2.3, pad=2)
-        trace.spines[['top','right']].set_visible(False)
-        for side in ('left','bottom'):
-            trace.spines[side].set_color(ink)
+        for spine in trace.spines.values():
+            spine.set_color(ink)
         trace.set_xlabel('Period', fontsize=8.5, color=ink, labelpad=0)
         label(2.0, 26.5, 'Model readout', 9.1, weight='semibold')
         label(2.0, 20.7, r'$\langle Z_1\rangle$', 12)
-        for y, text, c, ls, marker, fill in [(13.4, r'$p=0$', ink, '--', 'o', 'white'),
-                                             (7.7, r'$p=0.18$', colors['loop'], '-', 's', colors['reset'])]:
-            line([2.3, 9.2], [y,y], color=c, ls=ls, lw=.9)
-            ax.plot(5.75,y,marker=marker,ms=3.7,mec=c,mfc=fill,mew=.7)
-            label(11.0,y,text,8.8)
+        data_legend(trace, fontsize=8.5)
         export(fig, Path(output) / 'floquet-period', formats=('pdf','svg','png'), dpi=360)
         plt.close(fig)
 

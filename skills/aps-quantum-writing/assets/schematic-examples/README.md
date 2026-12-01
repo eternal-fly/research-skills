@@ -6,6 +6,8 @@ Each spin starts in the ground state. Both rotate through the same angle before 
 
 The pale field groups one unitary period. A single warm point locates the interaction. The mauve return path leads into the next period, while the teal meter identifies the operator evaluated in the inset. The 85 × 63 mm original fits one column. The plot, gate labels and connections are editable in the SVG. [Vector PDF](floquet-period.pdf) · [Editable SVG](floquet-period.svg) · [Figure plan](figure-plan.json)
 
+The readout panel has a four-sided frame. Its two oscillating traces leave insufficient room for both legend entries at this width, so the key occupies the open area immediately to the left of the panel.
+
 ## Reproduce the figure
 
 Starting from the skill directory with the plotting dependencies installed, run

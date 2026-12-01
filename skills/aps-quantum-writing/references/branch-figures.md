@@ -2,6 +2,8 @@
 
 Use this branch for scientific figure planning and Python plotting. Whole-manuscript figure placement, column widths, and page budgets belong to [PLANNING](branch-planning.md) and its final-format references. For fonts, lines, output formats, and statistical integrity, read the [technical figure style baseline](figure-style.md). Without data, deliver a figure design rather than fabricated research results.
 
+For a rectangular data plot or quantitative inset, draw the four thin axis spines. Place the full series key inside a clear area of the panel. Use an exterior gutter only if the key would cover data, uncertainty, a threshold or a label, or is too large for the panel at publication size. Verify the chosen position on the exported figure. [Frames and legend placement](figure-style.md#data-frames-and-legend-placement)
+
 For new or substantially reorganized figures, use the fixed [figure planning record](figure-planning-record.md). Start from the physical comparison, then assign panel roles and bind them to the existing data provenance chain. For quantum tasks, consult only the relevant [quantum figure recipe](quantum-figure-recipes.md); recipes do not prescribe a figure count or require every role.
 
 ## From a claim to discriminating evidence

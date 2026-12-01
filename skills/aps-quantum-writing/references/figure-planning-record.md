@@ -19,7 +19,7 @@ Use the same fixed fields for a small one-panel plot and a large figure set. Val
 5. Panel records, in intended reading order (fields below).
 6. Main-text location and space budget: first substantive discussion, journal/article type, target width and height.
 7. Column decision: start with single column; record the outcome of the single-column check, chosen width, and reason for any change.
-8. Visual semantics: identities of objects, colors, markers, lines, color-scale direction/normalization, and panel-label placement; preserve these across the same work and document any justified change.
+8. Record the visual identities shared across panels, including colors, markers, lines, color scales and panel labels. Use four-sided frames for rectangular data axes. If a series key needs exterior space, identify the interior collision or size constraint and the gutter reserved at final size.
 9. Open scientific or visual checks and delivery artifacts.
 
 **Each panel has these fields**

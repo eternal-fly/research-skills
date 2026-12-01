@@ -25,14 +25,22 @@ Use the [fixed planning record](figure-planning-record.md) to connect the physic
 | Markers and line styles | Circle/square markers at 4 pt; circle diameter approximately 1.41 mm. scatter's s is an area, so 4 is not a diameter; circles can start at s = 16 pt², followed by a check of the actual marker. |
 | Categorical colors | Blue #0072B2, vermilion #D55E00, green #009E73, purple #CC79A7, dark gray #222222. Also distinguish categories by shape, line style, or text, not color alone. |
 | Heatmaps | cividis can suit a one-directional nonnegative quantity. RdBu_r centered at zero can suit signed differences with a meaningful zero. Add sign labels and dashed/solid contours to distinguish positive and negative contours in grayscale. Colormaps are choices; data semantics come first. |
-| Axes | White background, no grid by default, inward ticks, complete thin frames; all are adjustable. Use a small number of major ticks and avoid false precision. Choose logarithmic axes for a scientific reason without concealing zero/negative values. |
-| Legends | 9 pt, frameless, in reserved whitespace or controlled positions outside the axes. Keep category colors/markers consistent across panels. A few curves can be labeled directly. |
+| Axes | White background, inward ticks and a thin continuous frame on all four sides of every rectangular quantitative panel. Start with the grid off and a small number of major ticks. Keep zero and the sign of the data meaningful when choosing a scale. |
+| Legends | Start at 9 pt with a frameless key inside the panel. Use exterior space only if the complete key cannot fit there without overlap at final print size. Keep category colors and markers consistent across panels. |
 | Panels | Upright (a), (b), etc.; examples use bold 9 pt labels at upper left. Move them as content requires. Keep them clear of data and maintain contrast on heatmaps. |
 | Mathematics/units | Italic single-letter variables; upright units, text, and multi-letter functions. Time Jt and Energy E/J indicate dimensionless normalization; actual units take forms such as Time (μs). Avoid ambiguous stacks of units. |
 | Colorbars | State the physical quantity, units/normalization, ticks, and range. Comparisons use a shared norm; do not independently autoscale panels and imply relative strength. Explain out-of-range and missing values separately. |
 | Whitespace | Reserve enough space for labels, colorbars, legends, and captions. Do not make a figure compact by clipping its edges. Panel spacing must first prevent axis-label collisions. |
 
 Default canvas heights are illustrative choices. A double-column figure does not require proportionally larger text. If a figure is reduced after insertion into the manuscript, font sizes, line widths, and marker diameters all shrink and must be checked again.
+
+## Data frames and legend placement
+
+Use four thin, continuous spines for rectangular quantitative axes, including heatmaps, stacked panels and data insets embedded in a schematic. Shared scales may omit repeated tick labels while retaining each frame. A circuit or apparatus drawing, a swatch, a table or a polar plot keeps the geometry appropriate to its subject. These are house defaults for artwork produced with this skill.
+
+Identify series with a readable, frameless key when a key is needed. At final insertion size, look for space inside the data frame that can hold the entire key with clearance from curves, points, error bars, bands, reference lines, panel letters and annotations. Try another interior position if a preferred corner is occupied. Move the key outside only after the interior options fail. Keep the exterior key inside the exported canvas and clear of neighboring panels and axis labels. Reserve a row or gutter if needed. Preserve the scientific axis limits and readable type throughout. The numbered figure caption belongs below the artwork in the manuscript template.
+
+For Matplotlib, call `data_legend(ax)` after setting the panel geometry and adding all plotted data, annotations, colorbars and inset axes. It searches the rendered panel for a clear rectangle, then checks the available exterior space if necessary. An ordinary single subplot can reserve a row within the existing canvas. If a fixed or multipanel layout has no usable space, allocate a gutter and call it again before export. Repeat placement after changing figure size, limits, labels or data. Inspect the final PDF at its intended width. [Plotting helper](../scripts/aps_figure_style.py)
 
 ## Left alignment and panel proportions in data figures
 
@@ -85,13 +93,14 @@ python scripts/generate_figure_examples.py --out assets/figure-examples
 
 ```python
 import matplotlib.pyplot as plt
-from scripts.aps_figure_style import style, size, export
+from scripts.aps_figure_style import data_legend, style, size, export
 with style():
     fig, ax = plt.subplots(
         figsize=size('pra', width_mm=85, height_mm=86), layout='constrained')
     ax.set_box_aspect(1)  # Near-square scalar-plot starting point, not equal data-unit scales
-    ax.plot(x, y, '-o')  # x and y must come from actual research inputs
+    ax.plot(x, y, '-o', label=series_name)  # Use the supplied data and series identity.
     ax.set(xlabel='Time (μs)', ylabel='Signal (arb. units)')
+    data_legend(ax)  # Use a series key when the reader needs one.
     export(fig, 'result')  # PDF + 600 dpi PNG, retaining the full physical canvas
 ```
 
