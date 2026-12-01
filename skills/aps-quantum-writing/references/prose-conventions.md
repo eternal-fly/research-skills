@@ -10,7 +10,7 @@ Keep ordinary word hyphens, numerical ranges, minus signs, and mathematical rela
 
 ## Identify heading punctuation by its role
 
-A dash joining an actual run-in heading to the first body sentence is allowed. Preserve the selected heading route, including current PRL `Heading—` and the separate `Note added.—` form. This does not permit a dash later in the body sentence or require adding headings. See [heading microtypography](microtypography.md).
+A dash joining an actual run-in heading to the first body sentence is allowed. Preserve the selected heading route, including current PRL `Heading—` and the separate `Note added.—` form. Use ordinary sentence punctuation in the following prose. For a full manuscript, include the opening and closing headings in the target journal's form. See [heading microtypography](microtypography.md).
 
 For this no-colon prose style, avoid optional colon-ended secondary run-in headings, including `\apssecondaryrunin`. When the paragraph does not need a heading, fold the label into its opening sentence. When a substantive division is needed, choose an appropriate supported heading level while preserving the real hierarchy. Do not redefine the helper, change the documented journal convention, or add a section solely to evade punctuation. Required formatting in a supplied template remains a separate heading decision; flag an actual conflict outside the manuscript rather than silently changing the template. Appendix-title punctuation is also heading metadata, not punctuation inside its narrative text.
 

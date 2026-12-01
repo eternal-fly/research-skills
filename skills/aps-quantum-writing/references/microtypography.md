@@ -1,16 +1,27 @@
 # APS heading microtypography: choose the role before the appearance
 
-Scope: original-research manuscripts for PRL, PRA, PRB, PRX Quantum, Physical Review Applied, Physical Review X, and Physical Review Research. Verification date: 2026-10-09. Check other article types, historical templates, and publisher proofs separately; do not apply this table indiscriminately.
+Scope covers original research in PRL, PRA, PRB, PRX Quantum, Physical Review Applied, Physical Review X, and Physical Review Research. The main heading levels were checked against the November 2026 APS guide on 2026-11-27. The dated checks below cover special roles and historical production examples.
 
-**The argument determines whether a heading appears and what it is called.** Do not force Introduction, Conclusion(s), Discussion, Summary, or Outlook headings into a paper, and do not add a heading to every paragraph. Once a heading is chosen, check its run-in/displayed placement, typeface, numbering, capitalization, and punctuation precisely. A requirement for introductory or concluding content does not require printing a heading with that name.
+## Headings for a complete manuscript
+
+For full drafts and full formatting revisions, print **Introduction** at the beginning of the main text and **Conclusions** at the end of the scientific argument. Group the intervening material under headings that identify actual parts of the work, such as a physical model, an experimental comparison or a proof. Choose their number and wording from the science. Shortening a Letter preserves its titled opening and closing. This standing manuscript preference selects a sectioned layout. APS permits editorial discretion over the presence of headings.
+
+| Journal | Article type | Opening and closing in the manuscript |
+|---|---|---|
+| Physical Review Letters | Letter | *Introduction—* and *Conclusions—*. Indent the paragraph, use unnumbered italic headings and place the upright body immediately after the dash on the same line. |
+| PRA, PRB, Physical Review Applied, Physical Review Research | Letter | *Introduction.* and *Conclusions.* Indent the paragraph, use unnumbered italic headings and follow the period with a space and upright text on the same line. |
+| PRA, PRB, Physical Review Applied, Physical Review Research | Regular Article | Display **I. INTRODUCTION** and **CONCLUSIONS** with the actual final Roman numeral. The body starts a new paragraph. |
+| Physical Review X, PRX Quantum | Research Article | Use the same displayed, numbered hierarchy as a Regular Article. |
+
+In REVTeX, use the sectioning commands appropriate to the submission template. For a local production-style preview, the supplied Letter helpers take a bare title and supply its punctuation. For a numbered article, let `\section{Introduction}` and `\section{Conclusions}` generate numbering. Check the first and last main-text headings on the rendered pages. A request to edit one passage retains its scope.
 
 ## 1. Routing and evidence priority
 
 For each decision, first establish `journal + article_type + heading_role`. Then distinguish body versus appendix levels, current versus historical style, and an author submission manuscript versus a production-appearance preview.
 
-- **Current official requirements:** use the [APS Style Guide, February 2026](https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf) as the primary reference. Headings are covered in II.G.1, PDF pp. 13–16; Note added on p. 20; DAS on p. 24; and appendices on p. 26. [Style Basics](https://journals.aps.org/authors/style-basics) calls for sections as needed and recommends consulting recent articles in the target journal.
+- **Official style.** The November 2026 guide describes body headings in II.G.1, including the PRL run-in example on PDF page 15. See the separately titled entries for Note added, data availability and appendices. [APS Journals Style Guide](https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf) and [Style Basics](https://journals.aps.org/authors/style-basics).
 - **Observed published style:** use this evidence to explain recent versions of record (VoRs) and differences from templates. When an observed style differs from a general rule, state both; do not promote a sample into an unwritten official rule.
-- **Author/user choices:** these determine appropriate heading names, whether headings are present, and any explicitly requested historical appearance. They do not authorize fabricated scientific results, acknowledgments, or data-sharing commitments, and a user preference must not be presented as a journal requirement.
+- **Author choices.** Use the complete-manuscript layout above for drafting. Identify a historical facsimile or a publisher proof as such when describing its appearance.
 
 The Regular/Research route covers Regular Articles in PRA, PRB, Applied, and Research, plus Research Articles in PRX and PRX Quantum. The non-PRL Letter route covers only Letters in PRA, PRB, Applied, and Research; do not invent a PRX or PRX Quantum Letter type.
 
@@ -23,16 +34,16 @@ Every entry below concerns **a heading that has already been chosen**. Sentence 
 | Route / heading role | Numbering, typeface, placement | Ending and following text |
 |---|---|---|
 | Current PRL principal heading | Unnumbered; paragraph indent; nonbold italic; sentence case | `Title—`, with no period before the dash; upright body text follows directly in the same paragraph |
-| PRL secondary heading | Unnumbered; paragraph indent; upright | `Title:` + an em space + body text in the same paragraph |
+| PRL secondary heading | Unnumbered; paragraph indent; upright | `Title:` + a space + body text in the same paragraph |
 | PRL deeper subheading | Unnumbered; paragraph indent; nonbold italic | `Title.` + a normal interword space + body text in the same paragraph |
 | Non-PRL Letter principal heading | Unnumbered; paragraph indent; nonbold italic; sentence case | `Title.` + a normal interword space + body text in the same paragraph; no em dash |
-| Further sublevel in a non-PRL Letter | Unnumbered; paragraph indent; upright | `Title:` + an em space + body text in the same paragraph |
+| Further sublevel in a non-PRL Letter | Unnumbered; paragraph indent; upright | `Title:` + a space + body text in the same paragraph |
 | Regular/Research body level 1 | `I.`, `II.`; bold upright; uppercase; centered within the column | Displayed on its own line; body text begins a new paragraph; no additional terminal period or dash |
 | Regular/Research body level 2 | `A.`, `B.`; bold upright; sentence case; centered | Displayed on its own line; body text begins a new paragraph |
 | Regular/Research body level 3 | `1.`, `2.`; **bold italic**; sentence case; centered | Displayed on its own line; body text begins a new paragraph |
 | Regular/Research body level 4 | `a.`, `b.`; nonbold italic; sentence case; paragraph indent | Terminal period + a normal interword space + upright body text in the same paragraph |
 
-Typefaces and hierarchy come from the current guide. The further Letter sublevels are principally supported by official rules; the present sample does not justify claiming comprehensive visual confirmation in every journal.
+The November guide specifies a space after a secondary Letter heading's colon. The October preview helper uses an em space to reproduce that earlier calibration. Typefaces and hierarchy come from the current guide. The further Letter sublevels are principally supported by official rules; the present sample does not justify claiming comprehensive visual confirmation in every journal.
 
 ### Two PRL punctuation routes that must remain distinct
 
@@ -92,13 +103,13 @@ The native REVTeX 4.2f Regular example checked in this review renders body level
 
 The End Matter entry above describes verified published appearance. The five compiled examples below do not implement that full-width container. Do not claim that the output of native `\section*{End Matter}` exactly matches the production container.
 
-The examples calibrate formatting; they are not a menu of required sections:
+The examples document several layouts. For a complete new manuscript use the titled opening and closing above. The two unheaded PRL files are retained as historical comparison fixtures.
 
-- `prl-chosen-headings.tex`: chooses Introduction, content-specific headings, and Conclusions, and illustrates principal, secondary, and deeper levels plus Note added. Rename the closing heading to suit the paper.
+- `prl-chosen-headings.tex` illustrates Introduction, content-specific headings, Conclusions, three heading levels and Note added.
 - `prl-unheaded-opening.tex`: leaves the opening unheaded, uses content-specific middle headings, and chooses Outlook for the close.
 - `prl-no-main-headings.tex`: leaves both the opening and the ending without body headings; handles any required acknowledgments and DAS according to their own roles.
-- `nonprl-letter.tex`: illustrates period-terminated run-in headings for the body, acknowledgments, DAS, and an appendix; the DAS/appendix follows observed production style. A paper may also omit body headings.
-- `regular-production-preview.tex`: illustrates the `I.` → `A.` → `1.` hierarchy, acknowledgments, and DAS. Principal body headings may be Model, Discussion, Outlook, or other appropriate names; do not fill out a fixed IMRaD structure. See the table above for appendix formatting; this compiled example does not claim to cover appendices.
+- `nonprl-letter.tex` illustrates period-ended run-in headings for the body, acknowledgments, data availability and an appendix. The last two roles follow observed production style.
+- `regular-production-preview.tex` illustrates the numbered principal, second and third levels, acknowledgments and data availability. Name the middle sections for the science. The table above gives the separate appendix rules.
 
 ## 5. Acceptance checklist
 

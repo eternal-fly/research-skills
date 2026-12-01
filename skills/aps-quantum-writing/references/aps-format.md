@@ -1,6 +1,6 @@
 # APS article types and source-file formatting
 
-For section-heading format, use `journal + article_type + heading_role` to select the relevant guidance in [Heading microtypography](microtypography.md). Whether headings appear and what they are called depend on the paper: Outlook is acceptable, as is a body without headings. Check only the roles and levels actually chosen; do not add headings to every paragraph or globally redefine `\section`.
+In a complete research manuscript, give the opening and closing sections visible Introduction and Conclusions headings. Use descriptive headings for the substantive divisions in between. Select the [journal heading table](microtypography.md#headings-for-a-complete-manuscript) by journal and article type, and use native section semantics where the submission template provides them.
 
 Use this reference for formatting and submission tasks. Requirements for the three additional journals and the applicability of the length formulas were rechecked on 2026-10-09; the original PRL rules were rechecked on 2026-10-07, and the original PRA/PRB rules on 2026-10-06. Recheck the relevant journal page before formal submission. Once the journal and article type are known, work directly on the applicable items.
 
@@ -24,11 +24,11 @@ Sources: [PRL](https://journals.aps.org/prl/authors), [PRA](https://journals.aps
 
 PRX's journal-specific Popular Summary limit of 150 words differs from the 250-word limit on the general submission page. Use the more specific and stricter 150-word limit, and recheck it before submission. For PRX Quantum, retain its own recommendation of approximately 150 words together with the general page's maximum. Prepare the technical abstract, Popular Summary, editorial suitability statement, and promotional Author Summary as distinct items.
 
-The technical abstract is a self-contained single paragraph, without displayed equations, tables, or numbered citations. General abstract guidance is approximately 5% of the main text and fewer than 500 words; this is not a hard PRL limit of 250 words. Use section headings where they help the argument, without imposing a uniform IMRaD structure. Appendices normally precede the references; PRL End Matter is an exception. Keep essential reasoning in the article, with supplementary material carrying additional detail. See [APS Style Basics](https://journals.aps.org/authors/style-basics).
+The technical abstract is one self-contained paragraph. Keep displayed equations, tables and numbered citations in the main text. For experimental work name the measured quantity, physical system and relevant conditions. Appendices normally precede the references, with a separate route for PRL End Matter. [APS Style Basics](https://journals.aps.org/authors/style-basics)
 
-## Abstract guidance update, 2026-10-21
+## Abstract length and content
 
-Use [Abstract narrative](abstract-narrative.md) for the story and article-type distinctions. The February 2026 APS Style Guide, E. Abstract, additionally states PRL abstracts should not exceed 600 characters, in tension with observed published abstracts. Preserve this unresolved source conflict and verify the current journal page/submission system before asserting length compliance. Do not silently interpret characters as words or replace an official limit with a sample-based limit. This update does not revalidate the unrelated formatting rules above.
+Apply the [current abstract guidance](abstract-narrative.md#format-and-source-conflicts). The November 2026 APS guide gives PRL a 600-character limit. For the other six journals it gives about 5% of the article length and fewer than 500 words. Check the paragraph again for scientific completeness after meeting the relevant limit. [APS Journals Style Guide, II.E](https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf)
 
 ## REVTeX: select the correct class options first
 

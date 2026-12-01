@@ -71,7 +71,7 @@ A neural-network diagram is useful only when the architecture matters; a hardwar
 
 ```text
 Audit this PRA Letter for heading microtypography.
-Preserve the author's chosen heading names and unheaded sections.
+Keep the Introduction and Conclusions headings visible. Check the headings for the scientific sections between them.
 Route by journal, article type, and heading role. Check the rendered PDF for
 run-in versus display structure, font, numbering, punctuation, and natural wrapping.
 Check acknowledgments, data availability, and appendix roles separately.

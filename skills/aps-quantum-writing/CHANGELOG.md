@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 (2026-12-01)
+
+Sparse scatter and jittered overlays are reserved for point-level evidence central to the claim. The figure guide gives alternatives for continuous samples, ordered scans, group quantities and estimates with limits. [Figure choices](references/data-figures.md#when-to-show-individual-points)
+
+Complete manuscripts use visible journal-specific Introduction and Conclusions headings. Abstract revisions recover the decisive findings from the manuscript and check the delivered paragraph against the November 2026 APS guidance. [Source comparison](evidence/abstract-and-heading-review-2026-11-27.md)
+
+Eleven [synthetic TeX manuscripts](tests/heading-routes/README.md) illustrate all seven journals. The five-page [typography preview](assets/heading-examples/APS-heading-layout-examples.pdf) was regenerated with REVTeX 4.2f.
+
 ## 1.2.6 (2026-11-19)
 
 - Choose whether to close the introduction with a contribution or carry a precise question into Results. Open the conclusion with the work, result, or criterion that makes the answer intelligible.

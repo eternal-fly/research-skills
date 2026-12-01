@@ -2,9 +2,9 @@
 
 ## Abstract focus
 
-For abstract drafting or revision, read [Abstract narrative](abstract-narrative.md): route by journal, article type, and contribution; connect the supported physical answer to its evidence and meaning; check both sentence continuity and the whole argument. Follow the matching profile there; the present file retains its other manuscript guidance.
+State the physical question, the comparison that answers it and the range over which the answer holds. If two descriptions agree in one regime and diverge in another, preserve both sides when the crossover is the finding. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).
 
-For headings, consult [Heading microtypography](microtypography.md) using `journal=Physical Review Research + article_type + heading_role`. Regular Articles use a displayed, numbered body hierarchy; a Letter's principal body headings use italic run-in `Heading.`. Let the argument determine heading names and their presence. For Letter DAS/appendices, follow the guide's distinct official-requirement and published-appearance routes.
+Use visible Introduction and Conclusions headings. A Regular Article displays numbered principal headings beginning with `I. INTRODUCTION`. A Letter uses unnumbered italic run-in `Introduction.` and `Conclusions.` with upright text after a space. Route Letter data availability and appendices separately. See the [journal heading table](microtypography.md#headings-for-a-complete-manuscript).
 
 Load this reference as needed once Physical Review Research (PRR/PRResearch) is the chosen target. It is a journal reference for planning, writing, and figures, not an additional top-level branch. Handle Regular Articles and Letters separately under [APS formatting](aps-format.md). Letters have a 4,500 APS-equivalent-word limit and cannot use PRL's End Matter arrangement.
 

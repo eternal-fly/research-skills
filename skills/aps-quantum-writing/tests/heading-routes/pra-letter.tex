@@ -1,0 +1,33 @@
+\documentclass[aps,pra,reprint,amsmath]{revtex4-2}
+\input{heading-helpers.tex}
+
+\begin{document}
+\title{Separating leakage from bulk absorption by reversing the drive phase}
+\author{Synthetic layout example}\noaffiliation
+\date{December 1, 2026}
+
+\begin{abstract}
+Two configurations of a simulated resonator have equal linewidths, leaving the leakage and bulk absorption contributions unresolved. The odd response isolates leakage and the even response recovers bulk absorption. We compare the signed responses at opposite drive phases. Reversal changes the sign of leakage and preserves bulk absorption, so the difference cancels absorption and the sum cancels leakage. The drive phase thus supplies a distinction missing from the linewidth.
+\end{abstract}
+\maketitle
+
+\apsletterrunin{Introduction}
+The two configurations of the simulated resonator have equal linewidths. To recover leakage and bulk absorption separately, we need an observable that distinguishes their contributions. Their response to a reversal of the drive phase provides that distinction.
+
+\apsletterrunin{Response under phase reversal}
+Let \(R_+\) and \(R_-\) be the responses at a reference drive phase and its reverse. Write \(A\) for the bulk absorption contribution and \(L\) for the signed leakage at the reference phase. Reversal preserves \(A\) and changes the sign of \(L\), giving
+\begin{equation}
+  R_+ = A + L, \qquad R_- = A - L .
+\end{equation}
+
+\apsletterrunin{Odd and even response}
+Subtracting the responses cancels absorption, whereas adding them cancels leakage. Taking half of each combination gives the odd and even components
+\begin{align}
+  R_{\mathrm{odd}}  &= \frac{R_+ - R_-}{2} = L, \\
+  R_{\mathrm{even}} &= \frac{R_+ + R_-}{2} = A .
+\end{align}
+
+\apsletterrunin{Conclusions}
+The common linewidth leaves the two contributions unresolved in the simulation. Their opposite behavior under phase reversal fixes the assignment of the odd response to leakage and the even response to bulk absorption.
+
+\end{document}

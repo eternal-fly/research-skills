@@ -1,0 +1,34 @@
+\documentclass[aps,physrev,reprint,amsmath]{revtex4-2}
+
+\begin{document}
+\title{Separating leakage from bulk absorption by reversing the drive phase}
+\author{Synthetic layout example}\noaffiliation
+\date{December 1, 2026}
+
+\begin{abstract}
+Two configurations of a simulated resonator have equal linewidths. Reversing the drive phase distinguishes leakage from bulk absorption in the signed response because only the leakage contribution changes sign. The odd component isolates leakage, and the even component recovers bulk absorption.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+Leakage and bulk absorption both contribute to the response of a simulated resonator whose two configurations have equal linewidths. We use the drive phase to separate these contributions. To see what the pair of responses reveals, we track how each contribution transforms when the phase is reversed.
+
+\section{Response under phase reversal}
+Let \(R_+\) and \(R_-\) denote the responses at a reference drive phase and its reverse. At the reference phase, write \(A\) for the bulk absorption contribution and \(L\) for the signed leakage contribution. In the simulation, reversing the phase preserves \(A\) and takes \(L\) to \(-L\). The two responses therefore satisfy
+\begin{equation}
+  R_+ = A + L, \qquad R_- = A - L .
+\end{equation}
+Either phase alone gives one relation between the two contributions. Reversing the sign of the leakage term supplies a second, independent relation.
+
+\section{Odd and even response}
+Adding the responses cancels the signed leakage and counts absorption twice. Subtraction instead cancels absorption and retains twice the leakage at the reference phase. With \(R_+\) first in the difference, the odd and even components are
+\begin{align}
+  R_{\mathrm{odd}}  &= \frac{R_+ - R_-}{2} = L, \\
+  R_{\mathrm{even}} &= \frac{R_+ + R_-}{2} = A .
+\end{align}
+The two components also reconstruct the original phase responses through \(R_{\pm}=R_{\mathrm{even}}\pm R_{\mathrm{odd}}\).
+
+\section{Conclusions}
+Resolving the simulated response into its odd and even components recovers leakage and bulk absorption from the same pair of drive phases. The sign of the odd signal refers to the selected reference phase. The recovered absorption is independent of that choice.
+
+\end{document}

@@ -6,6 +6,8 @@ Evidence classes: official requirements; identified published-abstract observati
 
 The main module synthesizes these sources; the document records evidence and exceptions rather than supplying fixed journal templates.
 
+The [November 2026 review](../evidence/abstract-and-heading-review-2026-11-27.md) records the current guide and a separate set of recent abstracts. The dated entries below describe the sources as read in October.
+
 ## PRL / PRX abstract evidence ledger
 
 Checked: 2026-10-21. All abstract analyses below are paraphrases from complete APS published-version HTML Abstract sections, not full-paper reviews. The first six are new comparison samples; the last two were traced to the inherited corpus. Small, quantum-heavy qualitative sample: patterns are editorial inferences, not journal mandates or representative statistics.
@@ -14,8 +16,8 @@ Checked: 2026-10-21. All abstract analyses below are paraphrases from complete A
 
 - PRL author guidance: https://journals.aps.org/prl/authors . Broad physics readership; concise summary of important new results; impact, innovation, and interest. This supports explaining the change in physical understanding or capability, not merely listing techniques. It does not mandate a fixed sentence sequence.
 - PRX scope and criteria: https://journals.aps.org/prx/about . Multiple alternative criteria include discovery, major advances, new connections, new directions, paradigms, and community tools. Flexible length serves both broad readers and specialists. Do not turn “paradigm shift” into a universal requirement.
-- Current APS Style Guide, February 2026, E. Abstract, printed p. 11: https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf . Concise subjects/conclusions/results; experimental quantities, objects and conditions; self-contained single paragraph; explain acronyms; no displayed equations or tables; no numbered references (inline source details allowed). PRC structured abstracts are encouraged as an exception. The abstract guidance was inspected directly.
-- **Unresolved length inconsistency:** current February 2026 guide still gives general approximate 5%-of-article and under-500-word guidance, with PRL at no more than 600 characters. Multiple published PRL abstracts read here exceed that. Do not silently substitute words for characters or treat examples as permission to ignore rules. Keep a dated source/conflict flag and verify journal-specific submission instructions/editor guidance before enforcing a hard validator. The November 2024 guide and older PRL contributors page also contained this character limit; they are not the current source to cite.
+- APS Style Guide as read in October, February 2026 edition, E. Abstract, printed p. 11: https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf . Concise subjects/conclusions/results; experimental quantities, objects and conditions; self-contained single paragraph; explain acronyms; no displayed equations or tables; no numbered references (inline source details allowed). PRC structured abstracts are encouraged as an exception. The abstract guidance was inspected directly.
+- **Unresolved length inconsistency:** February 2026 guide gave general approximate 5%-of-article and under-500-word guidance, with PRL at no more than 600 characters. Multiple published PRL abstracts read here exceed that. Do not silently substitute words for characters or treat examples as permission to ignore rules. Keep a dated source/conflict flag and verify journal-specific submission instructions/editor guidance before enforcing a hard validator. The November 2024 guide and older PRL contributors page also contained this character limit; they are not the current source to cite.
 
 ### New PRL comparison samples
 

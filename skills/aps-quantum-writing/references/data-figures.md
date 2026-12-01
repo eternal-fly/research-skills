@@ -2,6 +2,17 @@
 
 Marks, color and layout are independent choices. Present a general menu by mark, scale or layout. Reserve study-specific design choices for work on a supplied dataset or manuscript. An existing manuscript's visual identities can carry through a revision. The data provide the coordinates, sampling units and normalization for any selected form.
 
+## When to show individual points
+
+Use a sparse scatter or strip plot when readers need the individual coordinates to judge the paper's central claim. A paired relationship, a decisive observation on the other side of a boundary, or an influential residual can justify even a handful of points. Apply this test to background dots as well as standalone panels. When the same inference survives aggregation, choose the form that makes it easiest to see. This is an author-selected figure preference.
+
+| What the reader needs to compare | Suitable display |
+|---|---|
+| Shape or spread within groups | With enough independent observations of a continuous quantity to resolve the shape, use a violin or half-violin. Its width shows estimated density at that value. Give group sizes and use comparable smoothing and width normalization. For sparse or heavily tied values, use empirical cumulative steps, counts at the observed levels or a small table. A mean, error bar or bound alone supplies no distribution. |
+| Change along time or a physical control | Use a line for an ordered series when connections are meaningful. Keep gaps visible. A known pair may be joined to show its change. Two isolated settings alone do not establish the intervening response. |
+| Totals, magnitudes or threshold fractions across categories | Use bars from a meaningful zero. For fractions show the count and denominator for each group and follow the stated rule for values tied at the threshold. On a measurement-scale plot, retain the threshold line and the specific estimates being compared with it. |
+| A few estimates, intervals or limits | Use a compact table if the relevant values can be read directly. When crossing zero or a threshold is the inference, aligned ranges can show it directly. A mark within each range identifies the estimate. Define the interval, label any one-sided bound separately, and preserve units and the direction of the inequality. |
+
 ## Visual forms
 
 | Family | Available forms | What the marks encode |

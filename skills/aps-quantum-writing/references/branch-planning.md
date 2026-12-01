@@ -1,6 +1,6 @@
 # PLANNING: Manuscript Development and Organization
 
-Whether headings are used and what they are called depend on the manuscript's argument; an Outlook or an unsectioned main text may be appropriate. When typesetting matters, consult [heading microtypography](microtypography.md) using `journal + article_type + heading_role`. After choosing the headings, check type style, numbering, run-in versus displayed placement, and punctuation. Do not turn the rhetorical work of an introduction or closing discussion into a mandatory menu of section titles.
+In a complete research manuscript, give the opening and closing sections visible Introduction and Conclusions headings. Use descriptive headings for the substantive divisions in between. Put them in the outline in the target journal and article type's style. Carry them through the full draft and its final layout. Choose the intervening divisions from the evidence. Use the [journal heading table](microtypography.md#headings-for-a-complete-manuscript).
 
 Use this branch for complete-manuscript planning, structural revision, target-journal selection, titles and abstracts, whole-manuscript layout, continuous progress, and final assessment. For wording and proof exposition, read [WRITING](branch-writing.md); for figure design and generation, read [FIGURES](branch-figures.md). Load the [manuscript-format reference](branch-format.md) only when needed; it belongs within PLANNING.
 

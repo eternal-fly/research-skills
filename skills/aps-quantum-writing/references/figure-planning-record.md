@@ -31,7 +31,7 @@ Use the same fixed fields for a small one-panel plot and a large figure set. Val
 - Comparator/control and whether resources, data splits, axes, and normalization are matched.
 - Uncertainty: definition, independent sample count/unit and calculation basis, numerical convergence or systematic contribution, or justified non-applicability. A deterministic theorem does not need invented error bars.
 - Principal challenge: what alternative interpretation or missing evidence could invalidate this panel's inference; distinguish a scientific limitation from an unrelated unperformed extension.
-- Intended visual encoding and relation to neighboring panels.
+- Intended visual encoding and relation to neighboring panels. If a panel shows raw observations as separate dots, identify the point-level comparison the central claim needs. For a summary, identify the quantity, interval or threshold it preserves.
 
 The optional [JSON template](../assets/planning/figure-plan.template.json) carries these fields for reusable workflows. The [record validator](../scripts/validate_figure_plan.py) checks structural completeness, journal/article-type presence, explicit unresolved template sentinels, and selected readiness inconsistencies; it does not inspect source data, judge claims, enforce all prose rules, or certify visual readability. A Markdown record using the same fields is equally acceptable.
 

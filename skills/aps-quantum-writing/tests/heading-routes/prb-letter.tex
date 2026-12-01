@@ -1,0 +1,33 @@
+\documentclass[aps,prb,reprint,amsmath]{revtex4-2}
+\input{heading-helpers.tex}
+
+\begin{document}
+\title{Separating leakage from bulk absorption by reversing the drive phase}
+\author{Synthetic layout example}\noaffiliation
+\date{December 1, 2026}
+
+\begin{abstract}
+Two simulated resonator configurations share a linewidth. Their leakage and bulk absorption contributions have different symmetries under reversal of the drive phase. Leakage changes sign and bulk absorption remains fixed, so the odd part of the signed response isolates leakage and the even part recovers absorption.
+\end{abstract}
+\maketitle
+
+\apsletterrunin{Introduction}
+The equal linewidths of the two simulated configurations leave open how leakage and bulk absorption contribute to the resonator response. Drive phase reversal gives the two contributions distinct signatures that can be read directly from the signed response.
+
+\apsletterrunin{Response under phase reversal}
+Let \(R_+\) and \(R_-\) be the responses at a reference drive phase and its reverse. Write \(A\) for the bulk absorption contribution and \(L\) for the signed leakage at the reference phase. Reversal preserves \(A\) and changes the sign of \(L\), giving
+\begin{equation}
+  R_+ = A + L, \qquad R_- = A - L .
+\end{equation}
+
+\apsletterrunin{Odd and even response}
+Subtracting the responses cancels absorption, whereas adding them cancels leakage. Taking half of each combination gives the odd and even components
+\begin{align}
+  R_{\mathrm{odd}}  &= \frac{R_+ - R_-}{2} = L, \\
+  R_{\mathrm{even}} &= \frac{R_+ + R_-}{2} = A .
+\end{align}
+
+\apsletterrunin{Conclusions}
+The two configurations have the same linewidth, while the phase pair separates their response into components with distinct physical assignments. The odd signal gives signed leakage and the even signal gives bulk absorption in the simulation.
+
+\end{document}

@@ -2,9 +2,9 @@
 
 ## Abstract focus
 
-For abstract drafting or revision, read [Abstract narrative](abstract-narrative.md): route by journal, article type, and contribution; connect the supported physical answer to its evidence and meaning; check both sentence continuity and the whole argument. Follow the matching profile there; the present file retains its other manuscript guidance.
+For a Letter, give a general physics reader the physical question, the decisive idea or test, and what it established in the stated regime. Either the finding or its motivation can open. Preserve separate observables when they answer distinct questions, such as efficiency for weak optical pulses and fidelity for encoded qubits. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).
 
-Once section headings are chosen, consult [Heading microtypography](microtypography.md) using `journal=PRL + article_type=Letter + heading_role`. The current principal body heading is italic and run-in, `Heading—`, without a period before the dash; handle `Note added.—` as a separate exception. Headings may be renamed or omitted to suit the argument. Handle acknowledgments, DAS, and End Matter/appendices separately, without globally rewriting section commands.
+Use visible italic, unnumbered run-in `Introduction—` and `Conclusions—` in a complete PRL Letter. Join each heading directly to upright body text. The same form applies to descriptive main divisions. Keep the separate `Note added.—` exception and the specific rules for acknowledgments, data availability and End Matter. See the [journal heading table](microtypography.md#headings-for-a-complete-manuscript).
 
 For a complete introduction or conclusion, first use the [WRITING branch](branch-writing.md) to develop the problem, closest literature, and central physical proposition. [PLANNING](branch-planning.md) coordinates the title/abstract and layout.
 

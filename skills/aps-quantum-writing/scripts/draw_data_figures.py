@@ -166,22 +166,19 @@ def marks_page():
 
 
 def distribution_page():
-    fig, (strip, steps, cloud, bins) = four_panels('Distributions and joint coordinates')
-    rng = np.random.default_rng(328)
+    fig, (density, steps, cloud, bins) = four_panels('Distributions and joint coordinates')
+    rng = np.random.Generator(np.random.PCG64(328))
     values = [rng.normal(-0.25, 0.65, 35), rng.normal(0.38, 0.85, 35)]
     colors = data_palette('trace-pair')['colors']
-    for j, (sample, role, mark, ls) in enumerate(
-        zip(values, ['teal', 'berry'], ['o', 's'], ['-', '--'])
-    ):
-        strip.scatter(
-            sample,
-            j + rng.uniform(-0.14, 0.14, len(sample)),
-            s=12,
-            marker=mark,
-            facecolors='white',
-            edgecolors=colors[role],
-            linewidth=0.65,
+    bandwidth = 0.30
+    for j, (sample, role, ls) in enumerate(zip(values, ['teal', 'berry'], ['-', '--'])):
+        violin = density.violinplot(
+            sample, positions=[j], widths=0.72, showmedians=True, showextrema=False,
+            bw_method=bandwidth / sample.std(ddof=1),
         )
+        body = violin['bodies'][0]
+        body.set(facecolor=colors[role], edgecolor=colors[role], alpha=0.65)
+        violin['cmedians'].set(color=INK, linewidth=1.0)
         xs = np.sort(sample)
         steps.step(
             np.r_[-3, xs, 3],
@@ -192,11 +189,13 @@ def distribution_page():
             label=['A', 'B'][j],
             linewidth=1.25,
         )
-    label(strip, '(a)  Dot strips')
-    strip.set(yticks=[0, 1], yticklabels=['A', 'B'], ylim=(1.6, -0.6), xlim=(-3, 3), xlabel='Value')
+    label(density, '(a)  Violin distributions')
+    density.set(xticks=[0, 1], xticklabels=['A', 'B'], xlim=(-0.65, 1.65), ylim=(-3, 3), ylabel='Value')
     label(steps, '(b)  Empirical steps')
     steps.set(xlim=(-3, 3), ylim=(-0.04, 1.04), yticks=[0, 0.5, 1], xlabel='Value', ylabel='Fraction')
     steps.legend(loc='lower right', fontsize=8)
+    # Preserve the original joint sample after retiring one strip-jitter draw per observation.
+    rng.bit_generator.advance(sum(len(sample) for sample in values))
     x = rng.normal(size=700)
     y = 0.55 * x + rng.normal(0, 0.8, len(x))
     label(cloud, '(c)  Scatter')
@@ -210,7 +209,8 @@ def distribution_page():
         )
     footer(
         fig,
-        'Synthetic samples. The two dot strips and their steps use the same 35 values per group.\nThe two lower panels share 700 coordinate pairs and the same axis limits.',
+        'Synthetic data. Violins and empirical steps share 35 values per group. Marks show medians.\n'
+        'Gaussian bandwidth 0.30, equal peak widths. Both lower panels show the same 700 pairs.',
     )
     return fig
 
@@ -363,7 +363,7 @@ def main():
             'Title': 'Visual forms and palette collections',
             'Author': 'APS Quantum Writing',
             'CreationDate': stamp,
-            'ModDate': stamp,
+            'ModDate': datetime(2026, 12, 1, tzinfo=timezone.utc),
         },
     ) as pdf:
         for make in [palette_page, marks_page, distribution_page, layers_page, scalar_page]:

@@ -1,0 +1,51 @@
+{
+  "version": "1.3.0",
+  "date": "2026-12-01",
+  "base_tag": "v1.2.6",
+  "base_commit": "bebb7ef543f636e7bba42030b3d2e689b6d293bb",
+  "release_integration": {
+    "scope": "Executed on December 1 against the release source and an independently extracted installation candidate.",
+    "source_skill_tests_passed": 38,
+    "extracted_skill_tests_passed": 38,
+    "release_builder_tests_passed": 16,
+    "skill_frontmatter": "Passed.",
+    "distribution": {
+      "installed_payload_files_including_manifest": 230,
+      "repository_source_files": 263,
+      "release_assets_including_checksum_file": 5,
+      "checks": "Checked both ZIPs for CRC errors, unsafe or duplicate paths, exact member sets, and byte equality with the Git index. Verified the internal and external SHA-256 manifests."
+    },
+    "figures": {
+      "plan": "Validated the bundled schematic plan structure.",
+      "data_gallery": "Regenerated the five-page PDF from the extracted package and matched every byte with the shipped gallery.",
+      "gallery_sha256": "91cf670a701ee26338af3546e4fac652bf8512b9cf4278695ab97da31dba3062",
+      "comparison": "Rendered the gallery and its v1.2.6 counterpart at 120 dpi. Pages 1, 2, 4 and 5 matched pixel for pixel. Inspected page 3 with two violin distributions, their empirical steps, and the paired-coordinate scatter and hexagonal counts.",
+      "schematic": "Regenerated the synthetic Floquet example as PDF, PNG and SVG."
+    },
+    "typesetting": {
+      "engine": "pdfLaTeX, REVTeX 4.2f (2022/06/05). Verified the class in the logs and the loaded class path in the recorder output.",
+      "passes_per_source": 2,
+      "complete_manuscripts": {
+        "inputs": "tests/heading-routes/",
+        "sources": 11,
+        "journal_article_types": ["PRL Letter", "PRA Letter", "PRA Regular Article", "PRB Letter", "PRB Regular Article", "Physical Review Applied Letter", "Physical Review Applied Regular Article", "Physical Review Research Letter", "Physical Review Research Regular Article", "PRX Research Article", "PRX Quantum Research Article"],
+        "result": "All eleven final PDFs contained the complete source abstract. Verified four headings in order in each PDF, including punctuation, fonts, body baseline or displayed Roman numbering. The PRL fixture had 336 abstract characters and the PRA Letter fixture had five abstract sentences. All final logs were free of warnings.",
+        "visual_inspection": ["PRL Letter", "PRA Letter", "PRA Regular Article"]
+      },
+      "public_typography_examples": {
+        "inputs": "assets/heading-examples/",
+        "sources": 5,
+        "layout_assertions_passed": 120,
+        "layout_assertions_executed": 120,
+        "result": "All five final logs were clean. Checked PRL run-in dashes, non-PRL Letter periods, upright body text on the shared baseline, and alignment, numbering and fonts through the Regular Article third level. Visually inspected the five pages.",
+        "preview": "Rebuilt the combined PDF after identifying line-break differences in the old preview on pages 1 and 4. Every new preview page matches the corresponding fresh single-page PDF at 120 dpi.",
+        "preview_sha256": "b73fdbed5cb80c7123256c65ed3864cefccc4eaedeffb9ea3032bb8e233727e4"
+      }
+    }
+  },
+  "inherited_evidence": {
+    "historical_tex_suite": {"sources": 29, "assertions": 32, "rerun_for_1_3_0": false},
+    "october_evidence_archive": "The October 20 verification ZIP is retained byte for byte with its original date. The five public sources were compiled again for 1.3.0 as recorded above.",
+    "editorial_readings_and_trials": "The original 700-paper index, the 21-paper passage review, the November 27 review of 14 abstracts, and earlier model-writing trials retain their dated records. These were not repeated during release integration."
+  }
+}

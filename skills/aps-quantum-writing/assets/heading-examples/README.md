@@ -1,6 +1,6 @@
 # APS heading typography examples
 
-These are synthetic layout examples, not research papers, scientific results, official APS templates, or publisher-identical facsimiles. Heading presence and wording are author choices. Do not insert Introduction, Conclusions, or Outlook automatically.
+These synthetic layout examples illustrate typography. For a full new manuscript follow the [current heading choice](../../references/microtypography.md#headings-for-a-complete-manuscript). The two unheaded PRL fixtures preserve historical layout comparisons. The demonstration preamble in the selected-headings fixture describes the example itself. In a manuscript, Introduction immediately follows the front matter.
 
 ## Rebuild
 
@@ -14,7 +14,7 @@ bash build-preview.sh
 
 Five individual PDFs appear in `build/`. Each source is compiled twice. Alternatively, run `pdflatex prl-chosen-headings.tex` twice. Keep both helper files next to the sources. All input paths are relative; no original workspace path is required.
 
-The combined five-page PDF is supplied separately. It is a straightforward concatenation in this order:
+The combined five-page PDF supplied with 1.3.0 was assembled from the five REVTeX 4.2f builds on December 1, 2026. Each page was checked against its individual PDF. The pages appear in the following order.
 
 1. `prl-chosen-headings.tex`: optional PRL headings, main/secondary/deeper levels, Conclusions, Note added, acknowledgments, and data availability.
 2. `prl-unheaded-opening.tex`: no Introduction title; author-selected descriptive heading and Outlook.

@@ -1,0 +1,34 @@
+\documentclass[aps,prx,reprint,amsmath]{revtex4-2}
+
+\begin{document}
+\title{Separating leakage from bulk absorption by reversing the drive phase}
+\author{Synthetic layout example}\noaffiliation
+\date{December 1, 2026}
+
+\begin{abstract}
+Two configurations of a simulated resonator have equal linewidths. The response still distinguishes leakage from bulk absorption when the drive phase is reversed. Leakage changes sign while absorption retains its value, so the odd response isolates leakage and the even response recovers bulk absorption.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+The two configurations of the simulated resonator look identical when characterized only by their linewidth. Each response contains contributions from leakage and bulk absorption. To separate them, we need to know which part of the response follows a reversal of the drive phase and which part survives averaging over the two phases.
+
+\section{Response under phase reversal}
+Let \(R_+\) and \(R_-\) denote the responses at a reference drive phase and its reverse. At the reference phase, write \(A\) for the bulk absorption contribution and \(L\) for the signed leakage contribution. In the simulation, reversing the phase preserves \(A\) and takes \(L\) to \(-L\). The two responses therefore satisfy
+\begin{equation}
+  R_+ = A + L, \qquad R_- = A - L .
+\end{equation}
+Either phase alone gives one relation between the two contributions. Reversing the sign of the leakage term supplies a second, independent relation.
+
+\section{Odd and even response}
+Adding the responses cancels the signed leakage and counts absorption twice. Subtraction instead cancels absorption and retains twice the leakage at the reference phase. With \(R_+\) first in the difference, the odd and even components are
+\begin{align}
+  R_{\mathrm{odd}}  &= \frac{R_+ - R_-}{2} = L, \\
+  R_{\mathrm{even}} &= \frac{R_+ + R_-}{2} = A .
+\end{align}
+The two components also reconstruct the original phase responses through \(R_{\pm}=R_{\mathrm{even}}\pm R_{\mathrm{odd}}\).
+
+\section{Conclusions}
+The two simulated configurations share a linewidth, but the phase pair retains the distinction between leakage and bulk absorption. The half-difference gives the leakage contribution at the reference phase, and the mean recovers bulk absorption.
+
+\end{document}

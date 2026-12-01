@@ -2,9 +2,9 @@
 
 ## Abstract focus
 
-For abstract drafting or revision, read [Abstract narrative](abstract-narrative.md): route by journal, article type, and contribution; connect the supported physical answer to its evidence and meaning; check both sentence continuity and the whole argument. Follow the matching profile there; the present file retains its other manuscript guidance.
+In a Regular Article, identify the precise model, observable or guarantee and the assumptions on which the result depends. For a **PRA Letter**, including a request to tighten one, use 1–2 sentences for the problem, one for the finding, 2–3 for how it was obtained and one for its broader context or warranted outlook. Give the finding its own sentence. A measured operating point and a predicted crossover can support a final judgment about when the method helps. Read the final paragraph in this order before delivery. [PRA editorial](https://journals.aps.org/pra/edannounce/10.1103/PhysRevA.107.010001) and [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).
 
-For headings, consult [Heading microtypography](microtypography.md) using `journal=PRA + article_type + heading_role`. Regular Articles use a displayed, numbered body hierarchy; a Letter's principal body headings use italic run-in `Heading.`. Choose heading names and their presence to serve the argument. For Letter DAS/appendices, distinguish the official requirements from observed production style.
+Use visible Introduction and Conclusions headings. A Regular Article displays numbered principal headings beginning with `I. INTRODUCTION`. A Letter uses unnumbered italic run-in `Introduction.` and `Conclusions.` with upright text after a space. Letter data availability and appendices have their own production conventions. See the [journal heading table](microtypography.md#headings-for-a-complete-manuscript).
 
 A Regular Article permits a clear development of the model, definitions, construction, and tests. Show the reader which relationship in a derivation produces the physical result and what an example actually tests. Independent proofs for different code families or models can proceed in parallel: explain their shared intuition together while retaining the necessary steps in each proof.
 

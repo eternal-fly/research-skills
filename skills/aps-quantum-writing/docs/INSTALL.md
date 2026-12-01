@@ -6,7 +6,7 @@ This is a file-based agent skill, not a desktop executable or a Python package. 
 
 ### A. Versioned ZIP (recommended)
 
-1. Download `aps-quantum-writing-1.2.6.zip` and its SHA-256 checksum from the repository's [v1.2.6 release](https://github.com/eternal-fly/research-skills/releases/tag/v1.2.6).
+1. Download `aps-quantum-writing-1.3.0.zip` and its SHA-256 checksum from the repository's [v1.3.0 release](https://github.com/eternal-fly/research-skills/releases/tag/v1.3.0).
 2. Verify the checksum using your operating system's checksum utility.
 3. Extract the ZIP. The resulting folder must contain `SKILL.md` directly, with `references`, `assets`, `scripts`, `docs`, and the license beside it.
 4. Place the complete folder in a location supported by your agent, or use the manual route below.
@@ -44,7 +44,7 @@ A chat interface that cannot read the folder cannot automatically follow its rel
 
 ### D. Source checkout
 
-Clone the public repository into a new directory. Use the `v1.2.6` tag for a reproducible released snapshot; use the default branch only if you intentionally want subsequent development. In the multi-skill repository, use `skills/aps-quantum-writing` as the skill folder. Do not run an unreviewed remote shell installer.
+Clone the public repository into a new directory. Use the `v1.3.0` tag for a reproducible released snapshot; use the default branch only if you intentionally want subsequent development. In the multi-skill repository, use `skills/aps-quantum-writing` as the skill folder. Do not run an unreviewed remote shell installer.
 
 ## Requirements by task
 
@@ -71,7 +71,7 @@ Dependencies are optional for instruction-only use. Versions actually tested are
 
 ## Verify installation
 
-Ask for a short plan for a PRL manuscript with an unheaded introduction. A correct response preserves the unheaded choice, identifies the central scientific question, and distinguishes selected PRL run-in headings from other Letters' period-ended headings. The skill must not insert a fixed chapter list.
+Ask for the opening and closing of a complete PRL Letter. Both should carry visible italic run-in headings ending in an em dash. Repeat for a PRA Letter and a PRA Regular Article to check the period-ended and displayed, numbered forms.
 
 For a stronger check, follow [validation](VALIDATION.md). A discovery check is not a scientific or visual quality audit.
 

@@ -18,9 +18,9 @@ Before outlining, use [conceptual unity](conceptual-unity.md) to select and prio
 
 ## Abstract: develop the physical answer into a continuous argument
 
-Require the core contribution, core method, and core reasoning to remain visible and logically connected in the final paragraph. Narrative fluency cannot compensate for a missing central method. Compress routine steps, not the decisive scientific idea or the evidence and reasoning connecting it to the result. Check both scientific rigor and natural information order.
+In a complete draft give the Introduction and Conclusions visible headings in the target journal's form. For the abstract, read the title, central results and concluding judgment together. After shortening, recover each indispensable finding, its decisive method or comparison, and the condition that makes the finding true from the final paragraph alone.
 
-For abstract drafting or revision, read [Abstract narrative](abstract-narrative.md): route by journal, article type, and contribution; connect the supported physical answer to its evidence and meaning; check both sentence continuity and the whole argument. Read this reference before treating the abstract as a list of required ingredients. A local edit need not rewrite valid surrounding prose.
+Apply the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper) and the target journal profile, including when tightening a supplied abstract. Preserve the scope of a request limited to proofreading.
 
 ## Introduction: develop the problem fully, rather than expanding the abstract
 

@@ -4,17 +4,17 @@
 
 APS Quantum Writing is an English-language agent skill for planning, writing, and illustrating quantum and related physics research. It keeps the scientific argument, evidence, prose, and final layout connected throughout a manuscript workflow.
 
-**Author:** Luofei Wang · **Version:** 1.2.6 · **License:** custom noncommercial source-available terms; see [LICENSE](LICENSE).
+**Author:** Luofei Wang · **Version:** 1.3.0 · **License:** custom noncommercial source-available terms; see [LICENSE](LICENSE).
 
 > This project is source-available, not OSI-approved open-source software. Noncommercial use and private modifications are permitted. Commercial use and public redistribution/repackaging require separate permission, subject to the license's platform and third-party exceptions. Ordinary research outputs are treated separately.
 
-See the [1.2.6 release report](docs/RELEASE-1.2.6.md) and the [introduction and conclusion passage review](evidence/paragraph-order-review.md) for guidance on paragraph order across seven journals. For figures, see the [visual forms and palette collections](references/data-figures.md) and [illustrated gallery](assets/data-figures/gallery.pdf). The earlier [figure-planning revision](docs/FIGURE-REVISION-2026-10-22.md) remains available.
+The [1.3.0 release report](docs/RELEASE-1.3.0.md) covers visible headings by journal and article type, complete abstracts and the choice of data display. The [passage review](evidence/paragraph-order-review.md) covers paragraph order across the seven journals. For figures, see the [visual forms and palette collections](references/data-figures.md) and [illustrated gallery](assets/data-figures/gallery.pdf). The earlier [figure-planning revision](docs/FIGURE-REVISION-2026-10-22.md) remains available.
 
 Version 1.2.2 includes the [short-format wording refinement](docs/PROSE-FOLLOWUP-2026-10-28.md) and the stronger [direct scientific prose rule](references/prl-direct-prose.md). The [1.2.1 package refresh record](docs/RELEASE-REFRESH-1.2.1-2026-10-28.md) remains available as dated release history.
 
 ## Start here
 
-1. Download `aps-quantum-writing-1.2.6.zip` and its checksum from the [v1.2.6 release](https://github.com/eternal-fly/research-skills/releases/tag/v1.2.6).
+1. Download `aps-quantum-writing-1.3.0.zip` and its checksum from the [v1.3.0 release](https://github.com/eternal-fly/research-skills/releases/tag/v1.3.0).
 2. Keep the complete `aps-quantum-writing` folder together. Read [installation](docs/INSTALL.md) for project-local, personal, and manual use.
 3. Ask your agent to read [SKILL.md](SKILL.md), then provide the manuscript, derivations/data, intended journal, and article type.
 
@@ -22,7 +22,7 @@ Version 1.2.2 includes the [short-format wording refinement](docs/PROSE-FOLLOWUP
 Use aps-quantum-writing to develop this manuscript for PRL.
 Start from the existing scientific results. Identify the central question,
 plan the argument and figures, and continue through drafting and final review.
-Choose headings according to the argument; do not force Introduction or Conclusion labels.
+Give the complete manuscript visible Introduction and Conclusions headings in the style of its journal and article type.
 Use only verified references and supplied or reproducibly computed data.
 ```
 
@@ -72,7 +72,7 @@ The [release validation](docs/RELEASE-1.2.0.md) separates newly executed manuscr
 - [Abstract narrative guide](references/abstract-narrative.md): contribution, core method, reasoning, and journal/article-type choices; [evidence and scope](references/abstract-evidence.md).
 - [1.2.0 validation](docs/RELEASE-1.2.0.md): full-manuscript and Supplement behavior checks, figure smoke test, and execution boundaries.
 - [1.1.0 validation](docs/RELEASE-1.1.0.md): preserved earlier abstract and heading evidence.
-- [Five-page heading PDF](assets/heading-examples/APS-heading-layout-examples.pdf): optional PRL headings, unheaded openings, no main-text headings, Regular hierarchy, and non-PRL Letter typography.
+- The [five-page heading PDF](assets/heading-examples/APS-heading-layout-examples.pdf) compares historical layouts, including unheaded PRL openings. For a full draft follow the [current journal heading table](references/microtypography.md#headings-for-a-complete-manuscript).
 - [Editable heading sources](assets/heading-examples/README.md).
 - [Synthetic data-plot captions](assets/figure-examples/CAPTIONS.md) and [mechanism example captions](assets/mechanism-examples/captions.md).
 

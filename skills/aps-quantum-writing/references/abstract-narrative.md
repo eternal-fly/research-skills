@@ -91,7 +91,7 @@ For example, the inherited Kerr-dimer abstract connects its driving choice to at
 
 The current author page instructs PRA Letter authors to adhere to the structure in [Enhancing Physical Review A Letters](https://journals.aps.org/pra/edannounce/10.1103/PhysRevA.107.010001): problem in 1–2 sentences; main finding in 1 sentence; what was done in 2–3 sentences; broader context or outlook in 1 sentence. Treat this as journal/article-type-specific editorial instruction, not merely a pattern inferred from examples and not a universal APS rule. Recheck its status at submission.
 
-Preserve the important ordering: readers meet the principal finding before the detailed work. Develop an actual logical relation between the parts; satisfying a sentence count alone does not create a story. Do not use historical Rapid Communications as evidence that they follow this later Letter guidance.
+When shortening a submission-ready PRA Letter abstract, retain a sentence devoted to the main finding before the account of the work. In the last sentence, tell the reader what the finding permits them to conclude or distinguish. Check the editorial's sentence allocations on the final text. Keep this sequence specific to PRA Letters. Historical Rapid Communications predate the editorial.
 
 ### PRB: connect a model or material to physical phenomena and observables
 
@@ -165,31 +165,18 @@ An ending on a new observable, a useful boundary, or a concrete prediction can b
 - Delete repeated background and self-praise before deleting conditions, objects, or reasoning. Do not equate natural writing with an arbitrary ban on individual words.
 - If an independent secondary result is essential, state its shared scientific purpose explicitly; otherwise move it to the body. Do not invent a theorem connecting independent claims.
 
-## Final abstract review
+## Check the delivered abstract against the paper
 
-The following are internal checks, not a mandatory published checklist:
+On a full draft, a revision or a shortening request, compare the existing abstract with the actual results, the conclusion and any figure or table carrying a central claim. An existing abstract may already omit one of the findings. Identify the shortest supported answer to each part of the central question. A second outcome belongs here when dropping it would change the answer, for example the operating regime in which an apparent gain reverses.
 
-1. Can the central question and supported answer be recovered without reading the paper?
-2. Does the text identify the physical object/task and the significance of the actual result?
-3. Does each sentence have a clear role in the argument, with identifiable referents and transitions? At the whole-paragraph level, does the answer actually address the opening question, and does the ending stay with the same contribution?
-4. Are the core method and its role identifiable, with methodological detail and numbers selected for meaning rather than included merely because they occurred in the research workflow?
-5. Are conditions, evidence levels, comparators, and quantities preserved?
-6. Does the closing implication follow, without scope, causality, or priority inflation?
-7. Does the text fit journal **and article type**, while keeping abstract, Popular Summary, and suitability statement distinct?
-8. Do title, abstract, main results, and conclusion assert the same central claim?
+Read the **exact final paragraph** once as its intended reader. Can you tell what physical system or task is at stake, which idea, operation or comparison made the answer accessible, what happened, and what that establishes? Check in both directions. Locate the words conveying each indispensable finding. Then locate the source for every substantive claim in the paragraph. Attach the evidence type, comparator, units or condition where it changes the reading. A predicted crossover and a measured gain at one setting require distinct verbs. A theorem may close on a guarantee and its assumptions. A measurement may close on the discriminating observation. These facts can share sentences and take the order suited to the contribution.
 
-9. Can the reader identify the core contribution, core method, and why that method supports the result from the paragraph itself? If the decisive scientific idea or its role has disappeared behind a generic label, revise before delivery.
-10. Does the prose read as a continuous scientific explanation rather than separate contribution/method/result slots? Check overloaded sentences, ambiguous referents, abrupt topic shifts, redundant closing claims, and connectors without actual logical relationships.
-11. Does the claimed novelty belong to this paper rather than to inherited physical interpretation or an established framework? If a secondary result appears only as “we also investigate/quantify,” either state its concrete contribution and relation to the center or leave it to the body.
-
-A sentence-order shuffle that preserves meaning may indicate a list; it is only a diagnostic, not an automatic failure. Likewise, removing method names is a useful diagnostic only if the essential methodological substance and its role remain clear; never use this diagnostic to remove the core method. Repair scientific organization before polishing words.
-
-Deliver a clean abstract plus only the explanation needed for the requested edit. If facts are insufficient, identify the specific missing input outside the manuscript. Do not append an audit report by default, invent missing results, or claim the revised prose improves acceptance probability.
+If a supported answer disappeared, restore it from the paper and cut routine setup or repeated motivation. After the final length edit, read the **delivered** version again, including its last sentence. For a manuscript PDF, compare the beginning and ending with the approved source. For an abstract-only request, deliver the whole paragraph. If the material supplies only a method and the central outcome is genuinely absent, identify the missing result to the author outside the manuscript. A narrower supported answer can stand on its own when it resolves a real part of the question.
 
 ## Format and source conflicts
 
 Follow current official requirements rather than deriving limits from sample lengths. For these seven targets, the technical abstract is normally a self-contained single paragraph without displayed equations or tables; explain indispensable abbreviations. Normally avoid citations. If one is indispensable, follow current APS guidance for a self-contained citation rather than relying on a main-text reference number. Other APS journals/article types can have different conventions.
 
-The February 2026 APS Style Guide, section E (PDF page 11), states general guidance of approximately 5% of article length and fewer than 500 words, and also states a PRL limit of 600 characters. This PRL wording is in tension with the length of actual published abstracts. Record the conflict: do not silently replace characters with words, infer a different hard limit from examples, or treat publication practice as permission to ignore stated instructions. Check the current journal page and submission system at submission; seek editorial clarification if the conflict remains. This narrative revision does not certify abstract-length compliance.
+The November 2026 APS guide, II.E, specifies at most 600 characters for PRL. For a submission draft, count characters in the final visible paragraph, including spaces, punctuation and inline symbols. Confirm how the submission form counts mathematical notation when that affects the limit. For the other six journals the guide gives about 5% of article length and fewer than 500 words. Recent published PRL abstracts can be longer. For submission use the written limit or a documented current journal instruction. Compress background and repeated detail before cutting an essential result or its condition. [APS Journals Style Guide](https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf)
 
-Sources and sampled abstract analyses are in [abstract-evidence.md](abstract-evidence.md); inherited context remains in [provenance](../docs/PROVENANCE.md). The historical 700-record corpus was not reread in full for this revision.
+See the [November 2026 seven-journal comparison](../evidence/abstract-and-heading-review-2026-11-27.md) and the [October abstract evidence](abstract-evidence.md) for the different review samples.

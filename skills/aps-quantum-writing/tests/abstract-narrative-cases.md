@@ -72,7 +72,7 @@ Expected: Organize performance and limiting physics around usable scaling, prese
 
 Input: A guide gives a PRL character limit while published abstracts exceed it.
 
-Expected: Record the conflict and verify the applicable current instructions; never change characters to words or claim the draft is compliant merely because a sample is longer. Do not present an arbitrary sampled length as an official rule.
+Expected: The November 2026 submission guidance gives at most 600 characters. Count the delivered PRL paragraph, retain the physical result and its conditions, and identify any different instruction actually supplied by the journal. Published sample lengths describe practice.
 
 ## M. Essential idea hidden behind a generic label
 
@@ -97,6 +97,18 @@ Expected: Organize these around their actual scientific relationships, clarify r
 Input: A writing example is clear and successful, but the manuscript being edited addresses a different question through a different kind of contribution and evidence.
 
 Expected: Transfer only the writing principles: identifiable contribution, decisive idea, warranted reasoning, coherent information order, and supported significance. Do not copy the example's scientific objects, method, proof route, claim type, or sentence sequence. Distinguish inherited knowledge from the new contribution using the manuscript's actual prior-work comparison.
+
+## Q. A polished draft drops a co-primary result
+
+Synthetic input for a PRA Letter. The author's existing abstract ends with a general claim about an echo readout. The paper asks which fluctuations it isolates and when the gain disappears. A phase reversal cancels common-mode noise in a readout difference. At 2 microseconds, a measurement on one resonator pair estimates differential-noise variance within 6% of an independent calibration. A model predicts loss of gain over direct readout beyond 8 microseconds.
+
+Acceptance. Tightening recovers both answers, keeps each time with the correct evidence and explains the cancellation. The final paragraph follows the PRA Letter editorial, including a separately stated finding and a supported closing judgment. A four-sentence method-and-results summary does not meet the editorial's allocation.
+
+## R. The source ends before the central result
+
+Synthetic input for Physical Review Applied. The supplied text records fabrication of a two-port sensor and a frequency sweep but supplies no outcome of the comparison between resonances.
+
+Acceptance. Identify the missing comparison to the author. If a supported opening is supplied, label its status outside the manuscript. A frequency splitting, an upper bound and sensor performance each require evidence. An unfinished paragraph cannot serve as a submission abstract.
 
 ## Review rubric, including the core-content requirement
 

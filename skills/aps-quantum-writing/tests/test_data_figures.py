@@ -95,10 +95,23 @@ class DataFigureTests(unittest.TestCase):
             points.lines[0].get_xdata(), [rect.get_width() for rect in bars.patches]
         )
         self.assertTrue(all(rect.get_x() == 0 for rect in bars.patches))
+
+    def test_violins_and_empirical_steps_use_the_same_samples(self):
         d = distribution_page()
         self.addCleanup(plt.close, d)
-        for sample, step in zip(d.axes[0].collections, d.axes[1].lines):
-            np.testing.assert_allclose(np.sort(sample.get_offsets()[:, 0]), step.get_xdata()[1:-1])
+        density, steps = d.axes[:2]
+        bodies = [c for c in density.collections if isinstance(c, mpl.collections.PolyCollection)]
+        medians = [c for c in density.collections if isinstance(c, mpl.collections.LineCollection)]
+        self.assertEqual((len(bodies), len(medians), len(steps.lines)), (2, 2, 2))
+        for j, (body, median, step) in enumerate(zip(bodies, medians, steps.lines)):
+            sample = step.get_xdata()[1:-1]
+            points = body.get_paths()[0].vertices
+            levels = np.unique(points[:, 1])
+            np.testing.assert_allclose(levels[[0, -1]], [sample.min(), sample.max()])
+            np.testing.assert_allclose(median.get_segments()[0][:, 1], np.median(sample))
+            width = np.array([np.abs(points[points[:, 1] == level, 0] - j).max() for level in levels])
+            kernel = np.exp(-0.5 * ((levels[:, None] - sample) / 0.30) ** 2).mean(axis=1)
+            np.testing.assert_allclose(width / width.max(), kernel / kernel.max())
         self.assertEqual(len(d.axes[2].collections[0].get_offsets()), 700)
         self.assertEqual(d.axes[3].collections[0].get_array().sum(), 700)
 
