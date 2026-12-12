@@ -1,13 +1,19 @@
 ---
 name: aps-quantum-writing
 description: Use when writing, restructuring, or formatting quantum-research manuscripts and scientific figures for PRL, PRA, PRB, PRX Quantum, Physical Review Applied, Physical Review X, or Physical Review Research.
+metadata:
+  version: "1.4"
 ---
 
 # APS Quantum Research: Planning, Writing, and Figures
 
-See [VERSION](VERSION) for the current release and the [usage guide](USE_GUIDE.md) for a quick start.
+See [VERSION](VERSION) for the installed build and the [usage guide](USE_GUIDE.md) for a quick start.
 
 Connect the manuscript and its figures through one central physical question: where existing explanations fall short, what answer the evidence provides, and how that answer changes understanding. Preserve the source manuscript's facts, mathematical meaning, and strength of evidence. Write directly, develop the necessary background, and let scientific purpose determine the figures.
+
+## Scientific judgment and scope
+
+For a new claim or a substantive reframing, assess what the evidence would justify before settling on a story. Compare the strongest plausible alternative, the observation that could distinguish it, and what changes if a central result is removed. If the preferred interpretation fails, narrow it or keep the explanations separate. Do not invent a unifying mechanism. Give an independent verdict when asked to review. An exploratory comparison or a discussion of alternatives can end in chat. Preserve the requested editing scope, and synchronize the full manuscript only for a complete revision or delivery.
 
 ## Three conditional branches
 
@@ -24,6 +30,8 @@ Draw all four thin sides of each rectangular data panel, including quantitative 
 When revising an introduction or conclusion, use the Writing branch to [close the introduction](references/branch-writing.md#closing-the-introduction) and [open the conclusion](references/branch-writing.md#opening-the-conclusion). Consult the selected journal profile for examples of how the order changes with the contribution.
 
 PLANNING coordinates WRITING and FIGURES for a complete manuscript. These are the only three top-level branches. The user's existing choices of journal, language, data, structure, and layout take precedence.
+
+Keep the estimate, decisive comparison, independent sample size, uncertainty and material limitations near the inference. For run lists, random seeds, uncertainty, failed trials or long sweeps, apply [results and reproducibility](references/branch-writing.md#results-and-reproducibility). Preserve the details in an actual, referenced destination. For data artwork, [measure the final layout](references/figure-style.md#measure-the-inserted-layout) and inspect the exported pixels. Keep the scope of local edits and faithful translations intact.
 
 ## Abstract tasks: use the dedicated writing reference
 

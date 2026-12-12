@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4 (2026-12-12)
+
+Keep decisive statistics, uncertainty, failed trials and selection effects with the inference. Move repetitive records to a linked and verified destination. Test competing explanations before organizing a manuscript around one claim. Review figures at insertion size for oversized text, clipping, white space, adjoining panels, colorbars and crowded ticks. [Examples and checks](docs/RELEASE-1.4.md)
+
 ## 1.3.1 (2026-12-01)
 
 Four thin spines enclose rectangular data panels and quantitative insets. The plotting helper places a readable key inside the axes whenever a clear rectangle fits. A crowded panel uses an exterior gutter. The gallery and examples demonstrate both outcomes. [Plotting rules](references/figure-style.md#data-frames-and-legend-placement) · [Release checks](evidence/public-release-validation-1.3.1.json)

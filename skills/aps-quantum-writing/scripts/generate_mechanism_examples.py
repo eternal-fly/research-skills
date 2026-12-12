@@ -49,7 +49,7 @@ def label(ax,letter):
 
 
 def stamp(fig):
-    fig.text(.99,.012,'Synthetic linear model',ha='right',fontsize=7,color='#555555')
+    fig.text(.986,.024,'Synthetic linear model',ha='right',fontsize=8.25,color='#555555')
 
 
 def run(out):
@@ -59,14 +59,15 @@ def run(out):
         w=np.linspace(-2,2,601);d=np.linspace(-1,1,301);g=.1
         z=abs(response(w[None,:],d[:,None],g))**2
         fig=plt.figure(figsize=footprint('double',69))
-        gs=fig.add_gridspec(1,3,width_ratios=[1.75,.055,1],left=.095,right=.98,bottom=.24,top=.90,wspace=.34)
-        ax=fig.add_subplot(gs[0]);cax=fig.add_subplot(gs[1]);cut=fig.add_subplot(gs[2])
+        ax=fig.add_axes([.078,.207,.49,.677])
+        cax=fig.add_axes([.599,.207,.013,.677])
+        cut=fig.add_axes([.72,.207,.258,.677])
         im=ax.pcolormesh(w,d,z,cmap='cividis',shading='nearest',norm=LogNorm(vmin=.01,vmax=4),rasterized=True)
         ax.axhline(0,color='white',ls='--',lw=.8)
         ax.text(.025,.91,r'Cut: $\Delta=0$',transform=ax.transAxes,color='white',fontsize=8)
         ax.set(xlabel=r'Drive frequency $\omega/\kappa_a$',ylabel=r'Detuning $\Delta/\kappa_a$')
         cb=fig.colorbar(im,cax=cax,ticks=[.01,.1,1,4]);cb.ax.tick_params(labelsize=8)
-        cb.ax.set_title(r'$|a|^2$',fontsize=9,pad=9)
+        cb.ax.set_title(r'$|a|^2$',fontsize=9,pad=6)
         cb.ax.set_yticklabels(['0.01','0.1','1','4'])
         cut.plot(w,abs(response(w,0,0))**2,'--',color=COLORS[1],label=r'$g=0$')
         cut.plot(w,abs(response(w,0,g))**2,color=COLORS[0],label=r'$g=0.1$')
@@ -77,7 +78,7 @@ def run(out):
 
         # Eigenvalue trajectories are computed, not arbitrary arrows or cartoon poles.
         fig,ax=plt.subplots(figsize=footprint('single',82))
-        fig.subplots_adjust(left=.24,right=.95,bottom=.22,top=.92)
+        fig.subplots_adjust(left=.16,right=.973,bottom=.178,top=.966)
         gg=np.linspace(0,.6,601)
         # Analytic branch follows exact characteristic equation at Delta=0.
         root=np.sqrt((.23**2-gg**2).astype(complex))
@@ -95,14 +96,14 @@ def run(out):
         # Time-domain cross-check: transfer and tail, with the identical uncoupled control.
         t=np.linspace(0,80,801);v=evolution(t,.1);v0=evolution(t,0)
         fig,axs=plt.subplots(1,2,figsize=footprint('double',68))
-        fig.subplots_adjust(left=.095,right=.975,bottom=.24,top=.91,wspace=.33)
+        fig.subplots_adjust(left=.075,right=.975,bottom=.207,top=.897,wspace=.31)
         axs[0].plot(t,abs(v[:,0])**2,color=COLORS[0],label=r'$|a|^2$, $g=0.1$')
         axs[0].plot(t,abs(v[:,1])**2,color=COLORS[2],label=r'$|b|^2$, $g=0.1$')
         axs[0].plot(t,abs(v0[:,0])**2,'--',color=COLORS[1],label=r'$|a|^2$, $g=0$')
         zoom=axs[0].inset_axes([.43,.25,.52,.25])
         zoom.plot(t,abs(v[:,1])**2,color=COLORS[2]);zoom.set(xlim=(0,15),ylim=(0,.025))
-        zoom.set_xticks([0,5,10,15]);zoom.set_yticks([0,.02]);zoom.tick_params(labelsize=7)
-        zoom.set_title(r'$|b|^2$ (zoom)',fontsize=7,pad=3)
+        zoom.set_xticks([0,5,10,15]);zoom.set_yticks([0,.02]);zoom.tick_params(labelsize=8.25)
+        zoom.set_title(r'$|b|^2$ (zoom)',fontsize=8.25,pad=3)
         axs[0].set(xlim=(0,15),ylim=(0,1.04),xlabel=r'Time $\kappa_a t$',ylabel='Mode energy (normalized)')
         axs[1].semilogy(t,np.sum(abs(v)**2,axis=1),color=COLORS[0],label=r'Total, $g=0.1$')
         axs[1].semilogy(t,np.sum(abs(v0)**2,axis=1),'--',color=COLORS[1],label=r'Total, $g=0$')

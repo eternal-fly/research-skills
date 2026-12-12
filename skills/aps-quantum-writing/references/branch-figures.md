@@ -6,6 +6,8 @@ For a rectangular data plot or quantitative inset, draw the four thin axis spine
 
 For new or substantially reorganized figures, use the fixed [figure planning record](figure-planning-record.md). Start from the physical comparison, then assign panel roles and bind them to the existing data provenance chain. For quantum tasks, consult only the relevant [quantum figure recipe](quantum-figure-recipes.md); recipes do not prescribe a figure count or require every role.
 
+For data plots, use [final-size layout checks](figure-style.md#measure-the-inserted-layout) on the rendered output. Check the tick labels at every corner, their distance to the frame and the gap between neighboring panels before changing fonts. Keep the scale, error bars and units fixed when repairing a space problem. If a colorbar shrinks one panel out of alignment, reserve a separate column for it. Inspect the result again after placement in the paper.
+
 ## From a claim to discriminating evidence
 
 Identify the supported physical judgment, the observations that enter it, and the comparable conditions. An ordered scan, a set of independent samples, a field on two coordinates and a collection of estimates with uncertainty have different data requirements. Keep the unit of observation, coordinates, masks and uncertainty explicit.

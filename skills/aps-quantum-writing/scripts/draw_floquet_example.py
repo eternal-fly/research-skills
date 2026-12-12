@@ -83,7 +83,7 @@ def draw(output):
         label(76.2, 50.5, r'$Z_1$', 10.4)
 
         # A compact calculated data inset makes the measured observable explicit.
-        left, bottom, plot_w, plot_h = 40.0, 9.0, 40.1, 19.7
+        left, bottom, plot_w, plot_h = 40.0, 10.2, 40.1, 19.7
         trace = fig.add_axes([left / width, bottom / height, plot_w / width, plot_h / height])
         n = np.arange(9)
         for p, c, ls, marker, face in [(0., ink, '--', 'o', 'white'), (.18, colors['loop'], '-', 's', colors['reset'])]:
@@ -92,14 +92,15 @@ def draw(output):
                        markerfacecolor=face, markeredgecolor=c, markeredgewidth=.7, clip_on=False,
                        label=fr'$p={p:g}$', zorder=4 if p==0 else 3)
         trace.set(xlim=(-.2,8.2), ylim=(-1.05,1.08), xticks=[0,4,8], yticks=[-1,0,1])
-        trace.tick_params(labelsize=8.0, colors=ink, length=2.3, pad=2)
+        trace.tick_params(labelsize=8.0, colors=ink, length=2.3)
         for spine in trace.spines.values():
             spine.set_color(ink)
         trace.set_xlabel('Period', fontsize=8.5, color=ink, labelpad=0)
         label(2.0, 26.5, 'Model readout', 9.1, weight='semibold')
         label(2.0, 20.7, r'$\langle Z_1\rangle$', 12)
         data_legend(trace, fontsize=8.5)
-        export(fig, Path(output) / 'floquet-period', formats=('pdf','svg','png'), dpi=360)
+        # The top half is a circuit drawing on an axis-free canvas.
+        export(fig, Path(output) / 'floquet-period', formats=('pdf','svg','png'), dpi=360, review=False)
         plt.close(fig)
 
 

@@ -14,16 +14,12 @@ from aps_figure_style import style, size, panel, data_legend, export, COLORS
 
 def axes_finish(ax, xlabel, ylabel):
     ax.set(xlabel=xlabel, ylabel=ylabel)
-    # Math subscripts use about 70% size: increase affected label to retain height.
-    for label, text in ((ax.xaxis.label, xlabel), (ax.yaxis.label, ylabel)):
-        if '_' in text:
-            label.set_fontsize(12)
     ax.xaxis.set_major_locator(MaxNLocator(4))
     ax.yaxis.set_major_locator(MaxNLocator(4))
 
 
 def note(fig):
-    fig.text(.99, .005, 'Synthetic example', ha='right', va='bottom', fontsize=9, color='#444444')
+    fig.text(.987, .012, 'Synthetic example', ha='right', va='bottom', fontsize=8.25, color='#444444')
 
 
 def run(out):
@@ -32,12 +28,14 @@ def run(out):
         t = np.linspace(0, 5, 101)
         # PRL: vertically paired evidence; same scale, no redundant legends.
         fig, axs = plt.subplots(2, 1, figsize=size('prl'), sharex=True)
-        fig.subplots_adjust(left=.21, right=.96, bottom=.13, top=.98, hspace=.12)
+        fig.subplots_adjust(left=.17, right=.976, bottom=.129, top=.982, hspace=.1)
         for ax, gamma, letter in zip(axs, (.25, .6), ('a', 'b')):
             ax.plot(t, np.exp(-gamma*t), label=fr'$\gamma/J={gamma}$')
             ax.plot(t[::10], np.exp(-gamma*t[::10])*.94, 's', color=COLORS[1],
                     markersize=4, markerfacecolor='white', label='Comparison')
             axes_finish(ax, '', r'$P_1$')
+            # Only this short symbol needs extra scale for its numeric subscript.
+            ax.yaxis.label.set_fontsize(11.25)
             ax.set_ylim(-.05, 1.27)
             panel(ax, letter)
             ax.text(.95, .94, fr'$\gamma/J={gamma}$', transform=ax.transAxes, ha='right', va='top')
@@ -48,7 +46,7 @@ def run(out):
 
         # PRA: actual point positions shown; bars explicitly illustrative SD.
         fig, ax = plt.subplots(figsize=size('pra'))
-        fig.subplots_adjust(left=.21, right=.96, bottom=.23, top=.97)
+        fig.subplots_adjust(left=.16, right=.975, bottom=.204, top=.975)
         x = np.arange(7)
         y = np.array([.13,.26,.46,.64,.78,.85,.89])
         sd = np.array([.03,.04,.04,.03,.03,.025,.02])
@@ -61,8 +59,8 @@ def run(out):
         export(fig,out/'pra_errorbars', formats=('pdf','png','eps')); plt.close(fig)
 
         # PRB: matched heatmap scales; bin boundaries preserved (no interpolation).
-        fig, axs = plt.subplots(1,2,figsize=size('prb'))
-        fig.subplots_adjust(left=.085,right=.86,bottom=.22,top=.94,wspace=.27)
+        fig, axs = plt.subplots(1,2,figsize=size('prb'),sharey=True)
+        fig.subplots_adjust(left=.072,right=.881,bottom=.18,top=.957,wspace=.133)
         k = np.linspace(-1,1,61); e = np.linspace(-2,2,81)
         K,E=np.meshgrid(k,e)
         for ax, gap, letter in zip(axs,(.25,.75),('a','b')):
@@ -71,13 +69,14 @@ def run(out):
                          cmap='cividis',vmin=0,vmax=1,interpolation='none',rasterized=True)
             axes_finish(ax,r'Momentum $k a/\pi$',r'Energy $E/J$')
             txt=panel(ax,letter); txt.set_color('white')
-        cax=fig.add_axes([.90,.22,.018,.72]); cb=fig.colorbar(im,cax=cax)
+        axs[1].set_ylabel('')  # Both maps share the energy axis and normalization.
+        cax=fig.add_axes([.907,.18,.014,.777]); cb=fig.colorbar(im,cax=cax)
         cb.set_label(r'$A(k,E)$ (arb. units)'); cb.set_ticks([0,.5,1])
         note(fig); export(fig,out/'prb_heatmaps', formats=('pdf','png','eps')); plt.close(fig)
 
         # PRX Quantum: tutorial-friendly linked evidence, not a compulsory layout.
         fig,axs=plt.subplots(2,2,figsize=size('prx-quantum'))
-        fig.subplots_adjust(left=.095,right=.88,bottom=.12,top=.97,hspace=.45,wspace=.37)
+        fig.subplots_adjust(left=.083,right=.895,bottom=.111,top=.977,hspace=.31,wspace=.235)
         ax=axs[0,0]
         for i,(err,marker,ls) in enumerate(zip((.02,.05),('o','s'),('-','--'))):
             d=np.arange(1,9); p=(1-err)**d
@@ -97,9 +96,18 @@ def run(out):
         # Signed contours keep positive/negative regions identifiable in grayscale.
         cs=ax.contour(np.linspace(0,1,20),np.linspace(0,1,20),delta,
                       levels=[-.5,.5],colors='black',linewidths=.7,linestyles=['--','-'])
-        ax.clabel(cs,fmt='%+.1f',fontsize=9,inline=True)
+        ax.clabel(cs, fmt={-.5: '−0.5', .5: '+0.5'}, fontsize=8.25,
+                  inline=True, inline_spacing=round(4 * fig.dpi / 72))
         axes_finish(ax,'Control fraction',r'Coupling $g/J$')
-        cb=fig.colorbar(im,ax=ax,fraction=.045,pad=.03);cb.set_label(r'$\Delta F$');cb.set_ticks([-1,0,1])
+        # These are exact unit-interval coordinates. Keep both endpoints,
+        # and separate the two zeros without hiding a tick or reducing type.
+        for axis in (ax.xaxis, ax.yaxis):
+            axis.set_major_formatter('{x:g}')
+        frame = ax.get_position()
+        cax=fig.add_axes([frame.x1+.022, frame.y0, .012, frame.height])
+        cb=fig.colorbar(im,cax=cax)
+        cb.set_label(r'$\Delta F$')
+        cb.set_ticks([-1,0,1])
         for ax,letter in zip(axs.flat,'abcd'):
             tag=panel(ax,letter)
             if letter=='d': tag.set_color('white')

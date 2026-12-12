@@ -1,5 +1,7 @@
 # User guide
 
+For [version 1.4](docs/RELEASE-1.4.md), see [results and reproducibility](references/branch-writing.md#results-and-reproducibility) when presenting numerical evidence and [inserted layout checks](references/figure-style.md#measure-the-inserted-layout) when plotting. The checksum manifest covers the installed files. Earlier validation reports describe their respective versions.
+
 Start with [installation](docs/INSTALL.md), then read [detailed usage](docs/USAGE.md).
 The skill entry is [SKILL.md](SKILL.md). Load only the planning, writing, or figure branch needed for your task.
 

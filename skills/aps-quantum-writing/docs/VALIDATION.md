@@ -1,5 +1,7 @@
 # Validation and reproducibility
 
+The [1.4 checks](../evidence/public-release-validation-1.4.json) compare synthetic data and plotting limits, exercise tick spacing and inspect exported figures. The [release report](RELEASE-1.4.md) describes the editorial cases and the scope of verification.
+
 The [1.3.1 release checks](../evidence/public-release-validation-1.3.1.json) cover rendered data frames, legend placement, the refreshed examples and distribution readback. [Release report](RELEASE-1.3.1.md)
 
 The [1.3.0 validation record](../evidence/public-release-validation-1.3.0.json) identifies the files compiled with REVTeX 4.2f and the distribution and figure checks run for this release. The [release report](RELEASE-1.3.0.md) links to the inputs.

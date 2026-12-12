@@ -93,7 +93,7 @@ def palette_page():
 def four_panels(title):
     fig = page(title, height=136)
     axes = fig.subplots(2, 2)
-    fig.subplots_adjust(left=0.13, right=0.96, bottom=0.165, top=0.815, wspace=0.52, hspace=0.99)
+    fig.subplots_adjust(left=0.108, right=0.941, bottom=0.151, top=0.832, wspace=0.345, hspace=0.63)
     return fig, axes.ravel()
 
 
@@ -319,12 +319,12 @@ def scalar_page():
         np.sin(np.pi * u) * np.cos(0.5 * np.pi * v),
     ]
     options = [('cividis', 'magnitude-blue'), ('RdBu_r', 'signed-balance')]
-    fig.text(0.212, 0.855, 'Original collection', color=INK, weight='semibold', fontsize=9.6)
-    fig.text(0.65, 0.855, 'Additional collection', color=INK, weight='semibold', fontsize=9.6)
+    fig.text(0.245, 0.866, 'Original collection', ha='center', color=INK, weight='semibold', fontsize=9.6)
+    fig.text(0.706, 0.866, 'Additional collection', ha='center', color=INK, weight='semibold', fontsize=9.6)
     for i, (field, keys) in enumerate(zip(fields, options)):
-        lower = [0.54, 0.19][i]
+        lower = [0.53, 0.158][i]
         for j, key in enumerate(keys):
-            ax = fig.add_axes([[0.112, 0.56][j], lower, 0.265, 0.244])
+            ax = fig.add_axes([[0.091, 0.552][j], lower, 0.308, 0.269])
             im = ax.imshow(
                 field,
                 origin='lower',
@@ -339,7 +339,7 @@ def scalar_page():
             ax.set_title(key, fontsize=8.6, pad=4)
             cb = fig.colorbar(
                 im,
-                cax=fig.add_axes([[0.394, 0.842][j], lower + 0.018, 0.013, 0.208]),
+                cax=fig.add_axes([[0.415, 0.876][j], lower, 0.013, 0.269]),
                 ticks=[[0, 0.5, 1], [-1, 0, 1]][i],
             )
             cb.ax.tick_params(labelsize=8)

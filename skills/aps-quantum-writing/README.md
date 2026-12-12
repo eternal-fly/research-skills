@@ -4,7 +4,7 @@
 
 APS Quantum Writing is an English-language agent skill for planning, writing, and illustrating quantum and related physics research. It keeps the scientific argument, evidence, prose, and final layout connected throughout a manuscript workflow.
 
-**Author:** Luofei Wang · **Version:** 1.3.1 · **License:** custom noncommercial source-available terms; see [LICENSE](LICENSE).
+**Author** Luofei Wang · **Version** 1.4 · **License** [Noncommercial source-available terms](LICENSE)
 
 > This project is source-available, not OSI-approved open-source software. Noncommercial use and private modifications are permitted. Commercial use and public redistribution/repackaging require separate permission, subject to the license's platform and third-party exceptions. Ordinary research outputs are treated separately.
 
@@ -14,7 +14,9 @@ Version 1.2.2 includes the [short-format wording refinement](docs/PROSE-FOLLOWUP
 
 ## Start here
 
-1. Download `aps-quantum-writing-1.3.1.zip` and its checksum from the [v1.3.1 release](https://github.com/eternal-fly/research-skills/releases/tag/v1.3.1).
+[Version 1.4](docs/RELEASE-1.4.md) explains which statistics belong beside a claim and where to put the full record. Its figure tools check printed text sizes, margins, panel spacing and overlapping ticks, including the two labels at an origin.
+
+1. Download `aps-quantum-writing-1.4.zip` and its checksum from the [v1.4 release](https://github.com/eternal-fly/research-skills/releases/tag/v1.4).
 2. Keep the complete `aps-quantum-writing` folder together. Read [installation](docs/INSTALL.md) for project-local, personal, and manual use.
 3. Ask your agent to read [SKILL.md](SKILL.md), then provide the manuscript, derivations/data, intended journal, and article type.
 

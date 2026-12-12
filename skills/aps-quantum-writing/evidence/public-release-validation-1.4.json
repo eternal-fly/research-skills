@@ -1,0 +1,48 @@
+{
+  "version": "1.4",
+  "date": "2026-12-12",
+  "baseline": "v1.3.1",
+  "scope": "Local checks of the skill and illustrative data before publication",
+  "environment": {
+    "python": "3.11.7",
+    "matplotlib": "3.8.0",
+    "numpy": "1.26.4",
+    "scipy": "1.16.0"
+  },
+  "unit_tests": {
+    "command": "python -B -m unittest discover -s tests -q",
+    "passed": 55
+  },
+  "unchanged_from_baseline": {
+    "journal_profiles": 7,
+    "heading_example_sources": 11,
+    "additional_references": [
+      "aps-format",
+      "branch-format",
+      "microtypography",
+      "abstract-narrative",
+      "conceptual-unity",
+      "precision-audit"
+    ]
+  },
+  "synthetic_figure_checks": {
+    "examples": [
+      "pra_errorbars",
+      "prl_compact",
+      "prb_heatmaps",
+      "prx_quantum_multipanel",
+      "response_map",
+      "pole_trajectory",
+      "dynamics"
+    ],
+    "compared_records": 66,
+    "comparison": "Array values, shapes, error bars, axes limits and color limits where applicable",
+    "mismatches": 0,
+    "rendered_review": "Inspected PDF renders of the seven examples, the five-page gallery and the Floquet illustration. Checked the two zero labels in the heatmap at publication size."
+  },
+  "limits": [
+    "The editorial scenarios are manual review cases.",
+    "The layout diagnostics still require inspection of the rendered manuscript.",
+    "The release does not repeat the literature survey, update journal policies or recompile the historical REVTeX examples."
+  ]
+}

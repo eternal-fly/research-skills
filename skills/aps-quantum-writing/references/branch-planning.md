@@ -1,5 +1,8 @@
 # PLANNING: Manuscript Development and Organization
 
+For a full draft or a structural revision, decide which findings belong together before imposing an outline. A useful test is whether the same evidence also supports a simpler explanation. Keep genuinely independent contributions separate if the link is only topical. Plan a location and a real cross-reference for detailed numerical records using [results and reproducibility](branch-writing.md#results-and-reproducibility). Check that removing the supporting pages leaves the main evidence, assumptions and limitations intelligible.
+
+
 In a complete research manuscript, give the opening and closing sections visible Introduction and Conclusions headings. Use descriptive headings for the substantive divisions in between. Put them in the outline in the target journal and article type's style. Carry them through the full draft and its final layout. Choose the intervening divisions from the evidence. Use the [journal heading table](microtypography.md#headings-for-a-complete-manuscript).
 
 Use this branch for complete-manuscript planning, structural revision, target-journal selection, titles and abstracts, whole-manuscript layout, continuous progress, and final assessment. For wording and proof exposition, read [WRITING](branch-writing.md); for figure design and generation, read [FIGURES](branch-figures.md). Load the [manuscript-format reference](branch-format.md) only when needed; it belongs within PLANNING.
