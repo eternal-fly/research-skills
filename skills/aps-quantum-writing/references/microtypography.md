@@ -68,11 +68,11 @@ When principal and secondary headings are adjacent, put them in separate paragra
 
 A single appendix may omit the letter; multiple appendices use A, B, and so on. If subtitles are chosen for multiple appendices, give every appendix a subtitle. Regular appendix sublevels are `1.` (level 2, bold upright, displayed), `a.` (level 3, bold italic, displayed), and `i.` (level 4, italic, run-in). **The character `1.` alone does not identify a bold-italic third-level body heading.**
 
-Handle author contributions, conflicts of interest, disclaimers, and other declarations under their own rules; do not style every declaration as an acknowledgment. Do not invent acknowledgment content. Check DAS requirements and wording against current submission policy and the actual research; an older sample without a DAS is not a reason to remove one.
+Observe the [current declaration order](aps-format.md#submission-compliance-and-ai-tool-use). Data Availability precedes Conflicts of Interest and applicable AI Use Disclosure. Handle author contributions, conflicts of interest, disclaimers, and other declarations under their own rules. Do not style every declaration as an acknowledgment. Do not invent acknowledgment content. Check DAS requirements and wording against current submission policy and the actual research; an older sample without a DAS is not a reason to remove one.
 
 ### Non-PRL Letters: explicit DAS / appendix routes
 
-On PDF p. 24, the 2026 guide broadly specifies a principal heading for a DAS outside PRL; p. 26 likewise describes non-PRL appendices as principal headings. Published Letters nevertheless provide examples of italic, period-terminated, run-in DAS and appendix headings. Do not claim that these two sources of guidance are identical:
+The November 2026 guide II.N (PDF p. 23) describes Data Availability as a principal heading. II.Q (PDF pp. 25–26) addresses appendices. Treat run-in presentation as a rendering convention where based on published examples. Published Letters nevertheless provide examples of italic, period-terminated, run-in DAS and appendix headings. Do not claim that these two sources of guidance are identical:
 
 - PRA 113, L030201 (2026), [DOI 10.1103/qw5d-5ztg](https://doi.org/10.1103/qw5d-5ztg), PDF p. 3: both DAS and Appendix use period-terminated run-in headings.
 - PRResearch 8, L032025 (2026), [DOI 10.1103/2pg6-vd1j](https://doi.org/10.1103/2pg6-vd1j), PDF p. 5: acknowledgments, DAS, and a subtitled appendix all use period-terminated run-in headings. In [8, L032046 (2026)](https://doi.org/10.1103/g2z2-2w2h), p. 5 also confirms this style for acknowledgments/DAS.

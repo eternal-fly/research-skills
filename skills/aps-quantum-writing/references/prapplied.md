@@ -1,5 +1,7 @@
 # Physical Review Applied: connect application capabilities to testable physical insight
 
+For current requirements read the [2026-12-16 journal check](paper-studies/official-a.md) and [submission matrix](aps-format.md). Dated examples below illustrate writing choices.
+
 ## Abstract focus
 
 Show how a design choice changes a measurable capability. When an operating change trades bandwidth against sensitivity, keep each value with its operating condition. A device demonstration can end on the observed performance. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).
@@ -26,7 +28,7 @@ When a device or design is the contribution, open the conclusion with the capabi
 
 Make the actual relationships among the apparatus, data processing, and feedback visible. Connect modules through clear operations, variables, and criteria, retaining necessary internal hardware or network structure. When comparing workflows, show differences with the same objects and visual encoding. Arrange parameter or method comparisons along explicit row and column dimensions, and place principle, pulse, or control schematics near the data they directly explain.
 
-Apply the final-size checks in the [FIGURES branch](branch-figures.md): sufficiently filled color regions with a clear hierarchy, crisp lines, compact organization, and legible labels. The package's configurable working preferences are to remove uninformative whitespace on the y-axis side, center bottom annotations on their reference spans, and keep ordinary data panels approximately square. Arrange complex evidence according to its actual relationships.
+Use the [FIGURES branch](branch-figures.md) to connect device structure, operation and performance where relevant. Check that these connections remain clear at the final size.
 
 ## Basis
 

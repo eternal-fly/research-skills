@@ -1,0 +1,100 @@
+{
+  "question": "What resolves the crossing and where is the splitting smallest?",
+  "answer": "For the defined two-level model the pole separation reaches 2g at zero detuning for g > 0.",
+  "closest_comparison": "Analytic teaching example, no novelty claimed. Compare g = 0 and the eigenvalue formula.",
+  "coverage": "Dense joint energy and detuning grid plus an analytic cut. Spectral windows omit tails.",
+  "route": "other",
+  "items": [
+    {
+      "id": "F1a",
+      "result": "The projection transfers spectral weight between the two branches.",
+      "purpose": "physics",
+      "changes_answer": true,
+      "removal_effect": "Loss of the detuning dependence of the projected response.",
+      "place": "main_figure",
+      "location": "Fig. 1(a)",
+      "uncertainty": "Deterministic formula. Width is imposed broadening.",
+      "figure": "F1",
+      "column": "single",
+      "single_trial": "At 85 mm place a shared energy cut below the map.",
+      "comparison": "Negative and positive detuning at fixed g and linewidth.",
+      "why_axes": "Track both ridges and their relative intensity.",
+      "form": "map",
+      "source": "analytic",
+      "grid_and_mask": "801 energies by 601 detunings, no missing cells.",
+      "color_scale": "Common linear projected density, inverse meV.",
+      "file": "avoided_crossing.pdf",
+      "evidence_use": "primary"
+    },
+    {
+      "id": "F1b",
+      "result": "At zero detuning the poles occur at plus and minus g.",
+      "purpose": "physics",
+      "changes_answer": true,
+      "removal_effect": "The link from the intensity ridges to the exact pole separation is lost.",
+      "place": "main_figure",
+      "location": "Fig. 1(b)",
+      "uncertainty": "Broadened maxima need not match the underlying poles.",
+      "figure": "F1",
+      "column": "single",
+      "single_trial": "Energy guides and arrows fit directly below the map.",
+      "comparison": "Pole markers against the broadened line shape.",
+      "why_axes": "Locate poles and distinguish their gap from the separation of maxima.",
+      "form": "trace",
+      "source": "analytic",
+      "ordering": "Physical energy in increasing order.",
+      "file": "avoided_crossing.pdf",
+      "evidence_use": "primary"
+    },
+    {
+      "id": "M1",
+      "result": "For positive g the minimum follows by minimizing 4g² + delta².",
+      "purpose": "theory",
+      "changes_answer": true,
+      "removal_effect": "The sampled field alone cannot prove the minimum.",
+      "place": "main_text",
+      "location": "Pole formula before Fig. 1.",
+      "uncertainty": "Exact for the stipulated Hamiltonian.",
+      "evidence_use": "primary"
+    },
+    {
+      "id": "S1",
+      "result": "Record grid dimensions, color quantization and generator.",
+      "purpose": "diagnostic",
+      "changes_answer": false,
+      "removal_effect": "Resolution details aid reproduction. The exact gap follows independently.",
+      "place": "archive",
+      "location": "plot_examples.py, avoided_crossing",
+      "uncertainty": "Rendering resolution, not a statistical interval.",
+      "file": "plot_examples.py",
+      "evidence_use": "routine"
+    }
+  ],
+  "study": {
+    "phenomenon": "An avoided crossing redistributes weight between two poles of a driven two-level system.",
+    "observation": "At zero detuning the poles are separated by twice the coupling.",
+    "interpretation": "The driven-state projection controls the observed weight. Broadened maxima can differ from the poles.",
+    "significance": "Separating pole positions from spectral maxima determines what coupling can be inferred.",
+    "passages": [
+      {
+        "where": "Results, opening",
+        "point": "Follow the projected weight across resonance.",
+        "place": "main_text",
+        "evidence_use": "primary"
+      },
+      {
+        "where": "Results, interpretation",
+        "point": "Peak positions alone can misstate the splitting.",
+        "place": "main_text",
+        "evidence_use": "qualification",
+        "decision_at_risk": "Extracting a coupling from broadened maxima."
+      },
+      {
+        "where": "Computational record",
+        "point": "Record grid and rendering settings.",
+        "place": "archive",
+        "evidence_use": "routine"
+      }
+    ]
+  }
+}

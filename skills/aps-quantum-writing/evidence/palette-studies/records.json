@@ -1,0 +1,3314 @@
+[
+ {
+  "id": "N01",
+  "venue": "Nature",
+  "year": 2025,
+  "title": "Quantum error correction below the surface code threshold",
+  "doi": "10.1038/s41586-024-08449-y",
+  "url": "https://www.nature.com/articles/s41586-024-08449-y/figures/2",
+  "version": "published",
+  "figure": "Fig. 2b",
+  "kind": "categorical",
+  "colors": [
+   "#EA4335",
+   "#24C1E0",
+   "#1A73E8"
+  ],
+  "method": "Read an interior pixel from each of three solid marker types in the log plot.",
+  "meaning": "Red, cyan and blue distinguish surface-code distances 3, 5 and 7 in logical error per cycle versus detection probability.",
+  "layout": "The key occupies the upper left. A small inverse-suppression plot fits below the rising data at right.",
+  "lesson": "When the series converge, triangle and polygon markers still carry identity. Check polygon shapes at print size before relying on them.",
+  "raster": {
+   "width": 1068,
+   "height": 1061,
+   "sha256": "745ba921a3b22cc21ddbdee9b421d6f8a18b88f3b29a9e2cd9a1ac3925de5e21",
+   "matching_pixels": [
+    7326,
+    10235,
+    4825
+   ]
+  }
+ },
+ {
+  "id": "N02",
+  "venue": "Nature",
+  "year": 2023,
+  "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+  "doi": "10.1038/s41586-022-05434-1",
+  "url": "https://www.nature.com/articles/s41586-022-05434-1/figures/3",
+  "version": "published",
+  "figure": "Fig. 3c",
+  "kind": "sequential",
+  "colors": [
+   "#AECBFA",
+   "#A1C0F3",
+   "#84A8E3",
+   "#658FD1",
+   "#3C6DBB",
+   "#174EA6"
+  ],
+  "method": "Sampled six blue filled discs inside the scatter plot, ordered from light to dark.",
+  "meaning": "Deeper blue marks later measurement sessions. Open symbols compare individual distance-3 codes, solid symbols their average, against distance 5.",
+  "layout": "A diagonal equality line crosses the paired performance axes. A two-entry fill key sits at upper left and an arrow shows the direction of improvement.",
+  "lesson": "Separate time from aggregation with lightness and fill. If the reader needs dates or elapsed time, supply a calibrated time key.",
+  "raster": {
+   "width": 1044,
+   "height": 2142,
+   "sha256": "ff6c3d997443a155149fead8b134ecc720e39b3772871331208f50dd153c9f80",
+   "matching_pixels": [
+    468,
+    470,
+    502,
+    552,
+    549,
+    1278
+   ]
+  }
+ },
+ {
+  "id": "N03",
+  "venue": "Nature",
+  "year": 2026,
+  "title": "A fault-tolerant neutral-atom architecture for universal quantum computation",
+  "doi": "10.1038/s41586-025-09848-5",
+  "url": "https://www.nature.com/articles/s41586-025-09848-5/figures/3",
+  "version": "published",
+  "figure": "Fig. 3d",
+  "kind": "discrete",
+  "colors": [
+   "#294D76",
+   "#4A698F",
+   "#6984A8",
+   "#839FC0",
+   "#A3BFDC"
+  ],
+  "method": "Read five marker interiors in the right-hand logarithmic plot and checked the AF key.",
+  "meaning": "Dark to light blues encode acceptance fractions 0.13, 0.25, 0.46, 0.66 and 1.00 for logical error versus CNOTs per round.",
+  "layout": "Two adjacent plots share CNOT counts along the bottom. The right plot places a two-row numeric key above the curves.",
+  "lesson": "Monotone shades help order postselection settings. Near the right edge several pale curves merge, so label endpoints for precise comparison.",
+  "raster": {
+   "width": 2151,
+   "height": 588,
+   "sha256": "8f2643d8c6cc36114c1f47a7a78cdef0ce0bac30d9a6339b8ad79bafa8ed18d6",
+   "matching_pixels": [
+    1283,
+    750,
+    714,
+    771,
+    772
+   ]
+  }
+ },
+ {
+  "id": "N04",
+  "venue": "Nature",
+  "year": 2022,
+  "title": "Realizing repeated quantum error correction in a distance-three surface code",
+  "doi": "10.1038/s41586-022-04566-8",
+  "url": "https://www.nature.com/articles/s41586-022-04566-8/figures/2",
+  "version": "published",
+  "figure": "Fig. 2c",
+  "kind": "categorical",
+  "colors": [
+   "#2D8E50",
+   "#1C88B4",
+   "#D62728"
+  ],
+  "method": "Sampled green and blue bar interiors in the upper row and the red top edge of a simulated bar.",
+  "meaning": "Green and blue fills represent measured Z- and X-type stabilizers. Red outlines give simulated values for the same input states.",
+  "layout": "A common zero line divides positive and negative values. Input states line the outer edges and gray strips mark odd parity.",
+  "lesson": "Overlaid outlines expose small discrepancies at a fixed input. If outlines disappear on reduction, use a separate residual plot.",
+  "raster": {
+   "width": 1039,
+   "height": 1181,
+   "sha256": "2f0675e8e9941f71bf93bc2f7fb3cf07fbdea291313e12bc3069113713e0a0ea",
+   "matching_pixels": [
+    21435,
+    22846,
+    35970
+   ]
+  }
+ },
+ {
+  "id": "N05",
+  "venue": "Nature",
+  "year": 2022,
+  "title": "Quantum logic with spin qubits crossing the surface code threshold",
+  "doi": "10.1038/s41586-021-04273-w",
+  "url": "https://www.nature.com/articles/s41586-021-04273-w/figures/2",
+  "version": "published",
+  "figure": "Fig. 2b",
+  "kind": "discrete",
+  "colors": [
+   "#BD301F",
+   "#275BC4",
+   "#BFB79C",
+   "#A2C0B3"
+  ],
+  "method": "Sampled top faces of two tall bars and two near-zero matrix entries, avoiding shaded sides.",
+  "meaning": "In the Pauli transfer matrix, red and blue label ideal +1 and −1 entries with matching measured signs. Beige and green label positive and negative measurements where zero is expected.",
+  "layout": "Input and output operators run along the base axes, with fidelity printed at upper right. The caption supplies the sign key.",
+  "lesson": "The four classes separate expected sign from small deviations. Use a flat matrix with an explicit key when foreshortening hides small entries.",
+  "raster": {
+   "width": 1047,
+   "height": 1730,
+   "sha256": "518182121b7eb5f09621861ce4322c116e995c88e989121572289c62d79cd7f0",
+   "matching_pixels": [
+    15963,
+    5856,
+    52218,
+    50066
+   ]
+  }
+ },
+ {
+  "id": "N06",
+  "venue": "Nature",
+  "year": 2025,
+  "title": "Probing the Kitaev honeycomb model on a neutral-atom quantum computer",
+  "doi": "10.1038/s41586-025-09475-0",
+  "url": "https://www.nature.com/articles/s41586-025-09475-0/figures/3",
+  "version": "published",
+  "figure": "Fig. 3a",
+  "kind": "categorical",
+  "colors": [
+   "#FCD3C1",
+   "#FFECD3",
+   "#D7E9F8",
+   "#E6E6E5"
+  ],
+  "method": "Read a flat interior patch of each of the four regions away from text and arrows.",
+  "meaning": "Peach, cream and pale blue denote the Abelian Kitaev phases A_x, A_y and A_z. Gray marks the non-Abelian B phase.",
+  "layout": "Each region is named inside the triangular diagram. Vertex labels set the coupling limits and dotted guides link the state preparation panel.",
+  "lesson": "Dark boundaries and in-place labels let light fills carry the phase identity. Without room for labels, these pastels may be too similar.",
+  "raster": {
+   "width": 1061,
+   "height": 1301,
+   "sha256": "a860cd34b5a07115c721a936d34738ee23e2daa27e9506847ec2e68b3d301869",
+   "matching_pixels": [
+    16909,
+    16922,
+    15889,
+    16082
+   ]
+  }
+ },
+ {
+  "id": "N07",
+  "venue": "Nature",
+  "year": 2021,
+  "title": "Quantum phases of matter on a 256-atom programmable quantum simulator",
+  "doi": "10.1038/s41586-021-03582-4",
+  "url": "https://www.nature.com/articles/s41586-021-03582-4/figures/2",
+  "version": "published",
+  "figure": "Fig. 2b",
+  "kind": "diverging",
+  "colors": [
+   "#0000AC",
+   "#0404FF",
+   "#8282FF",
+   "#FF8080",
+   "#FF0101",
+   "#C20000"
+  ],
+  "method": "Sampled three positions on each side of zero along the horizontal bar at y = 377 px, avoiding the central tick.",
+  "meaning": "Blue and red indicate negative and positive two-site correlations G^(2)(k,l). The pale midpoint separates signs on a scale from −0.25 to +0.25.",
+  "layout": "The color bar matches the square map width directly above it. The panels at right show correlation decay with distance.",
+  "lesson": "Center the scale at physical zero to show alternating signs. A diverging scale would obscure the absolute correlations plotted next to it.",
+  "raster": {
+   "width": 1041,
+   "height": 1327,
+   "sha256": "7e4e1c0d6ed0d606bcd1b4246a176a96c63657c9fce50fe6d5aeb213bdfd536d",
+   "matching_pixels": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  }
+ },
+ {
+  "id": "N08",
+  "venue": "Nature",
+  "year": 2022,
+  "title": "Digital quantum simulation of Floquet symmetry-protected topological phases",
+  "doi": "10.1038/s41586-022-04854-3",
+  "url": "https://www.nature.com/articles/s41586-022-04854-3/figures/2",
+  "version": "published",
+  "figure": "Fig. 2b",
+  "kind": "diverging",
+  "colors": [
+   "#FF0707",
+   "#FF8080",
+   "#8484FF",
+   "#0303FF"
+  ],
+  "method": "Read four interior pixels from left to right on the horizontal magnetization key at y = 66 px.",
+  "meaning": "The bar runs from +1 in red through zero to −1 in blue for local z magnetization. Stacked sheets show different disorder realizations.",
+  "layout": "Signed ticks sit above the bar and the observable is printed on its right. Time and qubit axes appear at the bottom of the stack.",
+  "lesson": "Print both endpoint signs when the scale descends left to right. Use separate flat maps if readers must compare interior sites across realizations.",
+  "raster": {
+   "width": 1590,
+   "height": 1039,
+   "sha256": "f646ec2988e24460f3b62cc75e28b6d7f8e6225b745ab2d2652243d73627682f",
+   "matching_pixels": [
+    20,
+    88,
+    300,
+    81
+   ]
+  }
+ },
+ {
+  "id": "N09",
+  "venue": "Nature",
+  "year": 2025,
+  "title": "Observing anyonization of bosons in a quantum gas",
+  "doi": "10.1038/s41586-025-09016-9",
+  "url": "https://www.nature.com/articles/s41586-025-09016-9/figures/2",
+  "version": "published",
+  "figure": "Fig. 2a",
+  "kind": "discrete",
+  "colors": [
+   "#3A4CC0",
+   "#8DB0FE",
+   "#DEDDDC",
+   "#F4997A",
+   "#B40326"
+  ],
+  "method": "Sampled the filled interiors of five representative distributions from back to front.",
+  "meaning": "Blue through gray to red orders the measured statistical phases θ/π. The vertical coordinate gives the impurity momentum density.",
+  "layout": "Experiment and theory use adjacent waterfall plots with the same viewing direction. Four labeled sections below expose individual profiles.",
+  "lesson": "For selected angles, repeat a few slices in two dimensions. The neutral color here denotes an intermediate angle and carries no sign information.",
+  "raster": {
+   "width": 2167,
+   "height": 1163,
+   "sha256": "169e43df1b7f5b27a3a3ac4d510649661c5add64ec93c253b1d3994a7ec1dd68",
+   "matching_pixels": [
+    26172,
+    26158,
+    24268,
+    18278,
+    72443
+   ]
+  }
+ },
+ {
+  "id": "N10",
+  "venue": "Nature",
+  "year": 2023,
+  "title": "Frustration- and doping-induced magnetism in a Fermi–Hubbard simulator",
+  "doi": "10.1038/s41586-023-06280-5",
+  "url": "https://www.nature.com/articles/s41586-023-06280-5/figures/2",
+  "version": "published",
+  "figure": "Fig. 2c",
+  "kind": "sequential",
+  "colors": [
+   "#010108",
+   "#52137C",
+   "#B4367A",
+   "#FA7F5E",
+   "#FEBA80",
+   "#FCF3B5"
+  ],
+  "method": "Read six pixels from left to right inside the first structure-factor bar at y = 824 px.",
+  "meaning": "Dark purple through orange to pale yellow maps increasing spin structure factor Sᶻᶻ(q) in reciprocal space.",
+  "layout": "Five square maps each have a width-matched bar beneath. Upper limits read 5.1, 5.1, 2.4, 1.8 and 1.5.",
+  "lesson": "Local limits reveal peak splitting as intensity falls. For comparing absolute amplitudes, fix the limits or provide numerical cuts.",
+  "raster": {
+   "width": 2161,
+   "height": 945,
+   "sha256": "3d9ecd31a1cc5af61001249836649933bffb55055a311f8a75bcbbf41c63c3dd",
+   "matching_pixels": [
+    85,
+    357,
+    201,
+    725,
+    167,
+    101
+   ]
+  }
+ },
+ {
+  "id": "N11",
+  "venue": "Nature",
+  "year": 2025,
+  "title": "A neutral-atom Hubbard quantum simulator in the cryogenic regime",
+  "doi": "10.1038/s41586-025-09112-w",
+  "url": "https://www.nature.com/articles/s41586-025-09112-w/figures/3",
+  "version": "published",
+  "figure": "Fig. 3c",
+  "kind": "sequential",
+  "colors": [
+   "#101E3B",
+   "#253657",
+   "#6F7B93",
+   "#CCD1D9",
+   "#EAECEF"
+  ],
+  "method": "Read the vertical key from dark to light at x = 82 px, stopping short of the white endpoint.",
+  "meaning": "A single lightness ramp runs from negative to positive spin correlation Cᶻᶻ(d) over −0.4 to +0.4. Zero lies in the midtones.",
+  "layout": "The narrow key stands left of the square bond-displacement grid. A neighboring plot shows the staggered correlation versus distance.",
+  "lesson": "Lightness makes alternating order visible in grayscale. When small sign reversals matter, mark zero explicitly on the map or use a diverging ramp.",
+  "raster": {
+   "width": 1058,
+   "height": 1019,
+   "sha256": "daf90223b3e2350b3d198f513aca57d3906349196934495819db45abbb471004",
+   "matching_pixels": [
+    51,
+    51,
+    34,
+    17,
+    51
+   ]
+  }
+ },
+ {
+  "id": "N12",
+  "venue": "Nature",
+  "year": 2023,
+  "title": "Scaling deep learning for materials discovery",
+  "doi": "10.1038/s41586-023-06735-9",
+  "url": "https://www.nature.com/articles/s41586-023-06735-9/figures/2",
+  "version": "published",
+  "figure": "Fig. 2a",
+  "kind": "categorical",
+  "colors": [
+   "#491564",
+   "#5F61B4"
+  ],
+  "method": "Read the upper and lower segments of the four-element stack along its vertical centerline.",
+  "meaning": "Dark purple identifies GNoME and violet-blue identifies the Materials Project in counts of stable crystals grouped by element count.",
+  "layout": "A two-item key sits at upper left. The stacked bars line up with a second count plot directly below using the same x categories.",
+  "lesson": "Keep the same dataset colors between aligned plots. The log axis makes stacked heights poor measures of component counts, so use paired marks for ratios.",
+  "raster": {
+   "width": 1755,
+   "height": 1084,
+   "sha256": "4afa58ae8494d23fd6fa2eaa43f25226c66850fddf23632713db8d22fe67d84e",
+   "matching_pixels": [
+    157441,
+    64623
+   ]
+  }
+ },
+ {
+  "id": "N13",
+  "venue": "Nature",
+  "year": 2025,
+  "title": "Probabilistic weather forecasting with machine learning",
+  "doi": "10.1038/s41586-024-08252-9",
+  "url": "https://www.nature.com/articles/s41586-024-08252-9/figures/2",
+  "version": "published",
+  "figure": "Fig. 2a–f",
+  "kind": "sequential",
+  "colors": [
+   "#DDEAF7",
+   "#9CC9E1",
+   "#6AAED6",
+   "#2171B5",
+   "#08316D"
+  ],
+  "method": "Read five interior points along the shared blue humidity bar at y = 774 px, excluding the panel borders.",
+  "meaning": "Increasing blue depth shows specific humidity at 700 hPa in kg/kg. Colored borders link selected maps to their power spectra.",
+  "layout": "A common horizontal key spans the forecast columns below two rows. The spectral plots align with the rows at the right edge.",
+  "lesson": "Reserve the map interior for the measured field and borders for cross-references. Reusing a border color for data can confuse the two keys.",
+  "raster": {
+   "width": 2165,
+   "height": 1578,
+   "sha256": "8d58cab613622e19a3a66f5110ce9c539168c4376e8319363d31d2d2fed813b1",
+   "matching_pixels": [
+    4910,
+    3776,
+    5196,
+    312,
+    142
+   ]
+  }
+ },
+ {
+  "id": "N14",
+  "venue": "Nature",
+  "year": 2025,
+  "title": "A foundation model for the Earth system",
+  "doi": "10.1038/s41586-025-09005-y",
+  "url": "https://www.nature.com/articles/s41586-025-09005-y/figures/2",
+  "version": "published",
+  "figure": "Fig. 2b",
+  "kind": "diverging",
+  "colors": [
+   "#3954A1",
+   "#7A7FBA",
+   "#C3C0DE",
+   "#F5BCBB",
+   "#F07E81",
+   "#EC2327"
+  ],
+  "method": "Read three positions on each side of the 0% tick on the common bar at y = 866 px.",
+  "meaning": "Blue means lower Aurora RMSE relative to CAMS and red means higher RMSE. The near-white center marks parity.",
+  "layout": "Pressure-level panels share row positions. Strips for column totals and particles sit underneath, above one horizontal percent scale.",
+  "lesson": "Center relative error at the reference model and name that model in the key. This convention would be misleading for a score where higher is better.",
+  "raster": {
+   "width": 2165,
+   "height": 1420,
+   "sha256": "68edae2fbdb0b333e5d96f4d564ad07d16c73841a148f175eb27e2d194773470",
+   "matching_pixels": [
+    95,
+    57,
+    76,
+    57,
+    76,
+    418
+   ]
+  }
+ },
+ {
+  "id": "N15",
+  "venue": "Nature",
+  "year": 2024,
+  "title": "Nanoscale imaging and control of altermagnetism in MnTe",
+  "doi": "10.1038/s41586-024-08234-x",
+  "url": "https://www.nature.com/articles/s41586-024-08234-x/figures/2",
+  "version": "published",
+  "figure": "Fig. 2g",
+  "kind": "cyclic",
+  "colors": [
+   "#650098",
+   "#B60000",
+   "#B6B501",
+   "#01468C",
+   "#B54B00",
+   "#018E47"
+  ],
+  "method": "Sampled six sectors of the upper wheel clockwise from the top, roughly 56 px from its center.",
+  "meaning": "Six hues represent in-plane orientations of the MnTe magnetic order vector L. The hues cycle around the wheel, with separate symbols for vortex cores.",
+  "layout": "Grayscale microscopy and vector maps sit side by side, before cooling above and after below. The wheel occupies the upper-right corner.",
+  "lesson": "Keep the orientation key in the image coordinate frame. The wheel encodes six angular states and is unsuitable as a scalar intensity ramp.",
+  "raster": {
+   "width": 2167,
+   "height": 2087,
+   "sha256": "4402c22b2901b2d51a9df1b2ee8999c0901a2287963ba7449ca0454a462b28c1",
+   "matching_pixels": [
+    268,
+    1471,
+    44,
+    43,
+    489,
+    26
+   ]
+  }
+ },
+ {
+  "id": "NC01",
+  "venue": "Nature Communications",
+  "year": 2023,
+  "title": "Quantum machine learning beyond kernel methods",
+  "doi": "10.1038/s41467-023-36159-y",
+  "url": "https://www.nature.com/articles/s41467-023-36159-y#Fig6",
+  "version": "published",
+  "figure": "Fig. 6",
+  "kind": "categorical",
+  "colors": [
+   "#D62728",
+   "#2CA02C",
+   "#1F77B4"
+  ],
+  "method": "Sampled dominant saturated pixels in the lines and markers below the two keys.",
+  "meaning": "Red, green and blue track implicit, explicit and classical regression. Dashed crosses mark training error and solid lines with diamonds mark test error. Bands show one standard deviation.",
+  "layout": "Separate training and testing keys occupy opposite upper corners with model names in matching order.",
+  "lesson": "Pair the keys when both lists have the same order. The crosses and diamonds separate data splits, but red and green model traces can still merge in grayscale.",
+  "raster": {
+   "width": 1001,
+   "height": 636,
+   "sha256": "28d71f5543a7c94458620bef4d62f404df8b1e956c758ea665cd88d6ae5d57a0",
+   "matching_pixels": [
+    3380,
+    3592,
+    4290
+   ]
+  }
+ },
+ {
+  "id": "NC02",
+  "venue": "Nature Communications",
+  "year": 2024,
+  "title": "Understanding quantum machine learning also requires rethinking generalization",
+  "doi": "10.1038/s41467-024-45882-z",
+  "url": "https://www.nature.com/articles/s41467-024-45882-z#Fig3",
+  "version": "published",
+  "figure": "Fig. 3a",
+  "kind": "categorical",
+  "colors": [
+   "#1F77B4",
+   "#FF7F0E",
+   "#2CA02C"
+  ],
+  "method": "Read the three saturated stroke colors in the left panel, avoiding translucent bands.",
+  "meaning": "Blue denotes random labels, orange random states and green real data in the generalization-gap test. A dashed line marks the 0.75 reference.",
+  "layout": "The key sits below the descending curves. Panel b uses the same hues for training set sizes and has its own key.",
+  "lesson": "A local key is essential when neighboring panels change what hue means. Use a different palette for sample size if readers will scan across the pair.",
+  "raster": {
+   "width": 1750,
+   "height": 757,
+   "sha256": "613c8521cd9fc44b6f656333d13556fec4ec36f9af23c44a691d5a28ca04a61c",
+   "matching_pixels": [
+    5267,
+    6607,
+    7479
+   ]
+  }
+ },
+ {
+  "id": "NC03",
+  "venue": "Nature Communications",
+  "year": 2021,
+  "title": "A co-design framework of neural networks and quantum circuits towards quantum advantage",
+  "doi": "10.1038/s41467-020-20729-5",
+  "url": "https://www.nature.com/articles/s41467-020-20729-5#Fig2",
+  "version": "published",
+  "figure": "Fig. 2a",
+  "kind": "categorical",
+  "colors": [
+   "#92278F",
+   "#6ECFF6",
+   "#F49AC2",
+   "#00A650",
+   "#FFF200"
+  ],
+  "method": "Took recurring interior RGB values from saturated hatched bars beneath the key.",
+  "meaning": "The five hues distinguish binMLP, FFNN, MLP, QF-pNet and QF-hNet on MNIST subsets. Strong and pale fills distinguish runs with and without batch normalization.",
+  "layout": "The bar plot spans the top. A five-column key aligns each pair of normalization conditions vertically.",
+  "lesson": "Stack matching conditions in the key to shorten lookups. If the hatch strokes merge at final size, split the conditions into aligned plots.",
+  "raster": {
+   "width": 2000,
+   "height": 1281,
+   "sha256": "a62b1b24030c22942c9b26d851788d00c9c2df40862167067368f033eb1918e9",
+   "matching_pixels": [
+    8233,
+    8600,
+    10782,
+    8058,
+    13022
+   ]
+  }
+ },
+ {
+  "id": "NC04",
+  "venue": "Nature Communications",
+  "year": 2022,
+  "title": "Generalization in quantum machine learning from few training data",
+  "doi": "10.1038/s41467-022-32550-3",
+  "url": "https://www.nature.com/articles/s41467-022-32550-3#Fig2",
+  "version": "published",
+  "figure": "Fig. 2a",
+  "kind": "discrete",
+  "colors": [
+   "#0000FF",
+   "#FF0000"
+  ],
+  "method": "Read the two primary point colors inside the left phase map.",
+  "meaning": "Blue and red circles mark correct and incorrect phase assignments by a quantum convolutional network. Blue crosses locate training examples.",
+  "layout": "Black phase boundaries and Roman numerals sit over the point cloud. The training and testing accuracy panels follow to the right.",
+  "lesson": "Emphasize rare errors against the phase boundaries. Where dense circles hide training crosses, draw a contrasting outline around the crosses.",
+  "raster": {
+   "width": 2000,
+   "height": 618,
+   "sha256": "e9d04dbc958ec39d7eca7bf3d84b110f12174c3ee47cce0130445e70e5f637e6",
+   "matching_pixels": [
+    26495,
+    3577
+   ]
+  }
+ },
+ {
+  "id": "NC05",
+  "venue": "Nature Communications",
+  "year": 2023,
+  "title": "Transition between distinct hybrid skyrmion textures through their hexagonal-to-square crystal transformation in a polar magnet",
+  "doi": "10.1038/s41467-023-43814-x",
+  "url": "https://www.nature.com/articles/s41467-023-43814-x#Fig6",
+  "version": "published",
+  "figure": "Fig. 6a–d",
+  "kind": "diverging",
+  "colors": [
+   "#FF2D2E",
+   "#FFA8A8",
+   "#FFD1D0",
+   "#BCBBFF",
+   "#7072FF",
+   "#2929FE"
+  ],
+  "method": "Sampled six points down the upper spin-component colorbar, skipping the white center.",
+  "meaning": "Red corresponds to negative out-of-plane spin and blue to positive spin. The pale midpoint represents zero. Black arrows show in-plane components.",
+  "layout": "Four real-space spin maps align above the corresponding scattering maps. Each row has its own vertical scale at right.",
+  "lesson": "Label both signs explicitly. This scale has −1 at the red top and +1 at the blue bottom, so a familiar color pair alone cannot establish sign.",
+  "raster": {
+   "width": 1500,
+   "height": 775,
+   "sha256": "142cd69ef2f4546ecdde2df388d1d661b3d0c1d78ec74e3ec1e50eef828b53b8",
+   "matching_pixels": [
+    1422,
+    73,
+    43,
+    26,
+    17,
+    9
+   ]
+  }
+ },
+ {
+  "id": "NC06",
+  "venue": "Nature Communications",
+  "year": 2023,
+  "title": "Ordering of room-temperature magnetic skyrmions in a polar van der Waals magnet",
+  "doi": "10.1038/s41467-023-39442-0",
+  "url": "https://www.nature.com/articles/s41467-023-39442-0#Fig3",
+  "version": "published",
+  "figure": "Fig. 3a",
+  "kind": "sequential",
+  "colors": [
+   "#E3EEF8",
+   "#C1D9ED",
+   "#87BDDC",
+   "#4B98CA",
+   "#1F6EB3",
+   "#084488"
+  ],
+  "method": "Read six pixels from light to dark along the blue order-parameter scale.",
+  "meaning": "Darker cells indicate larger magnitudes of the local sixfold bond-orientational order parameter at four temperatures.",
+  "layout": "A two-by-two map grid uses one 0–1 bar. Temperature tags and 2 μm scale bars occupy consistent corners.",
+  "lesson": "Keep a fixed range when comparing loss of order across temperatures. Rescaling each map separately would conceal the change in magnitude.",
+  "raster": {
+   "width": 2000,
+   "height": 840,
+   "sha256": "f36725827eb940d1baf9b672cdf867af3c4cacf1cb3f333ae562f20530cffb0c",
+   "matching_pixels": [
+    305,
+    921,
+    935,
+    1094,
+    1634,
+    1494
+   ]
+  }
+ },
+ {
+  "id": "NC07",
+  "venue": "Nature Communications",
+  "year": 2022,
+  "title": "Reversible writing/deleting of magnetic skyrmions through hydrogen adsorption/desorption",
+  "doi": "10.1038/s41467-022-28968-4",
+  "url": "https://www.nature.com/articles/s41467-022-28968-4#Fig2",
+  "version": "published",
+  "figure": "Fig. 2d",
+  "kind": "cyclic",
+  "colors": [
+   "#FF0005",
+   "#F200FF",
+   "#0002FF",
+   "#00FAFF",
+   "#00FF05",
+   "#F5FF00"
+  ],
+  "method": "Sampled the inset wheel clockwise at 60-degree intervals from its right edge.",
+  "meaning": "Hue gives the in-plane direction of domain-wall magnetization. Black and light gray distinguish perpendicular domains.",
+  "layout": "Small arrows surround the colored wall, and a circular key sits in the lower left of the map beside the two component images.",
+  "lesson": "A wheel shows how directions join across a full turn. Preserve a few directional arrows so the wall remains interpretable when hues are hard to distinguish.",
+  "raster": {
+   "width": 1997,
+   "height": 854,
+   "sha256": "020dba37b725d3d6c3118e3f05afea3b23fecfe81c8788df5515685f63e76d83",
+   "matching_pixels": [
+    1,
+    2,
+    2,
+    4,
+    1,
+    2
+   ]
+  }
+ },
+ {
+  "id": "NC08",
+  "venue": "Nature Communications",
+  "year": 2023,
+  "title": "An exact chiral amorphous spin liquid",
+  "doi": "10.1038/s41467-023-42105-9",
+  "url": "https://www.nature.com/articles/s41467-023-42105-9#Fig2",
+  "version": "published",
+  "figure": "Fig. 2b",
+  "kind": "sequential",
+  "colors": [
+   "#731A6E",
+   "#A12A63",
+   "#CB4149",
+   "#EB6628",
+   "#FB9606",
+   "#F2E865"
+  ],
+  "method": "Sampled six interior pixels along the horizontal log(IPR) strip above the histogram.",
+  "meaning": "The histogram encodes density of states by horizontal extent and log inverse participation ratio by purple through orange to yellow. Energy runs vertically.",
+  "layout": "The narrow histogram borders the spatial density map. Its color strip matches its width, with the energy axis on the outer right.",
+  "lesson": "Use a second visual channel for localization when bin length already encodes density. Label numerical color ticks if readers need absolute participation ratios.",
+  "raster": {
+   "width": 1002,
+   "height": 893,
+   "sha256": "9b3610e5b9565db6c82e8a8feeef790c1ab31ff746be04385d6df3d28348e691",
+   "matching_pixels": [
+    39,
+    39,
+    39,
+    369,
+    39,
+    39
+   ]
+  }
+ },
+ {
+  "id": "NC09",
+  "venue": "Nature Communications",
+  "year": 2023,
+  "title": "Soliton confinement in a quantum circuit",
+  "doi": "10.1038/s41467-023-43107-3",
+  "url": "https://www.nature.com/articles/s41467-023-43107-3#Fig2",
+  "version": "published",
+  "figure": "Fig. 2a–b",
+  "kind": "discrete",
+  "colors": [
+   "#8000FF",
+   "#1A96F3",
+   "#4DF3CE",
+   "#B2F396",
+   "#FF964F",
+   "#FF0000"
+  ],
+  "method": "Extracted the six recurring curve colors from the upper-left plot.",
+  "meaning": "The colors index six Josephson-to-charging energy ratios from 0.2 to 1 in free-boson and sine-Gordon calculations.",
+  "layout": "The upper plots share a color key in the left panel. Open circles and diamonds distinguish the two calculations.",
+  "lesson": "Discrete hues work for tracing these separated curves. They provide an uneven sense of spacing, so use an ordered lightness scale for quantitative interpolation.",
+  "raster": {
+   "width": 1750,
+   "height": 1481,
+   "sha256": "4c9ec39fe91e41af08ac8f8976a848e71883846ba2d38275c453c1cbe75ca5aa",
+   "matching_pixels": [
+    8488,
+    8187,
+    7999,
+    7960,
+    7887,
+    7818
+   ]
+  }
+ },
+ {
+  "id": "NC10",
+  "venue": "Nature Communications",
+  "year": 2024,
+  "title": "Transport phase diagram and anomalous metallicity in superconducting infinite-layer nickelates",
+  "doi": "10.1038/s41467-024-54135-y",
+  "url": "https://www.nature.com/articles/s41467-024-54135-y#Fig1",
+  "version": "published",
+  "figure": "Fig. 1",
+  "kind": "mixed",
+  "colors": [
+   "#FF7E79",
+   "#3C7CAC",
+   "#DEDEDE",
+   "#CC0505",
+   "#000F80",
+   "#F08229"
+  ],
+  "method": "Combined the modal red field and symbol colors with pixels inside the blue and gray regimes.",
+  "meaning": "Red, blue and gray fields indicate linear-in-temperature resistivity, quadratic behavior and a negative temperature derivative. Symbols mark characteristic temperatures, including orange hexagons for Tn.",
+  "layout": "Region labels sit within the temperature–doping map. A separate symbol key aligns with the lower right edge outside the axes.",
+  "lesson": "Use symbols for extracted transition scales and labels for inferred regimes. Fading fills lack a calibrated numerical scale and should not be read as uncertainty intervals.",
+  "raster": {
+   "width": 944,
+   "height": 792,
+   "sha256": "cacf2cd77819a6db72161a7a153edb205268fe5a5982efcc6e291e5801939529",
+   "matching_pixels": [
+    95347,
+    144,
+    16171,
+    1124,
+    642,
+    731
+   ]
+  }
+ },
+ {
+  "id": "NC11",
+  "venue": "Nature Communications",
+  "year": 2024,
+  "title": "Light-induced switching between singlet and triplet superconducting states",
+  "doi": "10.1038/s41467-024-45949-x",
+  "url": "https://www.nature.com/articles/s41467-024-45949-x#Fig5",
+  "version": "published",
+  "figure": "Fig. 5e",
+  "kind": "discrete",
+  "colors": [
+   "#3F597F",
+   "#73A1E6"
+  ],
+  "method": "Identified the two most frequent blue fills inside the right-hand parameter map.",
+  "meaning": "Dark and light blue distinguish final s-wave and chiral p-wave states as pulse fluence and inverse width vary. A star marks the pulse used in the preceding panels.",
+  "layout": "The two-entry key sits at lower left. Three small pulse sketches line up above the map and connect to positions along the horizontal axis.",
+  "lesson": "Two clearly separated lightness levels can distinguish outcomes within one hue. Keep a categorical key to avoid implying a continuous switching probability.",
+  "raster": {
+   "width": 1998,
+   "height": 770,
+   "sha256": "42ca693aebdb67b3eec9cf959239a6898765c41f850e0351f336dfcc2220d234",
+   "matching_pixels": [
+    295174,
+    108803
+   ]
+  }
+ },
+ {
+  "id": "NC12",
+  "venue": "Nature Communications",
+  "year": 2024,
+  "title": "Surface superconductivity in the topological Weyl semimetal t-PtBi2",
+  "doi": "10.1038/s41467-024-54389-6",
+  "url": "https://www.nature.com/articles/s41467-024-54389-6#Fig3",
+  "version": "published",
+  "figure": "Fig. 3b",
+  "kind": "sequential",
+  "colors": [
+   "#9E9DA5",
+   "#B2A2C6",
+   "#CBA9CE",
+   "#E4B2CB",
+   "#FDD0C1",
+   "#FFFBE3"
+  ],
+  "method": "Read six interior points from low to high on the gap scale, clear of the microscopy texture.",
+  "meaning": "Gray through lilac and peach to cream represents increasing fitted superconducting gap in meV. A white arrow locates the measured line of spectra.",
+  "layout": "The gap map has a vertical bar directly to its right and a histogram underneath. The stack of spectra occupies the left side.",
+  "lesson": "Sample the key when image texture alters local RGB. On very pale map regions, outline white arrows so the sampling path stays visible.",
+  "raster": {
+   "width": 1345,
+   "height": 1107,
+   "sha256": "7130f83223d2f83b2e748f5d22a35a57a1812653a1a87c3749eb75e7261b665d",
+   "matching_pixels": [
+    22,
+    72,
+    129,
+    62,
+    44,
+    18
+   ]
+  }
+ },
+ {
+  "id": "NC13",
+  "venue": "Nature Communications",
+  "year": 2022,
+  "title": "Topological polarization singular lasing with highly efficient radiation channel",
+  "doi": "10.1038/s41467-022-34307-4",
+  "url": "https://www.nature.com/articles/s41467-022-34307-4#Fig3",
+  "version": "published",
+  "figure": "Fig. 3d",
+  "kind": "cyclic",
+  "colors": [
+   "#C7E2BC",
+   "#60A1C3",
+   "#64467A",
+   "#824236",
+   "#B6933E",
+   "#CFDEB1"
+  ],
+  "method": "Sampled the vertical angle key from just above zero to just below 2π.",
+  "meaning": "Color represents the polarization-vector angle measured counterclockwise from positive kx. Similar pale endpoint hues bring 0 and 2π together.",
+  "layout": "The angle map lies below a matching momentum-space intensity map with polarization arrows. Both keys sit at the right of their own maps.",
+  "lesson": "Use a wraparound scale for angles and check both ends side by side. A brightness minimum halfway through the cycle should not be interpreted as weak intensity.",
+  "raster": {
+   "width": 1500,
+   "height": 890,
+   "sha256": "d87425df6aa52cd6f993512cc102a4e13543a7d79462822e62a9d73379645733",
+   "matching_pixels": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "id": "NC14",
+  "venue": "Nature Communications",
+  "year": 2022,
+  "title": "Three-dimensional photonic topological insulator without spin–orbit coupling",
+  "doi": "10.1038/s41467-022-30909-0",
+  "url": "https://www.nature.com/articles/s41467-022-30909-0#Fig3",
+  "version": "published",
+  "figure": "Fig. 3a",
+  "kind": "sequential",
+  "colors": [
+   "#2F0100",
+   "#B00100",
+   "#FF2B01",
+   "#FFAE01",
+   "#FFFF00",
+   "#FEFEC0"
+  ],
+  "method": "Sampled six positions along the horizontal intensity bar above the measured dispersion.",
+  "meaning": "Dark red through orange and yellow to pale yellow indicates increasing measured spectral intensity in arbitrary units.",
+  "layout": "A short bar runs above the frequency–momentum image. A simulated dispersion sits beside it with matching frequency bounds.",
+  "lesson": "A top bar frees the facing edges for aligned dispersion plots. A relative maximum cannot support absolute intensity comparisons across experiments.",
+  "raster": {
+   "width": 2050,
+   "height": 1541,
+   "sha256": "00adc5f796cdd8e1f701fa83f58fb66ad9e5cac70adf8bfba631a7c16f0e2a69",
+   "matching_pixels": [
+    334,
+    62,
+    24,
+    25,
+    52,
+    26
+   ]
+  }
+ },
+ {
+  "id": "NC15",
+  "venue": "Nature Communications",
+  "year": 2024,
+  "title": "Optimizing quantum gates towards the scale of logical qubits",
+  "doi": "10.1038/s41467-024-46623-y",
+  "url": "https://www.nature.com/articles/s41467-024-46623-y#Fig2",
+  "version": "published",
+  "figure": "Fig. 2a–c",
+  "kind": "mixed",
+  "colors": [
+   "#DC3C43",
+   "#F3883B",
+   "#36A452",
+   "#B7BABB"
+  ],
+  "method": "Read three horizontal benchmark rules and the repeated gray fill inside calibration-failure bars.",
+  "meaning": "Red, orange and green identify the random baseline, outlier and crossover standards for cycle error. Gray bars count calibration failures.",
+  "layout": "The standards, optimized and healed panels share aligned reference levels. The error axis is at far left and the failure axis at far right.",
+  "lesson": "Carry benchmarks across adjacent panels at the same scale. If the second axis is easily missed, move failures into a separate aligned strip.",
+  "raster": {
+   "width": 1000,
+   "height": 1085,
+   "sha256": "ff79b9dc6beb380702e71b6cc7dca2ff94414b710876c173044e8e25535dcb4d",
+   "matching_pixels": [
+    2043,
+    1188,
+    1016,
+    16657
+   ]
+  }
+ },
+ {
+  "id": "NC16",
+  "venue": "Nature Communications",
+  "year": 2024,
+  "title": "Creating and controlling global Greenberger-Horne-Zeilinger entanglement on quantum processors",
+  "doi": "10.1038/s41467-024-53140-5",
+  "url": "https://www.nature.com/articles/s41467-024-53140-5#Fig3",
+  "version": "published",
+  "figure": "Fig. 3",
+  "kind": "categorical",
+  "colors": [
+   "#D08D8E",
+   "#8EACDD",
+   "#DEAFB0",
+   "#B0C5E7"
+  ],
+  "method": "Read common rose and blue trace pixels and the lighter versions along dashed predictions.",
+  "meaning": "Rose and blue compare the GHZ signal under discrete time-crystal and Rabi drives. Circles show measurements and pale dashed curves give analytical envelopes.",
+  "layout": "A two-row legend pairs each marker with its predicted decay law above the falling data on a log axis.",
+  "lesson": "Pair formulas with their markers when the empty area is large enough. The pale envelopes need a contrast check where the measured signals overlap.",
+  "raster": {
+   "width": 995,
+   "height": 450,
+   "sha256": "d73dc52f2ff190ca70b4e1bc3aa95ea749a6da7894328ad41a6ee105f5c97417",
+   "matching_pixels": [
+    12458,
+    12283,
+    1804,
+    1167
+   ]
+  }
+ },
+ {
+  "id": "NC17",
+  "venue": "Nature Communications",
+  "year": 2024,
+  "title": "Scalable crystal structure relaxation using an iteration-free deep generative model with uncertainty quantification",
+  "doi": "10.1038/s41467-024-52378-3",
+  "url": "https://www.nature.com/articles/s41467-024-52378-3#Fig5",
+  "version": "published",
+  "figure": "Fig. 5a–c",
+  "kind": "mixed",
+  "colors": [
+   "#FBE4D5",
+   "#CA6724",
+   "#C5EAEC",
+   "#2E868A",
+   "#C2E5DA",
+   "#3A8B72"
+  ],
+  "method": "Sampled low and high values inside each of the three horizontal frequency scales.",
+  "meaning": "Orange, teal and green identify X-Mn-O, MP and C2DB. Darker hexagons indicate higher normalized frequency at a given system uncertainty and distance error.",
+  "layout": "Three aligned plots have equal-width 0–1 bars directly above their own axes. The coordinate ranges vary by dataset.",
+  "lesson": "Keep normalized-frequency scales explicit when changing hues between datasets. Similar darkness does not establish equal sample counts or matched coordinates.",
+  "raster": {
+   "width": 1999,
+   "height": 2372,
+   "sha256": "ae1cf7b2c38a36e45a6e439373c40c0dc104ae244d842b37038c5cdbe3886cbe",
+   "matching_pixels": [
+    208,
+    127,
+    129,
+    126,
+    138,
+    87
+   ]
+  }
+ },
+ {
+  "id": "NC18",
+  "venue": "Nature Communications",
+  "year": 2024,
+  "title": "From bulk effective mass to 2D carrier mobility accurate prediction via adversarial transfer learning",
+  "doi": "10.1038/s41467-024-49686-z",
+  "url": "https://www.nature.com/articles/s41467-024-49686-z#Fig2",
+  "version": "published",
+  "figure": "Fig. 2a",
+  "kind": "categorical",
+  "colors": [
+   "#A4C1E9",
+   "#F3A56D"
+  ],
+  "method": "Read the modal blue and orange inside the paired bars of panel a.",
+  "meaning": "Blue bars show mean absolute error and orange bars show one minus R² for four transfer-learning and comparison methods. Matching dashed lines mark the baselines.",
+  "layout": "The two metrics have axes on opposite sides of the plot. Gray observations and error bars lie over each pair, with the key at upper right.",
+  "lesson": "Keep baseline and bar colors paired within this plot. In the neighboring embedding plots similar hues instead identify bulk and 2D materials, so a global key would mislead.",
+  "raster": {
+   "width": 1750,
+   "height": 787,
+   "sha256": "bc1bd027154d05bb3099a39528ed4ce1d123de6478b0ecc7bc8b3c3943ee7284",
+   "matching_pixels": [
+    66565,
+    63055
+   ]
+  }
+ },
+ {
+  "id": "NC19",
+  "venue": "Nature Communications",
+  "year": 2023,
+  "title": "Cavity-enhanced single-shot readout of a quantum dot spin within 3 nanoseconds",
+  "doi": "10.1038/s41467-023-39568-1",
+  "url": "https://www.nature.com/articles/s41467-023-39568-1#Fig2",
+  "version": "published",
+  "figure": "Fig. 2c–d",
+  "kind": "categorical",
+  "colors": [
+   "#334DB3",
+   "#E6142F",
+   "#C1C9E8",
+   "#F7B8C0"
+  ],
+  "method": "Read two saturated strokes and their pale area fills in the right-hand time traces.",
+  "meaning": "The upper blue and red curves show count fractions when spin up and spin down are bright, respectively. The fills extend to 3 ns. In the lower error plot color distinguishes dark and bright errors.",
+  "layout": "Each upper count plot touches a lower fidelity or error plot on the same time axis. Arrows label the lower curves directly.",
+  "lesson": "Align the integration cutoff across panels. Retain the direct labels because the two colors change meaning in the error breakdown.",
+  "raster": {
+   "width": 2050,
+   "height": 733,
+   "sha256": "4fb13464cd1ccde0a0b158e329be1e872f12310d474798acad57c6b33fe6d402",
+   "matching_pixels": [
+    42091,
+    12878,
+    47975,
+    44467
+   ]
+  }
+ },
+ {
+  "id": "NC20",
+  "venue": "Nature Communications",
+  "year": 2023,
+  "title": "Quantum storage of entangled photons at telecom wavelengths in a crystal",
+  "doi": "10.1038/s41467-023-42741-1",
+  "url": "https://www.nature.com/articles/s41467-023-42741-1#Fig5",
+  "version": "published",
+  "figure": "Fig. 5a–c",
+  "kind": "categorical",
+  "colors": [
+   "#17489C",
+   "#E61F19"
+  ],
+  "method": "Read repeating blue and red stroke values inside the coincidence plots.",
+  "meaning": "Blue and red identify interferometer ports 1 and 2. In the delay scans solid and dashed strokes distinguish 0° and 180° settings.",
+  "layout": "Two delay plots use matching axes with port names at upper left. A phase sweep at right overlays the two port signals.",
+  "lesson": "Preserve port colors when changing the horizontal variable. Check dash visibility at the narrow peaks, and distinguish the two port markers if the overlaid curves must print in grayscale.",
+  "raster": {
+   "width": 1750,
+   "height": 452,
+   "sha256": "fdb9c58926ccebda95e4471469465cba90b94acb200a94396eae828af6102191",
+   "matching_pixels": [
+    1859,
+    1571
+   ]
+  }
+ },
+ {
+  "id": "NP01",
+  "venue": "Nature Physics",
+  "year": 2026,
+  "title": "Observation of quantum entanglement between free electrons and photons",
+  "doi": "10.1038/s41567-026-03508-9",
+  "url": "https://www.nature.com/articles/s41567-026-03508-9/figures/3",
+  "version": "published",
+  "figure": "Fig. 3d–f",
+  "kind": "categorical",
+  "colors": [
+   "#7570B2",
+   "#D6D4E9",
+   "#DC5D00",
+   "#F4CFB4"
+  ],
+  "method": "Repeated RGB values from fitted curves and pale point interiors in the lower row of the publisher PNG.",
+  "meaning": "Purple and orange identify the two photon detector outcomes. Pale points give electron counts and saturated curves give sinusoidal fits.",
+  "layout": "Three phase scans share a baseline. The left plot names the detector channels directly and each upper right corner reports the waveplate angles.",
+  "lesson": "Carry the same detector hues across settings. Where counts overlap, use a stronger fit stroke and check that isolated points still survive reduction.",
+  "raster": {
+   "width": 1798,
+   "height": 1149,
+   "sha256": "15d96db995ab37e752388955afba0097ef60b9ef0d9998e6ad787e562d419d21",
+   "matching_pixels": [
+    78,
+    2195,
+    43,
+    1330
+   ]
+  }
+ },
+ {
+  "id": "NP02",
+  "venue": "Nature Physics",
+  "year": 2026,
+  "title": "Logical multi-qubit entanglement with dual-rail superconducting qubits",
+  "doi": "10.1038/s41567-026-03211-9",
+  "url": "https://www.nature.com/articles/s41567-026-03211-9/figures/4",
+  "version": "published",
+  "figure": "Fig. 4b",
+  "kind": "diverging",
+  "colors": [
+   "#B60A27",
+   "#F4987A",
+   "#DEDCDB",
+   "#8BADFD",
+   "#3F53C6"
+  ],
+  "method": "Five pixels down the middle of the process-matrix colour bar, listed from negative to positive.",
+  "meaning": "Real entries of the logical CNOT process matrix range from red through grey at zero to blue. The adjacent GHZ matrix displays magnitudes only.",
+  "layout": "Tomography panels sit side by side below a pulse sequence. Each panel has its own vertical scale on the right.",
+  "lesson": "Use a two-sided scale for signed entries and a one-sided scale for magnitudes. A top view avoids occlusion when small entries also matter.",
+  "raster": {
+   "width": 1735,
+   "height": 1240,
+   "sha256": "1e88009dbf9af744cba6ebb3c2bd4531c5a42b396fdf0a248cb42fcc4fc6ebc4",
+   "matching_pixels": [
+    14,
+    14,
+    31,
+    39,
+    25
+   ]
+  }
+ },
+ {
+  "id": "NP03",
+  "venue": "Nature Physics",
+  "year": 2026,
+  "title": "Quantum field theory dynamics on a spin–phonon quantum computer",
+  "doi": "10.1038/s41567-026-03402-4",
+  "url": "https://www.nature.com/articles/s41567-026-03402-4/figures/2",
+  "version": "published",
+  "figure": "Fig. 2a–o",
+  "kind": "categorical",
+  "colors": [
+   "#B288BD",
+   "#F79320",
+   "#9ACA3D"
+  ],
+  "method": "Dominant non-grey marker colours across the time-series grid in the published PNG.",
+  "meaning": "Purple squares denote qubit-state probabilities, orange triangles mode 0 occupation probabilities and green circles mode 1. Filled and open markers distinguish experiment and emulation.",
+  "layout": "A five-row by three-column grid places occupations inside their axes and time labels along the bottom. The probability scales vary.",
+  "lesson": "Reuse one shape per observable and reserve fill for provenance. Mark scale changes explicitly before comparing oscillation amplitudes across rows.",
+  "raster": {
+   "width": 1535,
+   "height": 1297,
+   "sha256": "d408477760e91dd0689a649ec2d28d6f336a85b97995e9a79c3109106e6a3a8f",
+   "matching_pixels": [
+    7760,
+    15630,
+    30914
+   ]
+  }
+ },
+ {
+  "id": "NP04",
+  "venue": "Nature Physics",
+  "year": 2026,
+  "title": "Quantum many-body mixed phase space revealed by hybrid feedback control",
+  "doi": "10.1038/s41567-026-03431-z",
+  "url": "https://www.nature.com/articles/s41567-026-03431-z/figures/3",
+  "version": "published",
+  "figure": "Fig. 3c",
+  "kind": "diverging",
+  "colors": [
+   "#175290",
+   "#408FC1",
+   "#E3EDF3",
+   "#F6AF8E",
+   "#840924"
+  ],
+  "method": "Colour-bar centreline pixels in the PNG, sampled from low to high with the printed zero tick at y=561.",
+  "meaning": "Blue to red tracks the measured imbalance of the central sites over delay and feedback iteration.",
+  "layout": "A narrow vertical key sits beside the heat map between two trajectory views. The palest part of the key lies slightly above the zero tick.",
+  "lesson": "If the sign of the imbalance drives the claim, anchor the neutral colour to zero. Unequal extrema can shift the visual midpoint.",
+  "raster": {
+   "width": 1807,
+   "height": 825,
+   "sha256": "2d098360900e36262da94413aaf0d9a693ed495ee7ee673f1288f6bbbac98471",
+   "matching_pixels": [
+    36,
+    457,
+    110,
+    18,
+    36
+   ]
+  }
+ },
+ {
+  "id": "NP05",
+  "venue": "Nature Physics",
+  "year": 2026,
+  "title": "Teleportation transition of surface codes on a superconducting quantum processor",
+  "doi": "10.1038/s41567-026-03484-0",
+  "url": "https://www.nature.com/articles/s41567-026-03484-0/figures/2",
+  "version": "published",
+  "figure": "Fig. 2b",
+  "kind": "mixed",
+  "colors": [
+   "#E0D2D2",
+   "#EABCBC",
+   "#F4A6A6",
+   "#CBD4D9",
+   "#9ABED4",
+   "#5FA4CB"
+  ],
+  "method": "Three interior pixels along each horizontal scale, first Z then X, in the publisher PNG.",
+  "meaning": "Pink marks Z-type stabilizers and blue marks X-type stabilizers. Within each family, colour strength encodes parity on a 0–1 scale.",
+  "layout": "Matched before and after lattices carry printed values in each cell. The two short keys sit together underneath.",
+  "lesson": "Two single-hue ramps separate interleaved families. Retain numbers for comparisons across hues because equal values need not look equally dark.",
+  "raster": {
+   "width": 2161,
+   "height": 908,
+   "sha256": "803c9f70689ac793936be556c4e84fe2337a90802c1846cf02fa8f70ee7410ea",
+   "matching_pixels": [
+    37,
+    59,
+    951,
+    8,
+    28,
+    49
+   ]
+  }
+ },
+ {
+  "id": "NP06",
+  "venue": "Nature Physics",
+  "year": 2024,
+  "title": "A synthetic magnetic vector potential in a 2D superconducting qubit array",
+  "doi": "10.1038/s41567-024-02661-3",
+  "url": "https://www.nature.com/articles/s41567-024-02661-3/figures/2",
+  "version": "published",
+  "figure": "Fig. 2a–c",
+  "kind": "sequential",
+  "colors": [
+   "#0A0722",
+   "#B73558",
+   "#F4DD4E",
+   "#481769",
+   "#228D8D",
+   "#C4E022"
+  ],
+  "method": "Three low-to-high samples from each top-row key, device first and ideal model second.",
+  "meaning": "The opposite-site population is mapped onto two ramps. Experiment and device simulation use a dark-to-yellow ramp through red, the ideal model one through green.",
+  "layout": "Rows change ring size. Experiment, device model and ideal model occupy aligned columns, with keys after the two simulation columns.",
+  "lesson": "Read the limits before comparing brightness. In row b the device key tops out at 0.5 and the ideal key at 1. Use one scale for direct magnitude comparisons.",
+  "raster": {
+   "width": 1722,
+   "height": 1038,
+   "sha256": "757facb6439800762930e82578f47340f219145b44e36e815bc97b59d7a5310a",
+   "matching_pixels": [
+    4809,
+    22,
+    22,
+    2109,
+    320,
+    56
+   ]
+  }
+ },
+ {
+  "id": "NP07",
+  "venue": "Nature Physics",
+  "year": 2024,
+  "title": "Empowering deep neural quantum states through efficient optimization",
+  "doi": "10.1038/s41567-024-02566-1",
+  "url": "https://www.nature.com/articles/s41567-024-02566-1/figures/2",
+  "version": "published",
+  "figure": "Fig. 2a–c",
+  "kind": "categorical",
+  "colors": [
+   "#D95F02",
+   "#E7298A",
+   "#66A61E",
+   "#E6AB02",
+   "#1B9E77",
+   "#7570B3"
+  ],
+  "method": "Repeated marker and line RGB values from the three error plots, omitting grey references.",
+  "meaning": "Distinct marks encode variational models. Teal and violet track two ResNet designs, while orange squares identify the RBM in panel a.",
+  "layout": "Three adjacent axes show relative energy error against parameter count. Legends sit low in each panel and dashed benchmarks are labelled in place.",
+  "lesson": "Connect points only within a model family. Identify benchmark assumptions in the caption when the reference and studied systems have different boundary conditions.",
+  "raster": {
+   "width": 1771,
+   "height": 776,
+   "sha256": "7a7f995b9b9a710a491a69d7b2a65847df64f6821058fc0f28dd7f60fff96553",
+   "matching_pixels": [
+    1655,
+    443,
+    289,
+    434,
+    3103,
+    2615
+   ]
+  }
+ },
+ {
+  "id": "NP08",
+  "venue": "Nature Physics",
+  "year": 2025,
+  "title": "Quantum thermalization and Floquet engineering in a spin ensemble with a clock transition",
+  "doi": "10.1038/s41567-025-02943-4",
+  "url": "https://www.nature.com/articles/s41567-025-02943-4/figures/3",
+  "version": "published",
+  "figure": "Fig. 3a–b",
+  "kind": "categorical",
+  "colors": [
+   "#5B2C70",
+   "#B13B2F",
+   "#DD7630"
+  ],
+  "method": "Repeated saturated colours from the three coherence traces in the lower panel of the PNG.",
+  "meaning": "Purple, red and orange refer to a spin pair, a disorder-free ensemble and a disordered ensemble. Orange also appears on experimental symbols.",
+  "layout": "Three colour-framed model sketches sit above a single decay plot. Roman numerals link each sketch to its curve.",
+  "lesson": "Use a short repeated identifier when model colours are close. Separate measurements from theory by markers and uncertainty bars even when their colours match.",
+  "raster": {
+   "width": 1056,
+   "height": 824,
+   "sha256": "94867c2a990f183590390dff9ae2512189f9f5fd1383f2c9f1220623b0919444",
+   "matching_pixels": [
+    2923,
+    1856,
+    15860
+   ]
+  }
+ },
+ {
+  "id": "NP09",
+  "venue": "npj Quantum Information",
+  "year": 2025,
+  "title": "Trade-off between gradient measurement efficiency and expressivity in deep quantum neural networks",
+  "doi": "10.1038/s41534-025-01036-7",
+  "url": "https://www.nature.com/articles/s41534-025-01036-7/figures/4",
+  "version": "published",
+  "figure": "Fig. 4",
+  "kind": "mixed",
+  "colors": [
+   "#1F77B4",
+   "#FF7F0E",
+   "#2CA02C",
+   "#D2E4F0",
+   "#FFE5CF",
+   "#D5ECD5"
+  ],
+  "method": "Repeated PNG colours from the three strokes followed by their unblended test-loss bands in the same order.",
+  "meaning": "Blue, orange and green distinguish SLPA, symmetric and non-symmetric circuits. Solid curves show test loss and dashed curves training loss. Bands span the minimum to maximum test loss over 20 initializations.",
+  "layout": "The legend pairs solid and dashed samples vertically in three columns above the curves. The loss axis is logarithmic.",
+  "lesson": "Keep train and test styles consistent across architectures. Label min–max envelopes explicitly so overlapping bands cannot be mistaken for confidence intervals.",
+  "raster": {
+   "width": 945,
+   "height": 720,
+   "sha256": "8b2b86eaf3f6dbdb119fb8338338fe8272cfe317c7434321b86c02026acee371",
+   "matching_pixels": [
+    13777,
+    6001,
+    4514,
+    38122,
+    67392,
+    34246
+   ]
+  }
+ },
+ {
+  "id": "NP10",
+  "venue": "npj Quantum Information",
+  "year": 2026,
+  "title": "Experimental demonstration of quantum continual learning with superconducting qubits",
+  "doi": "10.1038/s41534-025-01174-y",
+  "url": "https://www.nature.com/articles/s41534-025-01174-y/figures/2",
+  "version": "published",
+  "figure": "Fig. 2",
+  "kind": "categorical",
+  "colors": [
+   "#FCD5B5",
+   "#EBF1DE",
+   "#F2DCDB"
+  ],
+  "method": "Dominant chromatic fills from the input strip and the first rotation block of the PNG.",
+  "meaning": "Peach identifies classical input features. Pale green and pink distinguish X and Z rotations within the quantum classifier.",
+  "layout": "Feature boxes align above a bracketed block. Labelled gates sit on qubit wires, with a central break for omitted wires and a measurement at the right.",
+  "lesson": "Use pale fills behind algebra and preserve the gate symbols in black. Similar lightness makes colour alone unreliable when the circuit is reduced.",
+  "raster": {
+   "width": 1450,
+   "height": 834,
+   "sha256": "53ccf9c91aecaac1066986a02554e59a9b997503f805d65656fb684d06a5fcb3",
+   "matching_pixels": [
+    8761,
+    107970,
+    53627
+   ]
+  }
+ },
+ {
+  "id": "NP11",
+  "venue": "Nature Machine Intelligence",
+  "year": 2026,
+  "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+  "doi": "10.1038/s42256-026-01336-3",
+  "url": "https://www.nature.com/articles/s42256-026-01336-3/figures/2",
+  "version": "published",
+  "figure": "Fig. 2a",
+  "kind": "sequential",
+  "colors": [
+   "#321148",
+   "#234491",
+   "#087A7A",
+   "#4DA848",
+   "#D2BD40",
+   "#FCD9BD"
+  ],
+  "method": "Six samples along the vertical epoch key, ordered from early to late in the published PNG.",
+  "meaning": "Point colour shows training epoch along an orbit in a two-dimensional parameter subspace.",
+  "layout": "The large trajectory panel and its full-height key occupy the left. A histogram and a scaling plot are stacked at right.",
+  "lesson": "A colour ramp can show time without drawing lines across a chaotic trajectory. Keep the light end visible against the background when marks are small.",
+  "raster": {
+   "width": 1501,
+   "height": 736,
+   "sha256": "aec68a9fbc010073a411f7e75aee5371c41ae98e81b5fa808152f6406a08a6ac",
+   "matching_pixels": [
+    48,
+    48,
+    48,
+    48,
+    48,
+    50
+   ]
+  }
+ },
+ {
+  "id": "NP12",
+  "venue": "Nature Machine Intelligence",
+  "year": 2025,
+  "title": "Fast, scale-adaptive and uncertainty-aware downscaling of Earth system model fields with generative machine learning",
+  "doi": "10.1038/s42256-025-00980-5",
+  "url": "https://www.nature.com/articles/s42256-025-00980-5/figures/2",
+  "version": "published",
+  "figure": "Fig. 2a–h",
+  "kind": "sequential",
+  "colors": [
+   "#F6FBCC",
+   "#C7E9C3",
+   "#73C8CE",
+   "#4C99C6",
+   "#5160AB",
+   "#3A4A79"
+  ],
+  "method": "Six interior pixels along the common horizontal precipitation key from low to high.",
+  "meaning": "Daily precipitation increases from light yellow through green and cyan to dark blue across reference, model and downscaled fields.",
+  "layout": "Eight maps form four aligned rows with one labelled horizontal scale below the grid. Short headings identify the data and resolution.",
+  "lesson": "A shared key supports comparisons across resolutions. Similar colour patterns alone cannot demonstrate pointwise agreement for unpaired weather fields.",
+  "raster": {
+   "width": 1819,
+   "height": 2257,
+   "sha256": "2d8e828c9330deb625e4c8e589bc242f6092cd942a100cd4d6c76b1b532597f9",
+   "matching_pixels": [
+    15918,
+    3711,
+    1551,
+    751,
+    462,
+    27998
+   ]
+  }
+ },
+ {
+  "id": "NP13",
+  "venue": "Communications Physics",
+  "year": 2025,
+  "title": "Many-body phases from effective geometrical frustration and long-range interactions in a subwavelength lattice",
+  "doi": "10.1038/s42005-025-02043-y",
+  "url": "https://www.nature.com/articles/s42005-025-02043-y/figures/2",
+  "version": "published",
+  "figure": "Fig. 2b",
+  "kind": "categorical",
+  "colors": [
+   "#0173B2",
+   "#DE8F05",
+   "#029E73",
+   "#CC78BC",
+   "#D55E00"
+  ],
+  "method": "Five frequent saturated stroke colours in the N = 5 adiabatic potential plot of the PNG.",
+  "meaning": "Colour identifies the dressed state, linking each adiabatic potential to its representative Wannier function.",
+  "layout": "The potential and Wannier panels share horizontal position ticks. A second paired stack above shows the three-state case.",
+  "lesson": "Align position axes to preserve the spatial correspondence. For more states, label representative peaks because the orange and vermilion strokes become hard to distinguish.",
+  "raster": {
+   "width": 1000,
+   "height": 987,
+   "sha256": "36541d39ba1862384df445c9f022669fba45921f434bad7c50d6d794d0fcdecf",
+   "matching_pixels": [
+    8556,
+    13624,
+    8943,
+    4380,
+    4373
+   ]
+  }
+ },
+ {
+  "id": "NP14",
+  "venue": "Communications Physics",
+  "year": 2025,
+  "title": "Environmental quantum states trigger emission in nonlinear photonics",
+  "doi": "10.1038/s42005-025-02424-3",
+  "url": "https://www.nature.com/articles/s42005-025-02424-3/figures/3",
+  "version": "published",
+  "figure": "Fig. 3c–d",
+  "kind": "categorical",
+  "colors": [
+   "#FF1D0B",
+   "#29860F"
+  ],
+  "method": "Recurring red fill and green outline pixels within the lower-right data bars of the PNG.",
+  "meaning": "Red represents the overlap condition in panel a and green the energy-matching condition in b. In panel d the direction of a bar conveys sign.",
+  "layout": "The two distributions sit side by side. A legend inside the bar plot pairs solid fills with hatched outlines, and a horizontal baseline marks zero.",
+  "lesson": "Preserve the pattern and line-style distinction for readers who cannot separate red from green. Restate the key if the same colours change meaning between rows.",
+  "raster": {
+   "width": 1350,
+   "height": 1163,
+   "sha256": "d3ad472db65009c4500e4063fffb29a9eef3e9fcddf39740c93b178b889cf817",
+   "matching_pixels": [
+    12487,
+    154
+   ]
+  }
+ },
+ {
+  "id": "NP15",
+  "venue": "Communications Physics",
+  "year": 2024,
+  "title": "Quantum origin of anomalous Floquet phases in cavity-QED materials",
+  "doi": "10.1038/s42005-024-01908-y",
+  "url": "https://www.nature.com/articles/s42005-024-01908-y/figures/4",
+  "version": "published",
+  "figure": "Fig. 4c",
+  "kind": "sequential",
+  "colors": [
+   "#D0E2F2",
+   "#9DCAE1",
+   "#4E9ACB",
+   "#1865AC",
+   "#083776"
+  ],
+  "method": "Five interior pixels sampled around the blue trajectory from the pale end toward the arrowhead.",
+  "meaning": "Increasing blue depth indicates the direction of the momentum sweep around the SSH Bloch-vector trajectory.",
+  "layout": "A single trajectory is centred beneath two comparison panels. Dashed axes cross at a marked origin and an arrowhead gives direction.",
+  "lesson": "Use a gradient and arrow to show a directed sweep. A true phase map needs matching colours at equivalent endpoints, which this directional ramp lacks.",
+  "raster": {
+   "width": 1001,
+   "height": 973,
+   "sha256": "247d6cc88182b688e7e6d6c1251284d0e8b480dddb79d3674e724c06b29ffda0",
+   "matching_pixels": [
+    31,
+    45,
+    32,
+    50,
+    30
+   ]
+  }
+ },
+ {
+  "id": "A01",
+  "venue": "PRL",
+  "year": 2026,
+  "title": "Quantum Channels on Graphs: A Resonant Tunneling Perspective",
+  "doi": "10.1103/21c5-cvnn",
+  "url": "https://journals.aps.org/prl/pdf/10.1103/21c5-cvnn",
+  "version": "published",
+  "figure": "Fig. 3, p. 5",
+  "kind": "categorical",
+  "colors": [
+   "#FFA500",
+   "#1A1AFF",
+   "#FF2600"
+  ],
+  "method": "PDFium at 288 dpi. Frequent orange and blue pixels on curve segments away from the keys, plus red arrow interiors.",
+  "meaning": "Orange tracks the resonantly concatenated channel and blue the reference channel. The lower panel compares an orange lower bound with a blue upper bound. Red arrows locate narrow resonances.",
+  "layout": "Single column. Two aligned energy scans each place a formula key at center right and a magnified low-energy window below it.",
+  "lesson": "Repeat the zoom where a narrow resonance could disappear in print. Mark the change from capacities to bounds explicitly, since color alone preserves only channel identity.",
+  "raster": {
+   "width": 1000,
+   "height": 1328,
+   "sha256": "36150f60b20ac73436ea59e2b9a1ce7642a95ae7532cad581f1e76b74d994ffd",
+   "matching_pixels": [
+    410,
+    77,
+    1335
+   ]
+  }
+ },
+ {
+  "id": "A02",
+  "venue": "PRL",
+  "year": 2026,
+  "title": "Distinguishing Coherent and Incoherent Errors in Multiround Time-Reversed Dynamics via Scramblons",
+  "doi": "10.1103/j72q-pf3h",
+  "url": "https://journals.aps.org/prl/pdf/10.1103/j72q-pf3h",
+  "version": "published",
+  "figure": "Fig. 4, p. 5",
+  "kind": "categorical",
+  "colors": [
+   "#59B2E5",
+   "#0073B2",
+   "#E59D00",
+   "#D55E00"
+  ],
+  "method": "PDFium at 288 dpi. Dominant colors in the plotted symbols and matching key in (b).",
+  "meaning": "In (b), light and dark blue distinguish incoherent and coherent scaling coefficients at Jt = 2. Gold and burnt orange make the same distinction at Jt = 9.",
+  "layout": "Single column. Echo traces and scaling points sit side by side. Their keys occupy the upper right and upper left respectively, with dashed scaling guides in (b).",
+  "lesson": "Repeat marker shapes across times when the error mechanism must remain identifiable. The two panels key different quantities, so a single color key would misidentify the traces.",
+  "raster": {
+   "width": 992,
+   "height": 384,
+   "sha256": "0d821e6d5f4e1b7d036320816d81574912926b0ce61c6ed9e0211e7606d0ad33",
+   "matching_pixels": [
+    280,
+    435,
+    170,
+    302
+   ]
+  }
+ },
+ {
+  "id": "A03",
+  "venue": "PRL",
+  "year": 2026,
+  "title": "Active Quantum Matter from Monitored Pure-State Dynamics",
+  "doi": "10.1103/zhdk-kgzx",
+  "url": "https://journals.aps.org/prl/pdf/10.1103/zhdk-kgzx",
+  "version": "published",
+  "figure": "Fig. 2, p. 3",
+  "kind": "sequential",
+  "colors": [
+   "#030210",
+   "#5A116D",
+   "#BA3653",
+   "#F9880E",
+   "#F3F587"
+  ],
+  "method": "PDFium at 288 dpi. Five interior samples along the bar in (a), bottom to top.",
+  "meaning": "The bar and main text identify the active spin–current correlation coefficient as Δ_sc. The caption names Δ_cs. Gray hatching separates the short-range phase.",
+  "layout": "Double column. The left map and its right-hand bar match the height of four coefficient scans in a two-by-two block with internal keys.",
+  "lesson": "Hatching keeps a distinct phase outside the numerical ramp. Check the index order against the axis and derivation before transferring the coefficient to a cut.",
+  "raster": {
+   "width": 2056,
+   "height": 856,
+   "sha256": "50bdf9e151aa52e96aefc6423a166523ad4778cd4db1a85e369c2a908a75f9bf",
+   "matching_pixels": [
+    58,
+    376,
+    58,
+    83,
+    111
+   ]
+  }
+ },
+ {
+  "id": "A04",
+  "venue": "PRL",
+  "year": 2026,
+  "title": "Generation of Fully Phase-Controlled Two-Photon Entangled States",
+  "doi": "10.1103/4gnb-y56d",
+  "url": "https://journals.aps.org/prl/pdf/10.1103/4gnb-y56d",
+  "version": "published",
+  "figure": "Fig. 4, p. 3",
+  "kind": "mixed",
+  "colors": [
+   "#ED7C6F",
+   "#69B3E4",
+   "#60C389",
+   "#2138AB"
+  ],
+  "method": "PDFium at 288 dpi. Interior pixel modes of the three bar groups in (a) and the blue points in (c).",
+  "meaning": "Coral, light blue and green group H/V, D/A and R/L detector outcomes. Black outlines show ideal probabilities. Deep blue points in the lower row are contrast measurements.",
+  "layout": "Double column. Each Bell-state column pairs grouped probabilities with a phase scan. Basis labels sit under the bars. The caption identifies the black outlines and fits.",
+  "lesson": "Use an unfilled reference to keep the measured bar and its uncertainty visible. Spell out the role of black in each row when the lower curve is a fit and the upper outline is a prediction.",
+  "raster": {
+   "width": 2064,
+   "height": 1224,
+   "sha256": "295d7eb1be2f50b484c1ca5314ea46004fc374e4009215f9d699a89228c2d04f",
+   "matching_pixels": [
+    23819,
+    24531,
+    23935,
+    452
+   ]
+  }
+ },
+ {
+  "id": "A05",
+  "venue": "PRL",
+  "year": 2026,
+  "title": "Anisotropic and Nonadditive Interactions of a Rydberg Impurity in a Quantum Bath",
+  "doi": "10.1103/38vj-6fqc",
+  "url": "https://journals.aps.org/prl/pdf/10.1103/38vj-6fqc",
+  "version": "published",
+  "figure": "Fig. 3, p. 4",
+  "kind": "sequential",
+  "colors": [
+   "#050317",
+   "#5C126E",
+   "#BA3754",
+   "#F6870A",
+   "#F3F381"
+  ],
+  "method": "PDFium at 288 dpi. Five samples inside the vertical bar of (c), from low to high absorption.",
+  "meaning": "Dark violet through orange to yellow tracks absorption A(ω) in arbitrary units. Thin pink and purple branches mark dimer and trimer features.",
+  "layout": "Single column. A small orientation sketch and partial-wave plot share the top row. The spectrum spans the lower row with a vertical scale on its right.",
+  "lesson": "A full-width spectrum can resolve the repeated resonances beneath a compact mechanism sketch. Check overlay contrast over bright ridges before using similarly colored guides.",
+  "raster": {
+   "width": 1000,
+   "height": 776,
+   "sha256": "baeecf4820bd413c13d1e4fae12ff55a3aa03c8c42a9a5994b391ddd0dc27353",
+   "matching_pixels": [
+    494,
+    93,
+    31,
+    19,
+    19
+   ]
+  }
+ },
+ {
+  "id": "A06",
+  "venue": "PRX",
+  "year": 2026,
+  "title": "Strain-Tunable Anomalous Hall Effect in Hexagonal MnTe",
+  "doi": "10.1103/589s-s1yy",
+  "url": "https://journals.aps.org/prx/pdf/10.1103/589s-s1yy",
+  "version": "published",
+  "figure": "Fig. 3, p. 4",
+  "kind": "discrete",
+  "colors": [
+   "#386BFA",
+   "#12C7E6",
+   "#5AF7C4",
+   "#F1C36D",
+   "#FF6735"
+  ],
+  "method": "PDFium at 288 dpi. Pixel modes of the five separated Hall traces in (c).",
+  "meaning": "At 240 K the offsets run from blue for compression through mint near zero strain to orange-red for tension. Other temperature columns use slightly different measured strains.",
+  "layout": "Double column. Three temperature columns align Hall and longitudinal sweeps. Strain labels sit on the traces. A left stack holds geometry, control and summary with a separate temperature key.",
+  "lesson": "Write the measured strain next to each offset trace. Equal hues across temperatures indicate comparable positions in the sweep and cannot substitute for exact strain matching.",
+  "raster": {
+   "width": 2064,
+   "height": 1120,
+   "sha256": "e55d15e311faaebbcdff380899903d6695ffb338f8353eb12b45da48cc0fb953",
+   "matching_pixels": [
+    337,
+    555,
+    298,
+    601,
+    339
+   ]
+  }
+ },
+ {
+  "id": "A07",
+  "venue": "PRX",
+  "year": 2026,
+  "title": "Pseudogap, Fermi Liquid, Van Hove Singularity, and Maxima of the Compressibility and of the Knight Shift as a Function of Doping in the Two-Dimensional Hubbard Model",
+  "doi": "10.1103/7v3y-tbbr",
+  "url": "https://journals.aps.org/prx/pdf/10.1103/7v3y-tbbr",
+  "version": "published",
+  "figure": "Fig. 4, p. 8",
+  "kind": "discrete",
+  "colors": [
+   "#008000",
+   "#FF0000",
+   "#000000",
+   "#0000FF"
+  ],
+  "method": "PDFium at 288 dpi. Four repeated stroke colors inside the upper axes, excluding the axes and labels.",
+  "meaning": "Green, red, black and blue trace compressibility versus doping at T = 0.025, 0.0714, 0.1 and 0.15. Dash patterns repeat the temperature code.",
+  "layout": "Single column. Two touching plots align doping. Narrow labels to the right distinguish U = 7 and 3.69. A single horizontal legend sits below the pair.",
+  "lesson": "Use line styles to keep nearby temperatures traceable in grayscale. Compare peak positions directly across the vertical stack and read the separate ordinate scales before judging heights.",
+  "raster": {
+   "width": 1000,
+   "height": 1304,
+   "sha256": "282d9f5acb615a4c609ee63383029560bf71b9f6b5e8dc6754b4ea22b389d73b",
+   "matching_pixels": [
+    4905,
+    2584,
+    21684,
+    3285
+   ]
+  }
+ },
+ {
+  "id": "A08",
+  "venue": "PRX",
+  "year": 2026,
+  "title": "Observation of Synchronization between Two Quantum van der Pol Oscillators in Trapped Ions",
+  "doi": "10.1103/w1bm-wjl4",
+  "url": "https://journals.aps.org/prx/pdf/10.1103/w1bm-wjl4",
+  "version": "published",
+  "figure": "Fig. 4, p. 5",
+  "kind": "sequential",
+  "colors": [
+   "#E5EEF9",
+   "#B7D4E9",
+   "#6BADD4",
+   "#2F7FBE",
+   "#104C91"
+  ],
+  "method": "PDFium at 288 dpi. Five interior samples at roughly 10–90% of the upper Wigner bar, bottom to top.",
+  "meaning": "Darker blue denotes larger displayed Wigner values. The experimental row runs from 0 to 0.04 and the simulation row from 0 to 0.14.",
+  "layout": "Double column. Five time columns align measured and simulated phase-space maps. Separate vertical bars sit at the right. A time arrow spans the bottom.",
+  "lesson": "Row-specific ranges expose the formation of the ring. Comparing amplitudes requires the numerical scales or a common normalization. A signed map is needed if negativity matters.",
+  "raster": {
+   "width": 2064,
+   "height": 760,
+   "sha256": "2ce45d512ce6c88fca1df3cfbb42f2781d9451487d0ae76d70a2a39d15b3bf44",
+   "matching_pixels": [
+    2533,
+    763,
+    29,
+    42,
+    42
+   ]
+  }
+ },
+ {
+  "id": "A09",
+  "venue": "PRX",
+  "year": 2026,
+  "title": "Quantifying Quantum Computational Advantage on a Processor of Ultracold Atoms",
+  "doi": "10.1103/5mqb-3by1",
+  "url": "https://journals.aps.org/prx/pdf/10.1103/5mqb-3by1",
+  "version": "published",
+  "figure": "Fig. 4, p. 6",
+  "kind": "categorical",
+  "colors": [
+   "#E66F51",
+   "#2A9D8E"
+  ],
+  "method": "PDFium at 288 dpi. Common coral and teal stroke pixels in (b), excluding its key.",
+  "meaning": "Coral identifies the thermalized phase and teal the many-body localized phase. The plotted quantity is mutual information I_AB constructed from second Rényi entropies. Error bars denote SEM.",
+  "layout": "Single column. The two-copy protocol leads to an expanded lattice view above an aligned subsystem-size scan. The scan key sits inside the upper left.",
+  "lesson": "Name the derived observable on the axis and in the caption. Calling it entropy alone can obscure the subtraction of the joint entropy when comparing scaling.",
+  "raster": {
+   "width": 1000,
+   "height": 1144,
+   "sha256": "4431e13a88fba3ac7f07ff85fe055964c2ff352632569bd0bf953a8d0b5df8b6",
+   "matching_pixels": [
+    1533,
+    2460
+   ]
+  }
+ },
+ {
+  "id": "A10",
+  "venue": "PRX",
+  "year": 2026,
+  "title": "Passive Quantum Error Correction of Photon Loss at Breakeven",
+  "doi": "10.1103/nvbm-97vs",
+  "url": "https://journals.aps.org/prx/pdf/10.1103/nvbm-97vs",
+  "version": "published",
+  "figure": "Fig. 2, p. 3",
+  "kind": "diverging",
+  "colors": [
+   "#0E477E",
+   "#7AB5D7",
+   "#F9F8F6",
+   "#E68467",
+   "#7A1024"
+  ],
+  "method": "PDFium at 288 dpi. Five points up the shared parity bar in (d), including its near-white midpoint.",
+  "meaning": "Blue and red denote negative and positive parity in Wigner tomography. The neutral center is zero. The separate rate map in (b) uses a different scale.",
+  "layout": "Double column. A population plot at left and stacked rate and excitation plots in the middle precede six phase-space maps at right. The maps share one outer vertical bar.",
+  "lesson": "Use the same symmetric limits for before and after tomography to preserve the sign comparison. Keep the unsigned rate scale distinct and mark missing pixels separately from zero.",
+  "raster": {
+   "width": 2064,
+   "height": 728,
+   "sha256": "9f0b86b5f30d6b73fac850f0c4a6323d602ca56244ae20c875878231c2d20b90",
+   "matching_pixels": [
+    9,
+    9,
+    10,
+    9,
+    9
+   ]
+  }
+ },
+ {
+  "id": "A11",
+  "venue": "PRB",
+  "year": 2026,
+  "title": "From quantum dimers to the π-flux toric code via deconfined multicriticality",
+  "doi": "10.1103/1bht-9h21",
+  "url": "https://journals.aps.org/prb/pdf/10.1103/1bht-9h21",
+  "version": "published",
+  "figure": "Fig. 7, p. 7",
+  "kind": "mixed",
+  "colors": [
+   "#460B5E",
+   "#20908C",
+   "#EBE41A",
+   "#1F77B4",
+   "#FF6A00",
+   "#2CA02C"
+  ],
+  "method": "PDFium at 288 dpi. Three low-to-high samples along the bar in (a) and three common line colors in (b).",
+  "meaning": "The map uses violet through teal to yellow for correlation length at bond dimension 300. The cuts use blue, orange and green for bond dimensions 300, 350 and 400.",
+  "layout": "Double column. A two-by-two grid places the map under a horizontal bar at upper left. Three lettered vertical paths point to separate cuts with internal legends.",
+  "lesson": "Connect each cut by its letter and coordinate. The independent line colors then remain available to show whether finite bond dimension changes the peak height.",
+  "raster": {
+   "width": 2064,
+   "height": 1472,
+   "sha256": "c19cea0af9682fc561a9bf3cfd950c97890bd260642a74834a71a96359a8060e",
+   "matching_pixels": [
+    32,
+    25,
+    6,
+    453,
+    292,
+    747
+   ]
+  }
+ },
+ {
+  "id": "A12",
+  "venue": "PRB",
+  "year": 2026,
+  "title": "Effective two-dimensional envelope function theory for silicon quantum dots",
+  "doi": "10.1103/f2d8-csrg",
+  "url": "https://journals.aps.org/prb/pdf/10.1103/f2d8-csrg",
+  "version": "published",
+  "figure": "Fig. 5, p. 11",
+  "kind": "mixed",
+  "colors": [
+   "#0000FC",
+   "#FEA506",
+   "#FFEAEF"
+  ],
+  "method": "PDFium at 288 dpi. Frequent blue and orange trace pixels and the flat pink interior of the step region in the top panel.",
+  "meaning": "Blue circles show the 2D projection and orange squares the full 3D calculation. Pale pink indicates the fixed interface-step region across both observables.",
+  "layout": "Double column. Valley phase and splitting share a horizontal position scale. Internal keys sit low at left and center. The shaded boundaries align vertically.",
+  "lesson": "Carry a physical interval across aligned plots when its edges explain both extrema. Avoid uncertainty-style shading around the curves. If the small model difference is decisive, add a residual.",
+  "raster": {
+   "width": 2064,
+   "height": 1504,
+   "sha256": "dce8fd3d8db89b59230fba3fb4106de22ab6f0a084bbd49fc365f339aa7bc909",
+   "matching_pixels": [
+    77,
+    31,
+    572868
+   ]
+  }
+ },
+ {
+  "id": "A13",
+  "venue": "PRB",
+  "year": 2026,
+  "title": "Tunable quantum Mpemba effect in long-range interacting systems",
+  "doi": "10.1103/kvth-my1s",
+  "url": "https://journals.aps.org/prb/pdf/10.1103/kvth-my1s",
+  "version": "published",
+  "figure": "Fig. 2, p. 4",
+  "kind": "sequential",
+  "colors": [
+   "#460C5F",
+   "#39548B",
+   "#21908C",
+   "#59C664",
+   "#EAE423"
+  ],
+  "method": "PDFium at 288 dpi. Five interior points up the field-strength bar of the first row.",
+  "meaning": "Field strength h_z increases from purple to yellow over 0–3. The caption calls high-field curves red. The first column actually pairs (a) and (d) for D(t)/D(0).",
+  "layout": "Double column. Two rows of three time traces align observables by column. Identical field bars stand at the right of each row. Dashed unity guides cross the ratio panels.",
+  "lesson": "Use a shared continuous scale for an ordered family. Recheck color words and panel letters after rearranging the grid. The caption groups (a) with (b) despite different ordinates.",
+  "raster": {
+   "width": 2064,
+   "height": 848,
+   "sha256": "205afc577eb75cec5d5911ad622bdf126e2f5a55a6567bc881829851d1cc718d",
+   "matching_pixels": [
+    14,
+    23,
+    24,
+    28,
+    28
+   ]
+  }
+ },
+ {
+  "id": "A14",
+  "venue": "PRB",
+  "year": 2026,
+  "title": "Numerical simulation of charged-defect-induced decoherence in conveyor-mode spin qubit shuttling in Si/SiGe",
+  "doi": "10.1103/styv-ypg9",
+  "url": "https://journals.aps.org/prb/pdf/10.1103/styv-ypg9",
+  "version": "published",
+  "figure": "Fig. 4, p. 6",
+  "kind": "sequential",
+  "colors": [
+   "#440659",
+   "#36578B",
+   "#1E9789",
+   "#57C564",
+   "#EBE31A"
+  ],
+  "method": "PDFium at 288 dpi. Five interior points from left to right in the stepped potential bar.",
+  "meaning": "Purple wells and yellow barriers encode ΔV in meV. A red dot identifies the electron and a red star the defect. White contours mark potential levels including zero.",
+  "layout": "Single column. Two narrow potential landscapes align with a longitudinal cut below. The stepped scale spans the top. The cut key sits inside the upper right.",
+  "lesson": "An ordered ramp can emphasize wells and barriers even when values straddle zero. Label the zero contour. For a question about the sign itself, test a zero-centered scale.",
+  "raster": {
+   "width": 1000,
+   "height": 912,
+   "sha256": "ab3522d57f33f4406fcc93c380d5336909058686a8e227d2f80021addb548025",
+   "matching_pixels": [
+    616,
+    878,
+    1043,
+    594,
+    463
+   ]
+  }
+ },
+ {
+  "id": "A15",
+  "venue": "PRB",
+  "year": 2026,
+  "title": "Majorana string simulation of nonequilibrium dynamics in two-dimensional lattice fermion systems",
+  "doi": "10.1103/f6mn-jc3r",
+  "url": "https://journals.aps.org/prb/pdf/10.1103/f6mn-jc3r",
+  "version": "published",
+  "figure": "Fig. 2, p. 5",
+  "kind": "mixed",
+  "colors": [
+   "#0C5DA5",
+   "#00B945",
+   "#FF9500",
+   "#FF2C00"
+  ],
+  "method": "PDFium at 288 dpi. Dominant colored strokes and marker interiors inside the excitation-error panel (d).",
+  "meaning": "Blue, green, orange and red distinguish W_II, TDVP, isoTNS and Majorana propagation in the error comparison. The upper row independently maps local density.",
+  "layout": "Single column. Three snapshots share a bar on the right. The lower error trace spans their combined width, with a two-column key at lower right.",
+  "lesson": "Keep a common density range across snapshots. Near the error floor, the orange symbols nearly cover the red line. A focused low-error view would help if that ranking matters.",
+  "raster": {
+   "width": 1000,
+   "height": 792,
+   "sha256": "fae22002eaed82ed17192138b65210d59b61e0c7d87cf7e0d996fe3383307594",
+   "matching_pixels": [
+    6924,
+    8474,
+    6593,
+    1776
+   ]
+  }
+ },
+ {
+  "id": "A16",
+  "venue": "PRResearch",
+  "year": 2026,
+  "title": "Learning parameter curves in feedback-based quantum algorithms",
+  "doi": "10.1103/pgbz-zm8h",
+  "url": "https://journals.aps.org/prresearch/pdf/10.1103/pgbz-zm8h",
+  "version": "published",
+  "figure": "Fig. 4, p. 7",
+  "kind": "mixed",
+  "colors": [
+   "#1F77B4",
+   "#D62728",
+   "#D7E6F1",
+   "#F8D8D8"
+  ],
+  "method": "PDFium at 288 dpi. Peak counts for red and blue line pixels and nonoverlapping band interiors in the error plots.",
+  "meaning": "Blue denotes ML predictions and red the unweighted baseline. Solid lines are instance means, bands show standard deviations and dashed traces show maxima.",
+  "layout": "Double column. Three graph sizes span columns and three error metrics span rows. The first panel holds the key at upper right. Only the top row uses a log ordinate.",
+  "lesson": "Use a separate line style for worst cases when mean performance hides rare failures. Keep the spread definition explicit and avoid reading the band as uncertainty in the mean.",
+  "raster": {
+   "width": 2064,
+   "height": 1384,
+   "sha256": "7352a7b7de50af02771d59db8657b34219db4c23a9af58486659e0e3ca51ce9d",
+   "matching_pixels": [
+    15993,
+    17075,
+    53871,
+    110039
+   ]
+  }
+ },
+ {
+  "id": "A17",
+  "venue": "PRResearch",
+  "year": 2026,
+  "title": "Reinforcement learning for ion shuttling on trapped-ion quantum computers",
+  "doi": "10.1103/b7ck-8wh4",
+  "url": "https://journals.aps.org/prresearch/pdf/10.1103/b7ck-8wh4",
+  "version": "published",
+  "figure": "Fig. 3, p. 8",
+  "kind": "categorical",
+  "colors": [
+   "#9467BD",
+   "#FF7F0E",
+   "#2CA02C"
+  ],
+  "method": "PDFium at 288 dpi. Most frequent interior marker colors in the upper plot.",
+  "meaning": "Purple crosses, orange diamonds and green circles distinguish SAT, the heuristic and the reinforcement-learning compiler. They recur for compile time and shuttling duration.",
+  "layout": "Single column. A shared legend sits above two stacked point plots. A single line of rotated circuit names aligns cases across the log-time and linear step-count panels.",
+  "lesson": "Pair computational cost and solution quality by instance. Keep marker shapes visible where methods tie. Connecting adjacent circuit names would imply a continuous ordering.",
+  "raster": {
+   "width": 1008,
+   "height": 1032,
+   "sha256": "ea60b96a99b5e56b2a62d1790b690f5e9580a4d391b6dca37dd033c5cd0d4d57",
+   "matching_pixels": [
+    4956,
+    9689,
+    8528
+   ]
+  }
+ },
+ {
+  "id": "A18",
+  "venue": "PRResearch",
+  "year": 2026,
+  "title": "Boltzmann sampling of frustrated J1-J2 Ising models with programmable quantum annealers",
+  "doi": "10.1103/2xc3-815x",
+  "url": "https://journals.aps.org/prresearch/pdf/10.1103/2xc3-815x",
+  "version": "published",
+  "figure": "Fig. 4, p. 7",
+  "kind": "sequential",
+  "colors": [
+   "#00009F",
+   "#0088FF",
+   "#7DFF7A",
+   "#FF9F00",
+   "#9F0000"
+  ],
+  "method": "PDFium at 288 dpi. Five nearly equally spaced positions inside the horizontal log-time bar, left to right.",
+  "meaning": "The spectrum codes increasing annealing time in microseconds on a logarithmic scale. Each panel shows total variation distance against fitted inverse temperature for one energy scale.",
+  "layout": "Double column. Five rows of paired plots share one bottom bar. Arrows label the minimum error. Wide horizontal intervals overlap heavily in the lower rows.",
+  "lesson": "Annotate the selected minimum so readers need not interpolate a rainbow. For precise ordering, use a monotonic lightness ramp and separate coincident intervals if their span drives the conclusion.",
+  "raster": {
+   "width": 2064,
+   "height": 2448,
+   "sha256": "c65016aef6278569a6edc315e45623fd2dda455f1853f396b4d8990a58fb45fe",
+   "matching_pixels": [
+    195,
+    192,
+    192,
+    340,
+    311
+   ]
+  }
+ },
+ {
+  "id": "A19",
+  "venue": "PRResearch",
+  "year": 2026,
+  "title": "Metalearning characteristics and dynamics of quantum systems",
+  "doi": "10.1103/6m8t-r5qk",
+  "url": "https://journals.aps.org/prresearch/pdf/10.1103/6m8t-r5qk",
+  "version": "published",
+  "figure": "Fig. 2, p. 4",
+  "kind": "categorical",
+  "colors": [
+   "#191970",
+   "#FFA500",
+   "#008000",
+   "#A52A2A"
+  ],
+  "method": "PDFium at 288 dpi. Common saturated pixels in the tall infidelity panel (d), away from the legend.",
+  "meaning": "Navy, orange, green and brown identify MALGO, iMODE, Transformer and MLP in (d). Faint points represent single-run averages. Blue and red in the trajectory panels refer to data roles.",
+  "layout": "Double column. Bloch spheres above two smaller learning plots occupy the left block. A tall logarithmic benchmark on the right carries its own lower-right key.",
+  "lesson": "Confine a method key to its benchmark when other panels use color for the training split. Separate run-level points from aggregate marks without implying each point is a test state.",
+  "raster": {
+   "width": 2064,
+   "height": 944,
+   "sha256": "190eb9e40368e2176733507a1fd4fb26b04797930807aaa2837c9d9d39073d44",
+   "matching_pixels": [
+    1404,
+    1397,
+    1391,
+    1404
+   ]
+  }
+ },
+ {
+  "id": "A20",
+  "venue": "PRResearch",
+  "year": 2026,
+  "title": "Spin-to-orbital angular momentum conversion in non-Hermitian photonic graphene",
+  "doi": "10.1103/w2qs-lqqt",
+  "url": "https://journals.aps.org/prresearch/pdf/10.1103/w2qs-lqqt",
+  "version": "published",
+  "figure": "Fig. 2, p. 3",
+  "kind": "cyclic",
+  "colors": [
+   "#0000A5",
+   "#008DFF",
+   "#80FF7F",
+   "#FE8600",
+   "#9D0000"
+  ],
+  "method": "PDFium at 288 dpi. Five points up the phase bar beside the theory column, from near −π to near +π.",
+  "meaning": "The electric-field phase is periodic. The published scale assigns distinct blue and red ends to equivalent phases. Circular arrows mark vortex winding.",
+  "layout": "Single column. The two probe helicities form rows. Interferograms, extracted phases and theory form columns. A shared vertical phase bar stands at the right.",
+  "lesson": "Align phase maps by helicity and show winding explicitly. For a continuous wrapped phase, join the palette endpoints to keep the branch cut from resembling a physical discontinuity.",
+  "raster": {
+   "width": 1008,
+   "height": 624,
+   "sha256": "b118a25a7b1eb2126f20269bff255d701dbcdf9fb58ac58864086b153469458e",
+   "matching_pixels": [
+    29,
+    12,
+    21,
+    25,
+    156
+   ]
+  }
+ },
+ {
+  "id": "Q01",
+  "venue": "PRA",
+  "year": 2024,
+  "title": "Robust and fast microwave-driven quantum logic for trapped-ion qubits",
+  "doi": "10.1103/PhysRevA.110.L010601",
+  "url": "https://journals.aps.org/pra/pdf/10.1103/PhysRevA.110.L010601",
+  "version": "published",
+  "figure": "Fig. 1, p. 2",
+  "kind": "categorical",
+  "colors": [
+   "#3B4CC0",
+   "#80A3FA",
+   "#7D7D7D"
+  ],
+  "method": "PDFium RGB samples inside the three plotted marker types.",
+  "meaning": "Dark blue circles, light blue triangles and gray squares identify microwave, radio-frequency and DC gradient schemes in a Bell-state error versus gate duration comparison.",
+  "layout": "Single column. One log-log axis has an upper-right key, local author labels and a dotted box around the new measurements.",
+  "lesson": "Use an outline to group new results without spending a second hue on the same gradient method. In a denser survey, move overlapping citation labels to a numbered key.",
+  "raster": {
+   "width": 896,
+   "height": 564,
+   "sha256": "4f03a0372366a7889b98a96dcf79c09b409a78c764d804b722f1f070489e4ad6",
+   "matching_pixels": [
+    5588,
+    1125,
+    1520
+   ]
+  }
+ },
+ {
+  "id": "Q02",
+  "venue": "PRA",
+  "year": 2024,
+  "title": "Quantum simulation of hadronic states with Rydberg-dressed atoms",
+  "doi": "10.1103/PhysRevA.109.032613",
+  "url": "https://journals.aps.org/pra/pdf/10.1103/PhysRevA.109.032613",
+  "version": "published",
+  "figure": "Fig. 6, p. 5",
+  "kind": "mixed",
+  "colors": [
+   "#0E0EFD",
+   "#7D7EFE",
+   "#FE8889",
+   "#FD191A",
+   "#2B31E0",
+   "#E33B5F"
+  ],
+  "method": "PDFium samples from the vertical scale, then the two sets of radial curves.",
+  "meaning": "Blue and red indicate negative and positive spin coupling Jz in the spatial maps. Below, blue groups a principal quantum number scan and red a drive scaling scan. Line styles separate settings.",
+  "layout": "Single column. Two maps share a bar at the right. Two wider radial plots stack below with internal right-hand keys and different axis limits.",
+  "lesson": "The red radial curves are negative. When sign matters across panels, let line styles or direct labels identify the scans and reserve the map hues for sign.",
+  "raster": {
+   "width": 892,
+   "height": 824,
+   "sha256": "c6d26f2f72592c804b8ee87be4d715f0a624bc08968efed8b0f81bc62271191d",
+   "matching_pixels": [
+    3,
+    5,
+    1,
+    1,
+    621,
+    699
+   ]
+  }
+ },
+ {
+  "id": "Q03",
+  "venue": "PRA",
+  "year": 2025,
+  "title": "Quantum correlations, mixed states, and bistability at the onset of lasing",
+  "doi": "10.1103/PhysRevA.111.L011501",
+  "url": "https://journals.aps.org/pra/pdf/10.1103/PhysRevA.111.L011501",
+  "version": "published",
+  "figure": "Fig. 1, p. 3",
+  "kind": "categorical",
+  "colors": [
+   "#0072BD",
+   "#D95319",
+   "#EDB120"
+  ],
+  "method": "PDFium RGB samples on the blue curve and two sets of vertical strokes.",
+  "meaning": "Blue identifies the CIM lasing solution. Orange-red and gold identify TPM solutions at μ = 0.05 and 0. Their thin vertical strokes show generalized standard deviations.",
+  "layout": "Single column. Two aligned pump scans for N = 25 and 500 share a horizontal scale and one upper-left key. The vertical ranges differ.",
+  "lesson": "Keep the spread attached to its own model where mean curves overlap. Identify this physical dispersion explicitly so that it cannot be read as uncertainty in the estimated mean.",
+  "raster": {
+   "width": 892,
+   "height": 1096,
+   "sha256": "390fdcb4f191c00b650726b9551932f0eb9efddef8c965c3fd4214276a1a9eda",
+   "matching_pixels": [
+    3128,
+    4603,
+    9634
+   ]
+  }
+ },
+ {
+  "id": "Q04",
+  "venue": "PRA",
+  "year": 2024,
+  "title": "Extended quantum process tomography of logical operations on an encoded bosonic qubit",
+  "doi": "10.1103/PhysRevA.110.L020401",
+  "url": "https://journals.aps.org/pra/pdf/10.1103/PhysRevA.110.L020401",
+  "version": "published",
+  "figure": "Fig. 4, p. 4",
+  "kind": "diverging",
+  "colors": [
+   "#093B70",
+   "#418FC0",
+   "#BEDBEB",
+   "#FAC8AF",
+   "#D35A4A",
+   "#760521"
+  ],
+  "method": "Six PDFium samples up the signed bar, omitting the pale center.",
+  "meaning": "Blue through a light zero to red represents negative through positive transfer coefficients of an encoded X gate. Dotted dividers isolate the logical block.",
+  "layout": "Single column. A large Gell-Mann transfer matrix has a vertical scale at right. Three smaller logical matrices align beneath it for experiment, simulation and ideal action.",
+  "lesson": "Retain the full matrix when couplings outside the logical block matter. Print the near-zero entries in the small comparison matrices because subtle color differences cannot resolve them.",
+  "raster": {
+   "width": 904,
+   "height": 1076,
+   "sha256": "a33974df0a58a2e4758f312cb251d4c42fd894d98271e8ceb8cab5038728c4a5",
+   "matching_pixels": [
+    36,
+    12,
+    12,
+    41,
+    56,
+    13
+   ]
+  }
+ },
+ {
+  "id": "Q05",
+  "venue": "PRA",
+  "year": 2024,
+  "title": "Demonstration of quantum projective simulation on a single-photon-based quantum computer",
+  "doi": "10.1103/PhysRevA.110.062613",
+  "url": "https://journals.aps.org/pra/pdf/10.1103/PhysRevA.110.062613",
+  "version": "published",
+  "figure": "Fig. 3, p. 3",
+  "kind": "categorical",
+  "colors": [
+   "#C21807",
+   "#023F7E",
+   "#D35500",
+   "#00D454",
+   "#FBD77F",
+   "#63B879"
+  ],
+  "method": "PDFium samples of graph nodes, optical elements and stage arrows.",
+  "meaning": "Red and blue are percept attributes. Orange rectangles and bright green squares are beam splitters and phase shifters. Yellow and softer green connect graph layers to optical stages.",
+  "layout": "Double column. A narrow classical graph and wider optical network share a frame. Cross-panel arrows and underlines replace a separate key, with component definitions in the caption.",
+  "lesson": "Carry a percept symbol across the change of representation. Keep geometry distinct for the two green roles, especially if arrows and components must cross in a denser network.",
+  "raster": {
+   "width": 1640,
+   "height": 472,
+   "sha256": "ae0e6699f03c6a7b4de0c3c78fd60b87192cd4afded3ac353f2c685b9862db64",
+   "matching_pixels": [
+    6529,
+    5246,
+    11933,
+    1770,
+    2005,
+    4148
+   ]
+  }
+ },
+ {
+  "id": "Q06",
+  "venue": "PRX Quantum",
+  "year": 2025,
+  "title": "Dilution of Error in Digital Hamiltonian Simulation",
+  "doi": "10.1103/PRXQuantum.6.010333",
+  "url": "https://journals.aps.org/prxquantum/pdf/10.1103/PRXQuantum.6.010333",
+  "version": "published",
+  "figure": "Fig. 3, p. 3",
+  "kind": "categorical",
+  "colors": [
+   "#FF8000",
+   "#BF0040",
+   "#008080",
+   "#00AEEF"
+  ],
+  "method": "PDFium pixels on experimental traces and error bars in (a), (b) and (d).",
+  "meaning": "Orange, burgundy and teal distinguish raw data, linear mitigation and exponential mitigation in (a), (b) and (e). In (d) these hues plus cyan instead index observable weights k = 1 to 4.",
+  "layout": "Double column. Two centered magnetization panels sit above three decay diagnostics. Internal keys move between corners with the available space.",
+  "lesson": "Comparing mitigation across observables needs stable method colors. Use a separate ordered scale or direct k labels in (d) to prevent an observable weight being read as a mitigation method.",
+  "raster": {
+   "width": 1796,
+   "height": 1076,
+   "sha256": "2dbc5e5dc1c07c038a61ba47b155c08cabc4b2dee9d258b3be3bebd8d756e2e3",
+   "matching_pixels": [
+    4124,
+    2028,
+    3851,
+    1220
+   ]
+  }
+ },
+ {
+  "id": "Q07",
+  "venue": "PRX Quantum",
+  "year": 2025,
+  "title": "Achieving Computational Gains with Quantum Error-Correction Primitives: Generation of Long-Range Entanglement Enhanced by Error Detection",
+  "doi": "10.1103/PRXQuantum.6.020331",
+  "url": "https://journals.aps.org/prxquantum/pdf/10.1103/PRXQuantum.6.020331",
+  "version": "published",
+  "figure": "Fig. 3, p. 4",
+  "kind": "categorical",
+  "colors": [
+   "#E04542",
+   "#2AA47B",
+   "#BF04DC",
+   "#7B7479"
+  ],
+  "method": "PDFium samples from a node key, a path node and two fidelity lines.",
+  "meaning": "Red marks control and target, green the intermediate GHZ path. Magenta groups the two unitary protocols, split by line and marker style according to error detection. Gray denotes the measurement-based comparator.",
+  "layout": "Double column. A slim device map with its own top key precedes two aligned fidelity plots. Their shared protocol key sits at lower left in the first plot.",
+  "lesson": "Use a common hue for a protocol family and change marker and dash for its ablation. Keep shot-by-shot and postprocessed estimates separate when they use different readout corrections.",
+  "raster": {
+   "width": 1820,
+   "height": 644,
+   "sha256": "6ffe49ba1b1b8f8540056a5cf2692935f7ceaaf7ef482125640e4932d4f37a0b",
+   "matching_pixels": [
+    479,
+    1434,
+    4172,
+    693
+   ]
+  }
+ },
+ {
+  "id": "Q08",
+  "venue": "PRX Quantum",
+  "year": 2024,
+  "title": "Measurement-Free Fault-Tolerant Quantum Error Correction in Near-Term Devices",
+  "doi": "10.1103/PRXQuantum.5.010333",
+  "url": "https://journals.aps.org/prxquantum/pdf/10.1103/PRXQuantum.5.010333",
+  "version": "published",
+  "figure": "Fig. 5, p. 7",
+  "kind": "discrete",
+  "colors": [
+   "#FF0000",
+   "#008000",
+   "#FF5959",
+   "#59AC59",
+   "#FFD700"
+  ],
+  "method": "PDFium samples from two marker interiors, two background fills and the star.",
+  "meaning": "Red circles favor measurement-free correction and green crosses favor flag correction in simulation. Lighter fills show the analytical estimate. The gold star marks one parameter choice.",
+  "layout": "Single column. A sampled grid overlays two predicted regions and boundary lines. The key occupies the lower right.",
+  "lesson": "Shape keeps simulated decisions distinguishable near the boundary. For a new diagram, lighten and texture the predicted regions so disagreement survives red-green confusion and the key hides no tested cases.",
+  "raster": {
+   "width": 904,
+   "height": 640,
+   "sha256": "fc03456ef8613ab215330e4178af3063724911d589eab10de9c061a4c8cf595f",
+   "matching_pixels": [
+    18010,
+    35448,
+    13113,
+    19458,
+    171
+   ]
+  }
+ },
+ {
+  "id": "Q09",
+  "venue": "PRX Quantum",
+  "year": 2020,
+  "title": "Practical Framework for Conditional Non-Gaussian Quantum State Preparation",
+  "doi": "10.1103/PRXQuantum.1.020305",
+  "url": "https://journals.aps.org/prxquantum/pdf/10.1103/PRXQuantum.1.020305",
+  "version": "published",
+  "figure": "Fig. 2, p. 7",
+  "kind": "discrete",
+  "colors": [
+   "#5E82B4",
+   "#E19A24",
+   "#8DB12F",
+   "#EA6234"
+  ],
+  "method": "PDFium samples through four marker centers near n = 5 in (c).",
+  "meaning": "Blue circles, ochre squares, green diamonds and orange triangles denote four discrete EPR steering strengths μ = 0.55, 0.37, 0.22 and 0.08 in the Wigner negativity plot.",
+  "layout": "Double column. A state-preparation sketch and Wigner surfaces span the top. An ellipse and log-scale scatter sit below. The marker key sits to the right of the scatter.",
+  "lesson": "Link the highlighted n = 5 slice to its physical states. Keep photon counts discrete and avoid implying that the μ = 0 surface above supplies a fifth positive series on the log axis.",
+  "raster": {
+   "width": 1696,
+   "height": 996,
+   "sha256": "5abc6b68113d7513861908350b9c7ca1ba79f696bbd9edc51826165db5ba9476",
+   "matching_pixels": [
+    2,
+    341,
+    10,
+    3
+   ]
+  }
+ },
+ {
+  "id": "Q10",
+  "venue": "PRX Quantum",
+  "year": 2026,
+  "title": "Measuring Entanglement Without Local Addressing in Quantum Many-Body Simulators via Spiral Quantum State Tomography",
+  "doi": "10.1103/1xzz-njyy",
+  "url": "https://journals.aps.org/prxquantum/pdf/10.1103/1xzz-njyy",
+  "version": "published",
+  "figure": "Fig. 7, p. 9",
+  "kind": "categorical",
+  "colors": [
+   "#6B76AE",
+   "#E1797C"
+  ],
+  "method": "PDFium samples inside a theory circle and a simulation square at the same subsystem size.",
+  "meaning": "Blue circles mark theoretical entropies and red squares simulated tomographic reconstructions. The three rows give von Neumann, second and fourth Rényi entropies.",
+  "layout": "Single column. Three tightly stacked axes align by subsystem size with common limits, bottom tick labels and a local key on the right of each row.",
+  "lesson": "Keep each integer subsystem size visible. The even-size shortfall changes the assessment of the reconstruction and would be obscured by smoothing or averaging over parity.",
+  "raster": {
+   "width": 808,
+   "height": 1356,
+   "sha256": "ba91636d6853f9686189624e51e921e7bc1f3e2f35bc4ed51da229e8dde74fa7",
+   "matching_pixels": [
+    2303,
+    2475
+   ]
+  }
+ },
+ {
+  "id": "Q11",
+  "venue": "PR Applied",
+  "year": 2024,
+  "title": "High-performance multiqubit system with double-transmon couplers: Toward scalable superconducting quantum computers",
+  "doi": "10.1103/PhysRevApplied.22.024057",
+  "url": "https://journals.aps.org/prapplied/pdf/10.1103/PhysRevApplied.22.024057",
+  "version": "published",
+  "figure": "Fig. 3, p. 6",
+  "kind": "categorical",
+  "colors": [
+   "#1F77B4",
+   "#FF7F0E",
+   "#2CA02C",
+   "#D62728"
+  ],
+  "method": "PDFium samples on the lower coupling curves and their enlarged insets.",
+  "meaning": "In the lower row blue, orange, green and red distinguish the 12, 23 and 13 pair couplings and the three-body ZZZ term. Markers show two-qubit comparisons. The top row colors selected energy levels.",
+  "layout": "Double column. Columns follow left and right flux scans. Spectra sit above coupling curves with internal left keys and linked magnifications of the near-zero region.",
+  "lesson": "Keep the same coupling color in the main axes and zoom. Label the change from MHz to kHz on the inset or the enlarged residual can look as large as the main dip.",
+  "raster": {
+   "width": 1728,
+   "height": 1128,
+   "sha256": "66b0546bc10cec42be456b33ab794e87f3d99e010940ebbdfdad43126ce03d8c",
+   "matching_pixels": [
+    7031,
+    9350,
+    5352,
+    6527
+   ]
+  }
+ },
+ {
+  "id": "Q12",
+  "venue": "PR Applied",
+  "year": 2024,
+  "title": "Superconducting quasiparticle-amplifying transmon: A qubit-based sensor for meV-scale phonons and single terahertz photons",
+  "doi": "10.1103/PhysRevApplied.22.054009",
+  "url": "https://journals.aps.org/prapplied/pdf/10.1103/PhysRevApplied.22.054009",
+  "version": "published",
+  "figure": "Fig. 5, p. 8",
+  "kind": "sequential",
+  "colors": [
+   "#F3E524",
+   "#F69A3E",
+   "#DF5D66",
+   "#AE2A90",
+   "#6D3193",
+   "#2C2C84"
+  ],
+  "method": "Six PDFium samples from bottom to top of the first vertical bar, cross-checked against the second.",
+  "meaning": "Yellow to violet increases with the simulated phonon energy needed for one parity flip in (a) and quasiparticle tunneling count in (b). Black masks infeasible designs in (a).",
+  "layout": "Double column. Two side-by-side maps have individual right bars, logarithmic in (a) and linear in (b). A dual-axis line plot occupies the right end.",
+  "lesson": "Equal colors cannot equate energies and counts. Label contours in each map and distinguish an infeasible region from a physical threshold, here shown by hatching.",
+  "raster": {
+   "width": 1824,
+   "height": 448,
+   "sha256": "5aaad90fe7ada64653a2f59cc7f5b69826e4f519455612b0d8c93c75fa3ed76e",
+   "matching_pixels": [
+    518,
+    61,
+    42,
+    4,
+    263,
+    28
+   ]
+  }
+ },
+ {
+  "id": "Q13",
+  "venue": "PR Applied",
+  "year": 2024,
+  "title": "Reducing the error rate of a superconducting logical qubit using analog readout information",
+  "doi": "10.1103/PhysRevApplied.22.044031",
+  "url": "https://journals.aps.org/prapplied/pdf/10.1103/PhysRevApplied.22.044031",
+  "version": "published",
+  "figure": "Fig. 2, p. 3",
+  "kind": "categorical",
+  "colors": [
+   "#6B4099",
+   "#FF3636",
+   "#C4B3D6",
+   "#FFAFAF",
+   "#FF7F0E",
+   "#1F77B4"
+  ],
+  "method": "PDFium samples from fitted curves, translucent fills and the two edge-weight traces.",
+  "meaning": "Purple and red denote prepared states 0 and 1 in the IQ scatter and projected distributions. Orange and blue distinguish soft and hard decoding weights.",
+  "layout": "Single column. A tall IQ plot sits beside two stacked plots aligned by projected voltage. Dashed guides locate the decision boundary. Keys sit at upper left in (a) and (b).",
+  "lesson": "Align weight and probability by projected voltage so the dip can be traced to ambiguous outcomes. Do not extend that axis to raw I unless the projection is actually identical.",
+  "raster": {
+   "width": 904,
+   "height": 472,
+   "sha256": "9469b3a08b1c9f4c42f86b6a1928a59946240abda076d322761ccaffde0b0158",
+   "matching_pixels": [
+    429,
+    511,
+    4666,
+    4656,
+    564,
+    1068
+   ]
+  }
+ },
+ {
+  "id": "Q14",
+  "venue": "PR Applied",
+  "year": 2023,
+  "title": "High-Fidelity CNOT Gate for Donor Electron Spin Qubits in Silicon",
+  "doi": "10.1103/PhysRevApplied.19.024068",
+  "url": "https://journals.aps.org/prapplied/pdf/10.1103/PhysRevApplied.19.024068",
+  "version": "published",
+  "figure": "Fig. 3, p. 7",
+  "kind": "sequential",
+  "colors": [
+   "#090128",
+   "#3F0166",
+   "#910D6B",
+   "#E6264F",
+   "#FC9052",
+   "#FAF49D"
+  ],
+  "method": "Six left-to-right PDFium samples inside the shared bar above (c) and (d), away from lettering.",
+  "meaning": "Dark violet through red to pale yellow indicates rising average CNOT error on a log scale. Teal marks the modeled minima in the magnified regions.",
+  "layout": "Single column. Two donor configurations run down paired columns. ESR spectra sit above the error maps. A horizontal scale spans both maps and each has a linked inset.",
+  "lesson": "Share the error scale and label narrow minima numerically. The frequency windows differ between configurations, so equal plotted widths do not imply equal tolerances in MHz.",
+  "raster": {
+   "width": 908,
+   "height": 1496,
+   "sha256": "686178843c23dea4650ca0ea3f9c4d2cbaa2b4dbcffcc962fc1ff667de0276a8",
+   "matching_pixels": [
+    28,
+    42,
+    19,
+    39,
+    32,
+    19159
+   ]
+  }
+ },
+ {
+  "id": "Q15",
+  "venue": "PR Applied",
+  "year": 2023,
+  "title": "Gate-Based Spin Readout of Hole Quantum Dots with Site-Dependent g-Factors",
+  "doi": "10.1103/PhysRevApplied.19.044039",
+  "url": "https://journals.aps.org/prapplied/pdf/10.1103/PhysRevApplied.19.044039",
+  "version": "published",
+  "figure": "Fig. 2, p. 3",
+  "kind": "sequential",
+  "colors": [
+   "#2F003B",
+   "#7802F9",
+   "#A00F9A",
+   "#C13000",
+   "#EB9A01",
+   "#FBEF15"
+  ],
+  "method": "Six left-to-right PDFium samples inside the horizontal scale of the measured map.",
+  "meaning": "Dark purple to yellow represents normalized phase-response magnitude in measurement and calculation. The zero-detuning cut compares black data with red unequal-g and blue equal-g models.",
+  "layout": "Single column. Two stacked maps at left contain top horizontal bars. Energy levels and the matched line cut occupy the right column with local keys.",
+  "lesson": "Mark the selected cut on both maps and include the equal-g prediction to expose the central dip. Normalized colors alone cannot establish agreement in absolute signal strength.",
+  "raster": {
+   "width": 920,
+   "height": 968,
+   "sha256": "6716a24fc77db7698f6c9fd5449136acfe4fb4e05c8e6f8bf49c393fc0f69154",
+   "matching_pixels": [
+    31,
+    46,
+    5,
+    31,
+    2,
+    1
+   ]
+  }
+ },
+ {
+  "id": "M01",
+  "venue": "ICLR",
+  "year": 2026,
+  "title": "Rethinking JEPA: Compute-Efficient Video SSL with Frozen Teachers",
+  "doi": null,
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e6d1d6195f6f3e32a930643e0ef46332-Paper-Conference.pdf",
+  "version": "published",
+  "figure": "Fig. 2, p. 5",
+  "kind": "categorical",
+  "colors": [
+   "#5C9CC4",
+   "#FA9C64",
+   "#57AD7C",
+   "#53AC79",
+   "#C43F4D"
+  ],
+  "method": "PDFium at 288 dpi. Sampled the three bar fills between hatch strokes and the two line colors.",
+  "meaning": "Blue marks V-JEPA 2 and orange and green mark successive SALT stages in the benchmark bars. The scaling plot keeps SALT green but switches V-JEPA 2 to red.",
+  "layout": "A wide group of bars with a key across the top sits beside a smaller accuracy versus parameter plot with a lower-right key.",
+  "lesson": "Keep the baseline color fixed when moving from tasks to model sizes. The two SALT stages total 240k steps, yet equal step counts do not imply equal FLOPs.",
+  "raster": {
+   "width": 1596,
+   "height": 544,
+   "sha256": "39c8a0780ca9b9de6354c1dbe04cab21ff50d0cc8f3a30279964a1b496cff2d0",
+   "matching_pixels": [
+    32031,
+    20195,
+    31049,
+    2892,
+    940
+   ]
+  }
+ },
+ {
+  "id": "M02",
+  "venue": "NeurIPS",
+  "year": 2024,
+  "title": "Brain-JEPA: Brain Dynamics Foundation Model with Gradient Positioning and Spatiotemporal Masking",
+  "doi": "10.52202/079017-2732",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/9c3828adf1500f5de3c56f6550dfe43c-Paper-Conference.pdf",
+  "version": "published",
+  "figure": "Fig. 7, p. 9",
+  "kind": "discrete",
+  "colors": [
+   "#8F1C43",
+   "#D76551",
+   "#F1BF7A",
+   "#FFFFC4",
+   "#6DABAA",
+   "#5C509B"
+  ],
+  "method": "PDFium at 288 dpi. Read six of seven bar interiors, avoiding gridlines. The corresponding atlas dots have slightly different RGB values.",
+  "meaning": "Each hue identifies a functional network in the bars and the brain atlas. Bar height gives normalized model attention for the classification task.",
+  "layout": "Two cohort panels share the network order and vertical scale. A dot map and a seven-entry key occupy the right edge.",
+  "lesson": "Reuse atlas colors when a reader needs to locate a bar anatomically. Keep the network abbreviations since the rainbow order can suggest a spurious ranking.",
+  "raster": {
+   "width": 1588,
+   "height": 436,
+   "sha256": "8a7bc9d206ab0f080db93fef3f71ebe19dcb2e174120ff402a69f8f3f8b7b924",
+   "matching_pixels": [
+    22842,
+    26847,
+    12100,
+    16465,
+    12642,
+    12744
+   ]
+  }
+ },
+ {
+  "id": "M03",
+  "venue": "ICML",
+  "year": 2020,
+  "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+  "doi": null,
+  "url": "https://proceedings.mlr.press/v119/chen20j/chen20j.pdf",
+  "version": "published",
+  "figure": "Fig. 5, p. 4",
+  "kind": "sequential",
+  "colors": [
+   "#000004",
+   "#240C4F",
+   "#6C186E",
+   "#C03A51",
+   "#F3761B",
+   "#FCFFA4"
+  ],
+  "method": "PDFium at 288 dpi. Read pixels inside six heatmap cells, clear of the printed numbers, in increasing score order.",
+  "meaning": "Dark purple to pale yellow encodes ImageNet linear evaluation accuracy. Diagonal cells show single transformations and off-diagonal cells show ordered compositions.",
+  "layout": "The matrix has row labels at left, angled column labels below, an Average column and a vertical colorbar on the right.",
+  "lesson": "Keep both triangles when applying A then B differs from B then A. Separate the average column with a gap so it cannot be mistaken for another operation.",
+  "raster": {
+   "width": 1036,
+   "height": 596,
+   "sha256": "38a63605fff28355e6b0b505c403cc4f99a27dea38d7788440c989f8ae681e59",
+   "matching_pixels": [
+    12293,
+    24345,
+    11870,
+    5963,
+    11737,
+    5935
+   ]
+  }
+ },
+ {
+  "id": "M04",
+  "venue": "ICML",
+  "year": 2020,
+  "title": "Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere",
+  "doi": null,
+  "url": "https://proceedings.mlr.press/v119/wang20k/wang20k.pdf",
+  "version": "published",
+  "figure": "Fig. 6, p. 8",
+  "kind": "diverging",
+  "colors": [
+   "#B70E28",
+   "#F59C7D",
+   "#DBDCDD",
+   "#8CAFFE",
+   "#3B4CC0"
+  ],
+  "method": "PDFium at 288 dpi. Sampled five heights inside the first colorbar and checked the direction of the two other bars.",
+  "meaning": "Blue means better performance. It marks high accuracy for the two classification plots and low mean squared error for depth prediction.",
+  "layout": "Three alignment versus uniformity plots each carry an upper-right shape key and a vertical scale immediately to the right.",
+  "lesson": "Preserve the direction of improvement across metrics with separate labeled scales. The pale midpoint lacks a decision threshold here, so a one-way ramp can avoid implying one.",
+  "raster": {
+   "width": 1992,
+   "height": 664,
+   "sha256": "415300b89cf78dbcbc4d72c87d2a34711bbd363871b76cfbeca70151a9987584",
+   "matching_pixels": [
+    55,
+    137,
+    83,
+    164,
+    55
+   ]
+  }
+ },
+ {
+  "id": "M05",
+  "venue": "NeurIPS",
+  "year": 2020,
+  "title": "Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning",
+  "doi": null,
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/f3ada80d5c4ee70142b17b8192b2958e-Paper.pdf",
+  "version": "published",
+  "figure": "Fig. 3, p. 8",
+  "kind": "categorical",
+  "colors": [
+   "#FF0000",
+   "#0000FF"
+  ],
+  "method": "PDFium at 288 dpi. Read the dominant saturated pixels of both lines and their round markers.",
+  "meaning": "Red shows BYOL and blue the reproduced SimCLR baseline. Each series reports the change in ImageNet top-1 accuracy in percentage points from its own reference.",
+  "layout": "Two plots place the key at lower left for batch size and upper right for progressive augmentation removal. The vertical ranges differ.",
+  "lesson": "Move a key to follow the available space. Read the drops from the ticks before comparing slopes, and give absolute scores if the choice depends on final accuracy.",
+  "raster": {
+   "width": 1608,
+   "height": 684,
+   "sha256": "8ebda6c9ef8de2c200bdea4d65ac177bc7589ab2aa4db8c4c80467f416bd6951",
+   "matching_pixels": [
+    6319,
+    8280
+   ]
+  }
+ },
+ {
+  "id": "M06",
+  "venue": "ICML",
+  "year": 2021,
+  "title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "doi": null,
+  "url": "https://proceedings.mlr.press/v139/radford21a/radford21a.pdf",
+  "version": "published",
+  "figure": "Fig. 4, p. 5",
+  "kind": "diverging",
+  "colors": [
+   "#1F77B4",
+   "#2CA02C"
+  ],
+  "method": "PDFium at 288 dpi. Sampled solid bar interiors on both sides of the zero line.",
+  "meaning": "Blue indicates a lower score for zero-shot CLIP than a ResNet50 linear probe and green a higher one. Length reports the magnitude of the difference.",
+  "layout": "One ranked column of 27 horizontal bars places dataset names opposite the bars at zero and signed values at their outer ends.",
+  "lesson": "Direct labels retain the sign in monochrome. Keep the negative tail in view and add paired intervals if small task differences will decide a ranking.",
+  "raster": {
+   "width": 972,
+   "height": 1100,
+   "sha256": "6949f409b0c6bd8d21450fd86ca510520b6ec876d56b82d098171cbd61e40e67",
+   "matching_pixels": [
+    57948,
+    43293
+   ]
+  }
+ },
+ {
+  "id": "M07",
+  "venue": "CVPR",
+  "year": 2021,
+  "title": "Fast and Accurate Model Scaling",
+  "doi": "10.1109/CVPR46437.2021.00098",
+  "url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Dollar_Fast_and_Accurate_Model_Scaling_CVPR_2021_paper.pdf",
+  "version": "published",
+  "figure": "Fig. 1, p. 1",
+  "kind": "categorical",
+  "colors": [
+   "#7E2F8E",
+   "#0072BD",
+   "#77AC30",
+   "#D95319"
+  ],
+  "method": "PDFium at 288 dpi. Read four recurrent line and marker colors across the plot grid.",
+  "meaning": "Purple represents compound scaling, blue depth plus width, green fast scaling and orange width alone. Smooth curves describe activation scaling and markers locate model results.",
+  "layout": "Error versus FLOPs occupies the top row. Relative activations and epoch time sit below. Keys move from the upper right to the upper left.",
+  "lesson": "Keep strategy colors when changing cost measures. Pair runtime with FLOPs if nearby error curves obscure a timing penalty, and name the hardware behind the timing.",
+  "raster": {
+   "width": 968,
+   "height": 624,
+   "sha256": "3e7e2ff1e4283c52ee966d80b0597502678fb892bd2e16160a2bc4caf95c3791",
+   "matching_pixels": [
+    2005,
+    2423,
+    2309,
+    3577
+   ]
+  }
+ },
+ {
+  "id": "M08",
+  "venue": "CVPR",
+  "year": 2022,
+  "title": "Scaling Vision Transformers",
+  "doi": "10.1109/CVPR52688.2022.01179",
+  "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Zhai_Scaling_Vision_Transformers_CVPR_2022_paper.pdf",
+  "version": "published",
+  "figure": "Fig. 2, p. 2",
+  "kind": "mixed",
+  "colors": [
+   "#465ECF",
+   "#6C8FF1",
+   "#BED2F6",
+   "#F7AA8C",
+   "#E97A5F",
+   "#B40426"
+  ],
+  "method": "PDFium at 288 dpi. Selected six recurring marker fills in the model key and scatter plots.",
+  "meaning": "Blues identify smaller ViTs and warm hues larger ones. Marker size denotes dataset size. Black dashed curves approximate the error frontier.",
+  "layout": "Two large compute plots compare fine-tuning and ten-shot error. Two smaller views stack at right. Separate size and model keys sit above.",
+  "lesson": "Retain the off-frontier trials when saturation matters. For narrow panels, split by dataset size before the palest models become indistinguishable from background points.",
+  "raster": {
+   "width": 2032,
+   "height": 820,
+   "sha256": "44ef2f4884157fcde3a7698018378e6b2606a9a78b4594abc7098500589d887f",
+   "matching_pixels": [
+    3055,
+    2688,
+    4264,
+    7284,
+    3890,
+    1236
+   ]
+  }
+ },
+ {
+  "id": "M09",
+  "venue": "NeurIPS",
+  "year": 2022,
+  "title": "Training Compute-Optimal Large Language Models",
+  "doi": "10.52202/068431-2176",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/c1e2faff6f588870935f114ebe04a3e5-Paper-Conference.pdf",
+  "version": "published",
+  "figure": "Fig. 3, p. 5",
+  "kind": "sequential",
+  "colors": [
+   "#A9E1BD",
+   "#60CEAC",
+   "#3EB4AD",
+   "#357BA3",
+   "#413F80",
+   "#251729"
+  ],
+  "method": "PDFium at 288 dpi. Read six of nine marker interiors in the left key from lower to higher training FLOPs.",
+  "meaning": "Mint through deep purple orders fixed training budgets. Each trace shows how loss varies with parameter count as the token count changes to preserve compute.",
+  "layout": "The lower-left key sits inside the loss plot. Adjacent parameter and token plots show black points, fitted red lines and projected values at a reference budget.",
+  "lesson": "Show the sampled valleys before extrapolating their minima. Mark which budgets were run so the projected optimum cannot be read as a measured model.",
+  "raster": {
+   "width": 1556,
+   "height": 452,
+   "sha256": "319820baf554ee63a33ee7b1067eaea5c6d0eed41ff0427408948f9e436a4854",
+   "matching_pixels": [
+    960,
+    1547,
+    1077,
+    973,
+    866,
+    919
+   ]
+  }
+ },
+ {
+  "id": "M10",
+  "venue": "NeurIPS",
+  "year": 2022,
+  "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+  "doi": "10.52202/068431-1189",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/67d57c32e20fd0a7a302cb81d36e40d5-Paper-Conference.pdf",
+  "version": "published",
+  "figure": "Fig. 1, p. 2",
+  "kind": "categorical",
+  "colors": [
+   "#75B7B2",
+   "#58A24E",
+   "#F38E27",
+   "#E15759",
+   "#4E79A7"
+  ],
+  "method": "PDFium at 288 dpi. Sampled solid memory regions, loop arrows and timing bars.",
+  "meaning": "Teal, green and orange identify main memory, GPU HBM and SRAM. Red and blue arrows trace the outer and inner loops. Blue also fills both timing bars.",
+  "layout": "The labeled memory pyramid leads into a tiled computation diagram. A vertical rule separates it from the directly annotated runtime bars.",
+  "lesson": "Reuse storage colors when a block changes location. If loop cost matters, give the bars a neutral fill to avoid associating the full runtime with the blue inner loop.",
+  "raster": {
+   "width": 1616,
+   "height": 656,
+   "sha256": "e48804c300677e66d4408b1709b3169ff76ee36604468e877e7143857ac2eb00",
+   "matching_pixels": [
+    21731,
+    38780,
+    7011,
+    2976,
+    23758
+   ]
+  }
+ },
+ {
+  "id": "M11",
+  "venue": "CVPR",
+  "year": 2025,
+  "title": "Scale Efficient Training for Large Datasets",
+  "doi": "10.1109/CVPR52734.2025.01905",
+  "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_Scale_Efficient_Training_for_Large_Datasets_CVPR_2025_paper.pdf",
+  "version": "published",
+  "figure": "Fig. 4, p. 8",
+  "kind": "categorical",
+  "colors": [
+   "#1F77B4",
+   "#FF7F0E",
+   "#2CA02C"
+  ],
+  "method": "PDFium at 288 dpi. Read the three recurrent solid trace colors in the stacked panels.",
+  "meaning": "Blue tracks full-data training, orange SeTa and green InfoBatch across training loss, training accuracy, validation accuracy and the fraction pruned.",
+  "layout": "Four shallow plots align on epochs with a common bottom axis. The first key sits at upper right and the remaining keys at lower right.",
+  "lesson": "Align the pruning schedule with validation to expose transients. Retain the oscillations when downsampling, and use elapsed time to assess a speed claim.",
+  "raster": {
+   "width": 956,
+   "height": 668,
+   "sha256": "2df2c68cb06e8eb351f95a3d50b7dfb87350bd86f92a32b4c45296b3ec28fd2b",
+   "matching_pixels": [
+    2838,
+    8696,
+    3528
+   ]
+  }
+ },
+ {
+  "id": "M12",
+  "venue": "ICML",
+  "year": 2017,
+  "title": "On Calibration of Modern Neural Networks",
+  "doi": null,
+  "url": "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf",
+  "version": "published",
+  "figure": "Fig. 1, p. 1",
+  "kind": "mixed",
+  "colors": [
+   "#0000FF",
+   "#FBD5D5",
+   "#FC6A6A"
+  ],
+  "method": "PDFium at 288 dpi. Read blue bar interiors and the pale fill and red strokes of the hatched gap in the ResNet panel.",
+  "meaning": "Blue gives the fraction of samples above and observed accuracy below. Red hatching marks the calibration gap relative to the diagonal.",
+  "layout": "LeNet and ResNet occupy parallel columns. Histograms sit above reliability plots with upper-left keys and confidence bins aligned vertically.",
+  "lesson": "Keep bin occupancy above the gap to expose sparse regions. Move the classification error label out of the bars when low-confidence bins matter.",
+  "raster": {
+   "width": 980,
+   "height": 1048,
+   "sha256": "97b0c62d190f348b627c8de86b71d6aa65d2bbdd8b71ea3c6d497b86dc9f14fe",
+   "matching_pixels": [
+    68761,
+    20796,
+    1296
+   ]
+  }
+ },
+ {
+  "id": "M13",
+  "venue": "NeurIPS",
+  "year": 2019,
+  "title": "Can You Trust Your Model’s Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift",
+  "doi": null,
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2019/file/8558cb408c1d76621371888657d2eb1d-Paper.pdf",
+  "version": "published",
+  "figure": "Fig. 2, p. 6",
+  "kind": "categorical",
+  "colors": [
+   "#7F7F7F",
+   "#C03D3E",
+   "#3B913B",
+   "#3274A1",
+   "#B5C8E1",
+   "#EEBB89"
+  ],
+  "method": "PDFium at 288 dpi. Sampled six box fills shared by the two datasets, excluding outlines and whiskers.",
+  "meaning": "Hues distinguish methods. Blue and pale blue separate dropout and last-layer dropout. Boxes summarize quartiles across 16 corruption types and whiskers span their extrema.",
+  "layout": "Each dataset stacks accuracy above calibration error against shift intensity. In-panel keys use the lower left for accuracy and upper left for error.",
+  "lesson": "Keep a method color fixed when another method disappears. Label the source of variation, since ranges across corruptions cannot estimate uncertainty across training seeds.",
+  "raster": {
+   "width": 1584,
+   "height": 1684,
+   "sha256": "07211337de1aff5c8bc2b222ccd5e38ca862cb632ae548d97e002889f08a66ef",
+   "matching_pixels": [
+    38700,
+    35098,
+    28642,
+    37960,
+    36182,
+    38919
+   ]
+  }
+ },
+ {
+  "id": "M14",
+  "venue": "NeurIPS",
+  "year": 2017,
+  "title": "Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles",
+  "doi": null,
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/9ef2ed4b7fd2c810847ffa5fa85bce38-Paper.pdf",
+  "version": "published",
+  "figure": "Fig. 1, p. 6",
+  "kind": "mixed",
+  "colors": [
+   "#0000FA",
+   "#DB0000",
+   "#BFBFBF"
+  ],
+  "method": "PDFium at 288 dpi. Read recurrent blue and red pixels on the regression curve and observations, plus the gray interior of the last predictive band.",
+  "meaning": "Blue marks the known regression function and red dots the noisy training observations. Gray shows predictions with a spread of three standard deviations on either side.",
+  "layout": "Four horizontal panels repeat the sample locations. The caption identifies the methods in order. The last panel has a wider vertical range.",
+  "lesson": "Keep the same observations visible when comparing extrapolation. Match vertical limits before comparing band widths, and assess predictive coverage separately.",
+  "raster": {
+   "width": 1568,
+   "height": 328,
+   "sha256": "4b7994241f0b632a13bc6beaacbda3a2cba6991bb45b94491179c86d49c231fc",
+   "matching_pixels": [
+    790,
+    1052,
+    5981
+   ]
+  }
+ },
+ {
+  "id": "M15",
+  "venue": "ICLR",
+  "year": 2025,
+  "title": "Denoising with a Joint-Embedding Predictive Architecture",
+  "doi": null,
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/389ae3090873f86af03df533884aecc2-Paper-Conference.pdf",
+  "version": "published",
+  "figure": "Fig. 1, p. 2",
+  "kind": "discrete",
+  "colors": [
+   "#9DC3E6",
+   "#A9D18E",
+   "#F4B183",
+   "#FBE5D6",
+   "#FF0000"
+  ],
+  "method": "PDFium at 288 dpi. Read the solid process arrows, loss backgrounds and gradient-stop marks away from image patches.",
+  "meaning": "Blue labels network modules, green labels token or gradient operations and orange denotes the moving-average update. Peach groups the loss terms and red slashes mark stopped gradients.",
+  "layout": "Context and target rows share aligned token positions and feed two stacked loss boxes at right. Arrows carry their own labels.",
+  "lesson": "Preserve mask positions when tracing a target through the model. Reinforce the gradient stop with a symbol and darken the pale arrows under white labels for print.",
+  "raster": {
+   "width": 1600,
+   "height": 464,
+   "sha256": "9a81dd1e92b64661fdf1e643661bb0fdbfe0f7a2a0dfccebb865103fbd3d3927",
+   "matching_pixels": [
+    18117,
+    7331,
+    3109,
+    87994,
+    193
+   ]
+  }
+ }
+]

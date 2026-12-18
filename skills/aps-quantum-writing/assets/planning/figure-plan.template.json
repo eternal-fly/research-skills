@@ -2,6 +2,7 @@
   "schema_version": 1,
   "figure_id": "F1",
   "status": "draft",
+  "place": "main_figure",
   "claim": "Replace with the supported claim and conditions",
   "discrimination": "Replace with alternatives, regimes, or definitions to distinguish",
   "evidence_sequence": [
@@ -9,11 +10,11 @@
   ],
   "main_text_location": "Replace with first substantive manuscript discussion",
   "layout": {
-    "column": "single",
-    "width_mm": 85,
-    "height_mm": 75,
+    "column": "pending",
+    "width_mm": null,
+    "height_mm": null,
     "single_column_check": "not_checked",
-    "reason": "Single-column starting design; verify actual target width and rendered comparison"
+    "reason": "Compare target widths, scientific alignment and placement, then document the gain"
   },
   "style_semantics": "Replace with stable object/color/marker/line/scale mappings",
   "open_checks": [
@@ -28,6 +29,7 @@
       "id": "a",
       "claim": "Replace with panel inference",
       "role": "finding",
+      "evidence_use": "primary",
       "secondary_roles": [],
       "observable_units": "missing: observable and units",
       "conditions": "missing: system/model and conditions",

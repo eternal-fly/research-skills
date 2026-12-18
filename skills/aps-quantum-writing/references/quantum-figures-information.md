@@ -1,6 +1,6 @@
 # Quantum information, computation and certification evidence routes
 
-Select routes by the actual claim and use the [fixed planning record](figure-planning-record.md). Each route can require a curve, diagram, table, exact expression or no data figure. The [source review](../evidence/quantum-figure-review/README.md) supports conditional editorial choices, not universal APS figure templates or verified algorithmic correctness.
+Explore the [physical or operational distinction](branch-figures.md) that matters to the paper. The [source review](../evidence/quantum-figure-review/README.md) supplies examples. The proof or analysis establishes the scope of a claim.
 
 ## Logical protection, recovery and decoding
 

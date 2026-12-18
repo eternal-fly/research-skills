@@ -1,5 +1,7 @@
 # PRB: show how a model becomes observable physics
 
+For current requirements read the [2026-12-16 journal check](paper-studies/official-a.md) and [submission matrix](aps-format.md). Dated examples below illustrate writing choices.
+
 ## Abstract focus
 
 Name the material or model and the observable that distinguishes the proposed physical mechanisms. Keep a calculated signature distinct from a measured one, and attach a phase, temperature or symmetry condition where it changes the interpretation. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).

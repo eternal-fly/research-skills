@@ -1,18 +1,24 @@
 # Quantum simulation and many-body evidence routes
 
-These are conditional editorial routes from the [fresh review](../evidence/quantum-figure-review/README.md), not a mandatory numbered figure set. Begin with the physical discrimination in the [planning record](figure-planning-record.md). The support entries below identify source-specific observations and counterexamples; the generalization is editorial synthesis, not an APS requirement.
+Explore what the [paper's physics](branch-figures.md) would look like. The [source review](../evidence/quantum-figure-review/README.md) offers examples and counterexamples. Use the [technical options](physics-tools.md) where helpful.
 
 ## Quantum simulation and state preparation
 
 **Question:** Does the implemented dynamics/state realize the target physics, rather than merely improve a convenient proxy?
 
-Connect model-to-platform mapping and prepared sector to an accessible exact or controlled benchmark, then to the physically decisive observable. If extracting a rate, peak or Fourier feature is essential, keep a raw trace beside the derived quantity. Distinguish exact numerics, an effective model, fit and guide to the eye. Energy agreement alone need not establish state fidelity or correct correlations.
+Connect the model, platform and prepared sector to the physically decisive observable. Check against an accessible exact or controlled benchmark where relevant. Put the routine benchmark in support. If extracting a rate, peak or Fourier feature is essential, keep a raw trace beside the derived quantity. Distinguish exact numerics, an effective model, fit and guide to the eye. Energy agreement alone need not establish state fidelity or correct correlations.
 
-Choose controls for the claimed source of improvement: matched duration/resources, schedule/path equivalence, competing-state overlap, conservation/gauge checks, noise-free versus noisy dynamics, or convergence against step size and truncation. Physical size, bond dimension, local Hilbert cutoff and sampling count are separate variables. Report postselection cost when used.
+Choose controls for the claimed source of improvement: matched duration/resources, schedule/path equivalence, competing-state overlap, conservation/gauge checks, noise-free versus noisy dynamics, or convergence against step size and truncation. Put routine convergence and stability checks in the supplement. Keep the physical intervention or phase distinction in the main figure. Physical size, bond dimension, local Hilbert cutoff and sampling count are separate variables. Report postselection cost when used.
 
 **Limits:** a short-time dilute process, a mesoscopic state and a thermodynamic phase answer different questions. An ideal adiabatic improvement can lose on hardware at long duration; an intentionally prepared excited state should not be labeled a ground state. Do not require all listed observables or controls when a narrower claim is sufficient.
 
 Support: [PRL_003](../evidence/quantum-figure-review/sources.md#prl-003), [PRL_016](../evidence/quantum-figure-review/sources.md#prl-016), [PRL_059](../evidence/quantum-figure-review/sources.md#prl-059), [PRB_032](../evidence/quantum-figure-review/sources.md#prb-032), [PRB_069](../evidence/quantum-figure-review/sources.md#prb-069), [PRB_089](../evidence/quantum-figure-review/sources.md#prb-089).
+
+## Spectroscopy, excitations and interference
+
+Begin with the energy, momentum, frequency or time range carrying the effect. Couple the structure or microscopic path to the spectrum or dynamical observable. At fixed conditions align peaks, state character, transition amplitudes and competing branches by a common coordinate. Use distinct labels for different experiments or cluster geometries. A response at fixed eigenstates after subtracting a current term differs from recomputing the eigenstates after changing a coupling. Show the distinction when it matters.
+
+Read the line shape before fitting or integrating it if the mechanism concerns peak transfer. For genuinely discrete states show sticks, or state the broadening model and resolution. Use ordered offset spectra or a common-scale map only when supported by scans. A table of integrated windows cannot determine a frequency-resolved spectrum. See [physical representations and a worked decision](physical-study.md).
 
 ## Phase identification and universality
 

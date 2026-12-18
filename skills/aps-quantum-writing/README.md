@@ -4,7 +4,7 @@
 
 APS Quantum Writing is an English-language agent skill for planning, writing, and illustrating quantum and related physics research. It keeps the scientific argument, evidence, prose, and final layout connected throughout a manuscript workflow.
 
-**Author** Luofei Wang · **Version** 1.4 · **License** [Noncommercial source-available terms](LICENSE)
+**Author** Luofei Wang · **Version** 1.9.4 · **License** [Noncommercial source-available terms](LICENSE)
 
 > This project is source-available, not OSI-approved open-source software. Noncommercial use and private modifications are permitted. Commercial use and public redistribution/repackaging require separate permission, subject to the license's platform and third-party exceptions. Ordinary research outputs are treated separately.
 
@@ -14,16 +14,31 @@ Version 1.2.2 includes the [short-format wording refinement](docs/PROSE-FOLLOWUP
 
 ## Start here
 
+Choose the presentation freely. The science, user instructions and applicable submission requirements take priority. [Visually inspect a relevant sample figure](references/branch-figures.md#inspect-a-sample-figure) before recommending, drawing or revising a figure. Planning forms, suggested widths and visual presets are optional. The [audit tools](references/physics-tools.md#optional-review-of-evidence) separate suggestions from errors by default. Use `--strict` for the detailed editorial format if helpful.
+
+Before writing a paper, [offer the author a choice by section](references/branch-planning.md#choose-figures-and-tables-by-section). Use targeted calculations or scans within scope when the existing data do not reveal the phenomenon.
+
+In version 1.9.4, [figures](references/branch-figures.md) help readers see the phenomenon and understand the paper. Every flowchart and data plot serves its central question. Visual detail, layout and the number of views are open. Optional suggestions [by physical quantity](references/observable-views.md) and [by field](references/figures-by-field.md) link to the credited examples.
+
+Use [the physical study](references/physical-study.md) for papers and research reports. Keep material limitations and uncertainty with the result.
+
+Version 1.7 adds [whole-paper figure design](references/whole-figures.md) and [521 main figures in the same 100 publications](references/sequence-studies.md). Study complete sequences by question and comparison. A [standard-library tool](scripts/figure_sequence.py) searches the evidence and flags unexamined layout repetition. The updated named themes leave continuous lines unmarked by default.
+
+For new figures apply [task-based color and layout decisions](references/color-and-layout.md) with the [100-paper color evidence](references/color-evidence.md). Version 1.6 adds 18 choices and final-page audits. The paper sets can overlap.
+
+Read the [1.5 guide](references/study-index.md) for 18 paper studies, [evidence and figures](references/evidence-display.md), [paragraph craft](references/argument-and-paragraphs.md), and [APS checks](references/aps-format.md).
+
 [Version 1.4](docs/RELEASE-1.4.md) explains which statistics belong beside a claim and where to put the full record. Its figure tools check printed text sizes, margins, panel spacing and overlapping ticks, including the two labels at an origin.
 
-1. Download `aps-quantum-writing-1.4.zip` and its checksum from the [v1.4 release](https://github.com/eternal-fly/research-skills/releases/tag/v1.4).
+1. For 1.9.4, copy `skills/aps-quantum-writing` from the [source tree](https://github.com/eternal-fly/research-skills/tree/main/skills/aps-quantum-writing). The [v1.4 ZIP](https://github.com/eternal-fly/research-skills/releases/tag/v1.4) contains the older version.
 2. Keep the complete `aps-quantum-writing` folder together. Read [installation](docs/INSTALL.md) for project-local, personal, and manual use.
 3. Ask your agent to read [SKILL.md](SKILL.md), then provide the manuscript, derivations/data, intended journal, and article type.
 
 ```text
 Use aps-quantum-writing to develop this manuscript for PRL.
 Start from the existing scientific results. Identify the central question,
-plan the argument and figures, and continue through drafting and final review.
+show me the recommended figures and tables by section, then ask me to choose.
+After my selection, continue through drafting and final review.
 Give the complete manuscript visible Introduction and Conclusions headings in the style of its journal and article type.
 Use only verified references and supplied or reproducibly computed data.
 ```
@@ -36,7 +51,7 @@ The skill supplies instructions and reusable assets. Your agent runtime supplies
 |---|---|---|
 | **PLANNING** | Background, journal/type, central question, outline, title, figure plan, and final scientific assessment | [Planning](references/branch-planning.md) |
 | **WRITING** | Clear physics, motivated proofs, defined notation, natural prose, and accurate claims | [Writing](references/branch-writing.md) |
-| **FIGURES** | Data plots, dense readable scientific schematics, layout, export, and visual review | [Figures](references/branch-figures.md) |
+| **FIGURES** | Physical phenomena, data plots, scientific schematics, layout, export and visual review | [Figures](references/branch-figures.md) |
 
 Journal and formatting references are supporting routes, not additional top-level branches.
 
@@ -52,7 +67,7 @@ PRL, PRA, PRB, PRX Quantum, Physical Review Applied, Physical Review X, and Phys
 - Direct, readable academic prose using standard terms and defined symbols.
 - Direct statements of completed work, actual conditions and evidence, omitting authorial disclaimers and inventories of unperformed operations or unsolved extensions, including related work and first occurrences.
 - Scientifically informative diagrams with recognizable internal structure, meaningful interfaces, and clear training/update/frozen-state distinctions when relevant.
-- Compact data panels with properly aligned y-axis content, centered bottom labels, readable final-size typography, and near-square scalar axes when the science permits.
+- Physical detail, legible scales and a composition suited to the phenomenon at the final size.
 - Journal/type/role-aware heading checks, including PRL run-in dashes, other Letters' periods, independent numbered headings, and special end-matter roles.
 
 ## Figure planning and full-manuscript narrative
@@ -65,7 +80,7 @@ Version 1.2.2 requires a final [direct-prose pass](references/prl-direct-prose.m
 
 Version 1.2.1 adds [narrative punctuation and literature wording](references/prose-conventions.md). Main text and supporting prose use connected sentences without prose colons or explanatory dashes, retain genuine heading joins and scientific notation, and discuss cited contributions without publication-status labels or preprint numbers. Reference metadata remains accurate and traceable. These are author-selected editorial preferences, not APS rules. See the [1.2.1 checks and boundaries](docs/RELEASE-1.2.1.md).
 
-Version 1.2.0 integrates the supplied fixed [figure planning record](references/figure-planning-record.md), conditional [quantum-domain recipes](references/quantum-figure-recipes.md), and single-column-first decision process. Main-text guidance connects the central question, obstacle, key idea, proof or evidence, and physical answer. Appendices and Supplemental Material follow the same direct scientific style while retaining necessary assumptions, uncertainty and negative results.
+The [planning record](references/figure-planning-record.md) and [quantum-domain examples](references/quantum-figure-recipes.md) introduced in version 1.2.0 are optional. Choose width according to the figure and the target page. Main-text guidance connects the central question, obstacle, key idea, proof or evidence, and physical answer. Appendices and Supplemental Material follow the same direct scientific style while retaining necessary assumptions, uncertainty and negative results.
 
 The [release validation](docs/RELEASE-1.2.0.md) separates newly executed manuscript/figure checks from the supplied literature-review records and historical heading validation. The narrative cases are complete synthetic short manuscripts with Supplements, not real research or a statistical efficacy benchmark.
 
@@ -78,7 +93,7 @@ The [release validation](docs/RELEASE-1.2.0.md) separates newly executed manuscr
 - [Editable heading sources](assets/heading-examples/README.md).
 - [Synthetic data-plot captions](assets/figure-examples/CAPTIONS.md) and [mechanism example captions](assets/mechanism-examples/captions.md).
 
-Examples are synthetic demonstrations, not research results. Some legacy figures are retained as technical examples; they are not a claim that every design preference has already been applied to every image.
+The generated examples use synthetic data. The field notes include 50 credited figure crops and a [phonon spectroscopy example](references/field-matter.md#phonon-dispersion-and-stacked-spectra). See the [third-party notices](THIRD_PARTY_NOTICES.md) for sources and licenses.
 
 ## Documentation
 
@@ -98,7 +113,10 @@ The writing instructions have no Python dependency. To regenerate the bundled sc
 ```sh
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python scripts/generate_figure_examples.py --out /path/to/new-output/figures
+python scripts/plot_examples.py --out /path/to/new-output/science
+python scripts/paired_violin.py --out /path/to/new-output/science
+# Optional historical examples
+python scripts/generate_figure_examples.py --out /path/to/new-output/legacy
 python scripts/generate_mechanism_examples.py --out /path/to/new-output/mechanisms
 python scripts/draw_floquet_example.py --out /path/to/new-output/circuit
 ```

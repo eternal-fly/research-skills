@@ -1,5 +1,5 @@
 """Render illustrative appearance samples. ALL VALUES ARE SYNTHETIC.
-Run: python scripts/generate_figure_examples.py --out assets/figure-examples
+Run: python scripts/generate_figure_examples.py --out new-gallery
 No smoothing, fitting, data deletion or uncertainty inference is performed.
 """
 import argparse
@@ -10,6 +10,16 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator
 from aps_figure_style import style, size, panel, data_legend, export, COLORS
+
+
+def extent_centers(x, y):
+    """Convert evenly spaced sample centers into pixel boundaries."""
+    def bounds(v):
+        d = np.diff(v)
+        if d.size == 0 or d[0] <= 0 or not np.allclose(d,d[0]):
+            raise ValueError("Use explicit cell edges for irregular grids")
+        return (v[0]-d[0]/2, v[-1]+d[0]/2)
+    return (*bounds(x), *bounds(y))
 
 
 def axes_finish(ax, xlabel, ylabel):
@@ -27,7 +37,7 @@ def run(out):
     with style():
         t = np.linspace(0, 5, 101)
         # PRL: vertically paired evidence; same scale, no redundant legends.
-        fig, axs = plt.subplots(2, 1, figsize=size('prl'), sharex=True)
+        fig, axs = plt.subplots(2, 1, figsize=size('prl',height_mm=105), sharex=True)
         fig.subplots_adjust(left=.17, right=.976, bottom=.129, top=.982, hspace=.1)
         for ax, gamma, letter in zip(axs, (.25, .6), ('a', 'b')):
             ax.plot(t, np.exp(-gamma*t), label=fr'$\gamma/J={gamma}$')
@@ -59,14 +69,15 @@ def run(out):
         export(fig,out/'pra_errorbars', formats=('pdf','png','eps')); plt.close(fig)
 
         # PRB: matched heatmap scales; bin boundaries preserved (no interpolation).
-        fig, axs = plt.subplots(1,2,figsize=size('prb'),sharey=True)
+        fig, axs = plt.subplots(1,2,figsize=size('prb',width_mm=178,height_mm=76),sharey=True)
         fig.subplots_adjust(left=.072,right=.881,bottom=.18,top=.957,wspace=.133)
         k = np.linspace(-1,1,61); e = np.linspace(-2,2,81)
         K,E=np.meshgrid(k,e)
         for ax, gap, letter in zip(axs,(.25,.75),('a','b')):
             z=np.exp(-((E-np.sqrt(K*K+gap*gap))/.17)**2)+np.exp(-((E+np.sqrt(K*K+gap*gap))/.17)**2)
-            im=ax.imshow(z,origin='lower',extent=(-1,1,-2,2),aspect='auto',
+            im=ax.imshow(z,origin='lower',extent=extent_centers(k,e),aspect='auto',
                          cmap='cividis',vmin=0,vmax=1,interpolation='none',rasterized=True)
+            ax.set(xlim=(k[0],k[-1]),ylim=(e[0],e[-1]))
             axes_finish(ax,r'Momentum $k a/\pi$',r'Energy $E/J$')
             txt=panel(ax,letter); txt.set_color('white')
         axs[1].set_ylabel('')  # Both maps share the energy axis and normalization.
@@ -75,7 +86,7 @@ def run(out):
         note(fig); export(fig,out/'prb_heatmaps', formats=('pdf','png','eps')); plt.close(fig)
 
         # PRX Quantum: tutorial-friendly linked evidence, not a compulsory layout.
-        fig,axs=plt.subplots(2,2,figsize=size('prx-quantum'))
+        fig,axs=plt.subplots(2,2,figsize=size('prx-quantum',width_mm=178,height_mm=125))
         fig.subplots_adjust(left=.083,right=.895,bottom=.111,top=.977,hspace=.31,wspace=.235)
         ax=axs[0,0]
         for i,(err,marker,ls) in enumerate(zip((.02,.05),('o','s'),('-','--'))):
@@ -91,8 +102,9 @@ def run(out):
         axes_finish(ax,'Noise strength (arb. units)',r'Infidelity $1-F$');ax.set_ylim(0,.4)
         ax.text(.95,.95,r'$\pm 1$ SD',transform=ax.transAxes,ha='right',va='top')
         ax=axs[1,1]; delta=np.outer(np.linspace(-1,1,20),np.linspace(-1,1,20))
-        im=ax.imshow(delta,origin='lower',extent=(0,1,0,1),cmap='RdBu_r',vmin=-1,vmax=1,
+        im=ax.imshow(delta,origin='lower',extent=extent_centers(np.linspace(0,1,20),np.linspace(0,1,20)),cmap='RdBu_r',vmin=-1,vmax=1,
                      interpolation='none',aspect='auto',rasterized=True)
+        ax.set(xlim=(0,1), ylim=(0,1))
         # Signed contours keep positive/negative regions identifiable in grayscale.
         cs=ax.contour(np.linspace(0,1,20),np.linspace(0,1,20),delta,
                       levels=[-.5,.5],colors='black',linewidths=.7,linestyles=['--','-'])

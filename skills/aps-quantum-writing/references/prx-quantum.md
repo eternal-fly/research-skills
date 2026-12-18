@@ -1,5 +1,7 @@
 # PRX Quantum: provide a shared entry point for different quantum-information audiences
 
+For current requirements read the [2026-12-16 journal check](paper-studies/official-b.md) and [submission matrix](aps-format.md). Dated examples below illustrate writing choices. Supply the separate Popular Summary before publication, targeting about 150 words.
+
 ## Abstract focus
 
 State the quantum task, the operation or construction that enables it, and its guarantee or measured capability. When a theorem and a device demonstration answer different questions, identify the domain of each. The technical abstract stands on its own alongside any Popular Summary. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).

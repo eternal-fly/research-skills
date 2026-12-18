@@ -1,28 +1,28 @@
 # Let the Physics Determine the Narrative
 
-Choose the relevant parts when drafting or restructuring. The goal is to help readers understand where a result comes from and why it matters, rather than to imitate a journal's voice.
+Consider [what a reader can decide](mechanism-evidence.md) from the paper. The narrative may explain a mechanism, establish a comparison, expose a limitation or develop another supported finding. Choose what helps readers understand the contribution and its scope.
 
 ## Find the question this paper actually answers
 
-Identify the change, contradiction, impossibility, structure, or capability in the materials that most deserves explanation. Ask: if readers remember only one result, what should it change in their understanding? Use the answer to decide how much background to retain, which evidence appears first, and which calculations serve only as support.
+What changes in a reader's understanding or capability after reading the study? The answer can guide the amount of background, the ordering of evidence and the space given to implementation details.
 
-The introduction brings readers to this question; the results answer it step by step; the discussion explains what the answer changes. These are not three repetitions of the contribution, and they need not share a sentence pattern.
+Motivation, evidence and interpretation can be interleaved. Their balance depends on the contribution and the intended reader.
 
 ## Choose the approach according to the research
 
-- **An established mechanism:** Begin with a discriminating phenomenon, then introduce the key degrees of freedom or competing processes. Use controls or limits to explain why they produce the result.
-- **An experiment:** Move from the physical question addressed by the measurement to the observable. Use controls, uncertainties, and the model to help readers interpret the signal. Introduce apparatus details when understanding requires them.
-- **Theory or a theorem:** Make the object and difficulty understandable before giving the structural result and its intuition. Explain the proof along the path of understanding and discovery: goal, obstacle, key idea, necessary lemmas, and details. Check technical dependencies separately, and use examples to show how the result works.
-- **A method or algorithm:** Clarify the task and bottleneck first, then introduce the key construction. Performance comparisons should establish exactly what it improves.
-- **Unresolved mechanisms or a null result:** Organize reliable observations, excluded explanations, and genuinely open scientific questions into a substantive conclusion. Do not invent a mechanism merely to complete a story.
+- **An established mechanism.** The decisive physical response or the degrees of freedom that generate it can orient readers. Connect the proposed cause to a control, limit or derivation that supports it.
+- **An experiment.** An unexpected signal may motivate a closer look at the apparatus. Explain the observable, model, controls and uncertainty needed to interpret it.
+- **Theory or a theorem.** A surprising result can motivate its proof. A simple limiting case can also introduce a difficult construction. Verify every dependency and assumption independently of the order of exposition.
+- **A method or algorithm.** The scientific bottleneck, central construction or performance at matched resources can carry the argument. State what is improved and under which conditions.
+- **Unresolved mechanisms or a null result.** Observations and excluded explanations can establish meaningful constraints while the cause remains open.
 
-These are different entry points, not fixed section orders. Complex definitions may precede the question, a short experiment may open with an anomalous signal, and a long theory paper may begin with an overview of results. Use only what helps the current manuscript.
+A contribution can combine these possibilities or take a different route. Follow the actual dependencies in the argument wherever a reader needs them.
 
 ## Let each paragraph complete an inference
 
-State the paragraph's physical judgment early. Let subsequent sentences show the relationship, calculation, or measurement supporting it, and end with the understanding gained. Continue in the next paragraph from a natural unresolved question rather than substituting “next” or “furthermore” for a connection.
+A paragraph may state the point early, let it emerge from a comparison or supply a necessary definition. Some arguments span several paragraphs. Where a transition feels abrupt, look for the shared object or the question that motivates the next step.
 
-Before an equation, explain what it captures; afterward, identify the term or limit that explains the phenomenon. Before a figure, explain what needs to be distinguished; afterward, identify the trend that makes the distinction. Curves, parameters, and steps do not automatically constitute an argument.
+A useful explanation of an equation can center on a term, a limit or a relation between quantities. For a figure, the reader may need to know how two systems compare, how a response changes or how an operation works. Put that information where it helps most.
 
 The following are original illustrations of sentence-to-sentence reasoning, not experimental facts or universal templates:
 
@@ -34,9 +34,9 @@ Use these relationships only when the materials actually supply the correspondin
 
 ## Judgments that support natural expression
 
-Let physical objects be grammatical subjects and verbs express relationships: a mode hybridizes, a bound follows, a measurement resolves. Develop the background sufficiently to explain the problem, prior work, and gap. Complete those functions before compressing repeated wording. For a full introduction or conclusion rewrite, follow the [WRITING branch](branch-writing.md). State directly the fact behind “we would like to emphasize.” If the fact is already established locally, move on to its explanation.
+Concrete subjects and verbs can clarify the relationship. A mode hybridizes, a bound follows or a measurement resolves two states. Keep enough background to explain the problem and its relation to previous work. See the [writing branch](branch-writing.md) for options in introductions and conclusions.
 
-Develop a condition fully when it helps explain the mechanism. If it merely defines an already established model, natural references back to that model are sufficient afterward. State the completed evaluation, supported domain, approximations, and conditions directly. Omit inventories of unperformed operations or unsolved extensions, including those related to the present claim, rather than appending authorial self-defense, an unresolved-problem sentence, or a formulaic limitations ending. Express scientific uncertainty through the actual observation or established constraints; do not invent a definite mechanism. Apply the final pass in [direct scientific prose](prl-direct-prose.md#final-manuscript-pass).
+Develop a condition when it helps explain the result. A reference to a previously defined model can suffice elsewhere. State the supported domain, approximations and consequential uncertainties. Avoid lists of unperformed operations and generic limitations. The [direct prose guide](prl-direct-prose.md#final-manuscript-pass) offers further editing options.
 
 ## Journal-specific reader expectations
 

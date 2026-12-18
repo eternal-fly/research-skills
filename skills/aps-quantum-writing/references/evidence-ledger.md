@@ -28,4 +28,4 @@ PRL's 90/10 evidence-role split was made late. The ten reserved papers were not 
 
 The inherited independent AI spot check covered 300 source fingerprints across PRB, PRX Quantum, and PRL; PRX Quantum identity metadata; 62 PRB and 75 PRL pinned arXiv versions; 98 available PRA metadata items; and 23 deliberately chosen passages across the four journals. This was a metadata and passage spot check, not a second independent full reading, human expert review, or scientific replication.
 
-The public edition contains no downloaded paper PDFs, full abstracts, JATS bodies, or source-paper artwork. Public access to a paper does not itself establish permission to redistribute its text or figures.
+This original evidence collection contains no downloaded paper PDFs, full abstracts, JATS bodies, or source-paper artwork. Public access to a paper does not itself establish permission to redistribute its text or figures.

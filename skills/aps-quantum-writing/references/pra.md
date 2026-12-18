@@ -1,5 +1,7 @@
 # PRA: explain the technical relationships fully
 
+For current requirements read the [2026-12-16 journal check](paper-studies/official-a.md) and [submission matrix](aps-format.md). Dated examples below illustrate writing choices.
+
 ## Abstract focus
 
 In a Regular Article, identify the precise model, observable or guarantee and the assumptions on which the result depends. For a **PRA Letter**, including a request to tighten one, use 1–2 sentences for the problem, one for the finding, 2–3 for how it was obtained and one for its broader context or warranted outlook. Give the finding its own sentence. A measured operating point and a predicted crossover can support a final judgment about when the method helps. Read the final paragraph in this order before delivery. [PRA editorial](https://journals.aps.org/pra/edannounce/10.1103/PhysRevA.107.010001) and [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).

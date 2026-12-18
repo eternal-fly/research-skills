@@ -1,5 +1,9 @@
 # Manuscript-format reference: titles, abstracts, figure placement, and column layout
 
+For figure span, frame alignment, keys, caption typography, white space and the actual figure-to-caption gap, [check the composed page](color-and-layout.md#fit-the-page-then-the-panel). Measure standalone padding separately from class spacing. Respect the requested class and article type.
+
+Use the [2026-12-16 journal and submission checks](aps-format.md) for the current article type, declarations and source files. Distinguish requirements, recommendations, production examples and author preferences.
+
 In a complete research manuscript, give the opening and closing sections visible Introduction and Conclusions headings. Use descriptive headings for the substantive divisions in between. Use the [journal heading table](microtypography.md#headings-for-a-complete-manuscript) for run-in or displayed placement, type, punctuation and numbering. Acknowledgments, data availability and appendices retain their own roles.
 
 This reference belongs to the [PLANNING branch](branch-planning.md). Load it only when work on the title/abstract, formatting, or whole-manuscript assembly requires it; it is not a fourth branch. For the scientific narrative, see [WRITING](branch-writing.md); for panel selection and visualization, see [FIGURES](branch-figures.md). Layout serves the argument and the actual journal rules.
@@ -21,7 +25,7 @@ Propose a provisional working title after the outline. After completing the firs
 
 ## Sketch the spatial plan for the whole manuscript first
 
-Before detailed figure production, sketch the relative placement of the main argument, key equations, figures and captions, necessary tables, and references/End Matter. Leave room for the introduction to develop the problem and closest literature, and for the conclusion to synthesize the answer. For a length-limited Letter, estimate with the official equivalent-word formulas; the text word count is not the complete length.
+When space is tight, it can help to sketch the relative placement of the main argument, key equations, figures and captions, necessary tables, and references/End Matter. Leave room for the introduction to develop the problem and closest literature, and for the conclusion to synthesize the answer. For a length-limited Letter, estimate with the official equivalent-word formulas; the text word count is not the complete length.
 
 Figure aspect ratios affect both length conversion and readability: a tall single-column figure does not necessarily save space, and a wide, shallow two-column figure does not necessarily consume more pages. Choose dimensions from each figure's evidential needs, calculate the draft budget, then revise the panel organization. Do not shrink every label to force the material onto the page. Figure and table captions take space too. Leave room for float movement, long equations, and reference pagination; validate the final result against actual compilation and the official rules.
 
@@ -56,6 +60,6 @@ REVTeX's `figure` and `figure*` environments are floats. Two-column figures in p
 
 ## Captions and final checks
 
-Start each caption with the comparison or subject, then explain the panels, symbols or curves, quantities and units, key parameters, and statistical meaning. Readers should be able to distinguish data, theory, and schematic content, and to understand normalization, uncertainties, and controls. The interpretation must not exceed the evidence in the main text. Supply detail without unnecessarily repeating the results section.
+A caption can start with the comparison or subject and supply the definitions, units and conditions a reader needs. Readers should be able to distinguish data, theory, and schematic content, and to understand normalization, uncertainties, and controls. The interpretation must not exceed the evidence in the main text. Supply detail without unnecessarily repeating the results section.
 
 After compiling the full source, check that the technical abstract appears once, in full, ending with the same complete sentence as the approved text. In REVTeX the abstract environment comes before the single front-matter `\maketitle`. Inspect the first and last main-text headings, float placement, first citations, axis labels, captions, and the boundary between main text and supplementary material. Correct any lost text, duplicate heading, incorrect numbering or placement and recompile.

@@ -1,5 +1,65 @@
 # Changelog
 
+## 1.9.4 (2026-12-18)
+
+- Give the physics room to unfold. Every flowchart, schematic and data plot serves the paper's central question. Several views can explain the same finding.
+- Prioritize the phenomenon or mechanism when recommending figures. In machine learning, highlight model performance, comparisons and how training works.
+- Require a visual review of a relevant sample before recommending, drawing or revising a figure. Keep the choice of layout open.
+- Offer the author a table of recommendations by section before drafting. Support targeted calculations or scans within scope when a physical view is missing.
+- Add optional figure and table ideas by observable and by field, including momentum distributions and spectra, with links to examples.
+- Link the [hBN example](references/field-matter.md#phonon-dispersion-and-stacked-spectra) to optional views for phonon dispersion, angle-resolved spectra and temperature-dependent linewidths.
+- Remove information compression as a design goal. Make evidence labels optional and separate scientific checks from decisions about visual detail.
+- Stop inferring a lack of physical content from discrete marks, an unchanged answer or a diagnostic label. Ignore unspecified layouts when checking for repetition.
+
+## 1.9.3 (2026-12-18, private revision)
+
+- Start from the phenomenon, operation or comparison. Ask where possible explanations for the same reported result diverge. A figure can clarify a result without changing its value.
+- Keep analysis inside the question being presented. Separate transformations for display from the definitions of quantitative estimates.
+- Shorten the entry point and figure guidance. Include 50 credited figure crops from 33 papers directly in eight field notes. No fixed layouts or new planning requirements.
+- Preserve disjoint isoenergy contours across Matplotlib versions, including on masked grids.
+
+## 1.9.2 (2026-12-18, private revision)
+
+- Make editorial guidance discretionary. Shorten the entry point, prose and figure guides. Keep scientific integrity, novelty, centrality and applicable publication requirements.
+- Use short planning records and review notes by default. Accept custom visual forms, roles and layout choices. The optional `--strict` switch checks the detailed record.
+- Report the local caption gap target without failing the default print command solely for spacing. Retain explicit measurement uncertainty and file errors.
+
+## 1.9.1 (2026-12-18, private revision)
+
+- Choose figures by the scientific distinction a reader can inspect. Performance tradeoffs, differences across systems, shared behavior and phase structure can each carry the paper.
+- Keep the observations in view when testing a visual argument. Distinguish final-time measurements from a bare list of final numbers.
+- Accept comparisons and transitions in the placement and panel tools. Preserve the separate checks for sampling, data support and routine diagnostics.
+
+## 1.9 (2026-12-18, private revision)
+
+- Start substantive planning, writing and figures from the physical relation a reader cannot yet follow. Close recoverable gaps through derivation, reanalysis or authorized computation. Revisit conclusions when results disagree.
+- Distinguish visual explanation from endpoint summaries, routine diagnostics and prose conclusions. Remove manuscript-specific examples from the decision process.
+- Add optional checks for proposed evidence, explanatory views and new visual forms. Keep existing plans compatible. Add physical plotting tools and classic typography as choices.
+- Preserve the novelty and centrality tests, journal profiles, APS format reference and historical study records.
+
+## 1.8 (2026-12-18, private revision)
+
+- Put the physical phenomenon, discriminating observation, limits and significance first in papers and reports. Preserve the original novelty, centrality and verification requirements.
+- Add an independent prose review for validation-heavy drafts, with a worked rewrite and a failure case.
+- Move routine reliability exhibits to supporting material. Distinguish attached uncertainty and physical counterexamples from standalone diagnostics. Distinguish statistical confidence intervals from numerical sensitivity.
+- Connect exhibit, panel and sequence checks to the same placement decisions. Replace the residual-led demonstration with a physical echo example.
+
+## 1.7 (2026-12-18, private revision)
+
+- Extend the existing 100-paper color study through 521 numbered main figures, diagram types, table placement, width decisions and color continuity. Record inaccessible placement separately.
+- Add a sequence search, an optional paper-level audit and a worked planning record. Compare complete papers, preserve negative evidence and evaluate diagrams before choosing a layout.
+- Permit a justified wide design when two alternatives fit. Flag unexplained repetitions without prescribing a mixture of widths or panel counts.
+- Separate continuous lines, sampled traces and point clouds in named themes. Keep explicit overrides and legacy reproductions.
+- Keep the novelty, centrality and splitting tests intact. The paper-specific demonstration is separate from this distribution.
+
+## 1.6 (2026-12-16, private revision)
+
+Added 100 visual observations with sampled colors, 18 task-driven design choices, study-wide role bindings, controlled map normalization, gray and simulated color-vision previews, and source and placed-figure geometry tests. Revised three example layouts and repeated the PRL and PRB reprint trials. Retained the original palettes for existing figures, the distinct paper and prose evidence sets, novelty verification and centrality tests.
+
+## 1.5 (2026-12-16, private revision)
+
+Added 18 task-specific paper studies, a manuscript-level evidence check, conditional paragraph examples and three reproducible 85 mm demonstrations. The seven journal presets start at one column. Existing historical galleries use explicit widths. Revised APS declarations, article-type routing and submission-stage checks. Kept originality, conceptual unity and supporting-record requirements.
+
 ## 1.4 (2026-12-12)
 
 Keep decisive statistics, uncertainty, failed trials and selection effects with the inference. Move repetitive records to a linked and verified destination. Test competing explanations before organizing a manuscript around one claim. Review figures at insertion size for oversized text, clipping, white space, adjoining panels, colorbars and crowded ticks. [Examples and checks](docs/RELEASE-1.4.md)

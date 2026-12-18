@@ -19,6 +19,7 @@ SECONDARY = '#4D606C'
 
 
 def page(title, height=126):
+    """Catalog page only. For a manuscript plot use aps_figure_style.size."""
     fig = plt.figure(figsize=(178 / 25.4, height / 25.4))
     fig.text(0.057, 0.963, title, va='top', fontsize=14, weight='semibold', color=INK)
     return fig

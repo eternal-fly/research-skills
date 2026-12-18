@@ -40,7 +40,17 @@ The [embedded-font record](evidence/embedded-fonts.json) preserves the inherited
 
 The evidence index has 700 DOI records from seven journals. The legacy source archive held 390 original observation snippets and 10 late-reserved PRL placeholders, with 128 truncated snippets; the later expansion added 300 main-body/main-caption review records. This English edition preserves metadata and translated original rule-level observations and locators, not the complete historical per-paper notes. Review, image-inspection, sampling, and non-blind-validation limitations are described in [provenance](docs/PROVENANCE.md).
 
-Titles, DOI identifiers, source-version facts, and public links identify the literature. Paper text, source figures, and their rights remain with their respective rightsholders. This edition does not bundle downloaded paper PDFs, full abstracts, JATS bodies, original paper artwork, or paper-page screenshots. Public access through APS, a repository, or arXiv does not automatically grant permission to redistribute those materials. Any future inclusion requires a version-specific rights and attribution review.
+Titles, DOI identifiers, source-version facts, and public links identify the literature. Paper text, source figures, and their rights remain with their respective rightsholders. The package excludes full papers, abstracts, JATS bodies and full-page screenshots.
+
+## Figure crops introduced in 1.9.3
+
+The 50 PDF crops in `assets/fields/` are separate works by the credited paper authors. Each corresponding `references/field-*.md` places attribution, paper title, source, publication or version, figure number, PDF page and license beside the image. Keep these details with the images. Changes consist of cropping away page content and external captions and rasterizing the figure. The panels remain together. The surrounding commentary belongs to this project. No endorsement is implied.
+
+45 figures use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the respective APS and Nature Communications articles, [PMLR publication agreement](https://proceedings.mlr.press/pmlr-license-agreement.html) and [ACL copyright terms](https://aclanthology.org/faq/copyright/). The five Brain-JEPA and D-JEPA images come from the cited arXiv versions under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). These figures and any adaptations here retain those terms. The project license does not replace the image licenses. The examples are for study. No example represents results of the manuscript being prepared.
+
+## Phonon spectroscopy example
+
+The [thumbnail strip](references/field-matter.md#phonon-dispersion-and-stacked-spectra) is a separate, unmodified screenshot supplied to the project. It shows Figs. 1–3 and A1–A3 and part of Fig. A4 from A. Radic, J. Kelsall and A. Rao, [Intrinsic linewidths of confined phonons in few-layer hBN](https://arxiv.org/abs/2606.15818v1) (2026). The authors provide the preprint under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The project license grants no additional rights to the figures.
 
 ## Dependencies and other references
 
@@ -49,3 +59,11 @@ Plotting scripts use NumPy, SciPy, Matplotlib, and their dependencies. Layout ex
 Official guides and other publicly referenced design material inform the documentation without transferring their licenses to the whole project. APS, the American Mathematical Society, upstream contributors, and font authors are not represented as sponsors, certifiers, or endorsers.
 
 These notices record identified components and source evidence. They are not a legal certification that every possible third-party right has been exhaustively reviewed. Update the component record when adding or replacing fonts, images, templates, code, or quoted literature.
+
+## 1.7 sequence study
+
+See [methods, paper records and software sources](references/sequence-studies.md) for original readings of the complete main-figure sequences and design practices in publicly visible repositories. The 1.7 study contained no source paper graphics, copied third-party skill files or private research manuscript.
+
+## 1.6 visual study
+
+See [sources and methods](references/color-evidence.md) for the 100 publications, sources of numerical color-vision transforms, design guidance and open source references. Matplotlib supplies named continuous maps at runtime. No publication figure files, external software distributions or third-party code from the design projects were bundled by the 1.6 study. The study uses paper metadata, sampled colors and original summaries.

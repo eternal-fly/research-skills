@@ -1,6 +1,8 @@
 # Abstracts: make the physical answer intelligible
 
-Integrated in APS Quantum Writing 1.1.0 from the user-supplied revision-3 supplement dated 2026-10-21. This reference belongs to WRITING and is called from PLANNING; it is not a fourth top-level branch. Use it for drafting, diagnosing, or revising an abstract. Load the selected journal profile below, not all seven profiles into every manuscript workflow.
+For the relationship between the abstract, introduction and final synthesis, use [paragraph progression](argument-and-paragraphs.md). The [current format matrix](aps-format.md) governs venue-specific constraints. Check the meaning again after meeting length.
+
+Integrated in APS Quantum Writing 1.1.0 from the user-supplied revision-3 supplement dated 2026-10-21. This reference belongs to WRITING. Consult the journal profile relevant to the requested abstract.
 
 ## Purpose and precedence
 
@@ -12,56 +14,49 @@ Scientific accuracy comes first; current journal/article-type requirements come 
 
 ## Required editorial standard: contribution, method, and reasoning together
 
-For this skill, a substantive abstract must communicate the paper's **core contribution, core method, and core reasoning** as one coherent, rigorous narrative written for human readers. This is an explicit editorial requirement of this skill, not a claim that APS prescribes one universal abstract template.
+A substantive abstract should make the **core contribution, core method and core reasoning** intelligible together. Preserve their scientific meaning. Their order, relative emphasis and distribution across sentences depend on the manuscript and any specific journal instructions.
 
-The core contribution answers what has been established beyond the relevant prior work. The core method identifies the decisive idea, construction, reduction, measurement strategy, or analytical approach that makes the result possible. The core reasoning explains how that idea supports the conclusion. Do not present these as three disconnected inventory items, and do not omit the method to make room for a supposedly more physical story.
+The contribution identifies what the paper establishes beyond earlier work. The method is the idea, construction, measurement or argument that makes the result possible. The reasoning explains why it supports the conclusion. A single observation or mathematical relation may convey more than one of these.
 
-Distinguish the central method from routine procedures. Preserve the indispensable idea at a level a neighboring researcher can understand; omit secondary implementation details, auxiliary lemmas, and routine parameter scans when they do not carry that idea. A method name alone is insufficient when the reader cannot infer what it does. Phrases such as “a compact encoding,” “a unified framework,” or “an efficient approach” need a concrete object and function if they stand in for the actual contribution.
+Distinguish the decisive method from routine procedures. Explain what it does if the method name alone would leave a neighboring researcher unsure. Implementation details, auxiliary lemmas and routine scans can often move to the paper.
 
-Explain the decisive idea by its scientific function: which obstacle it addresses, what it makes possible, and why the resulting evidence or reasoning supports the conclusion. The appropriate relationship depends on the research itself; it may be inferential, explanatory, comparative, or constructive. Do not prescribe one type of method or transfer a successful example's technical route into unrelated papers. This is a content-sensitive requirement, not a demand for extra sentences or a miniature proof.
+What connects the ideas may be a comparison, a mathematical implication or a physical explanation. Keep that relationship clear without inventing a cause. When a sentence carries too much, separate the details where doing so helps comprehension.
 
-Natural narration requires explicit scientific relationships and sensible information order, not simply more connectors. Avoid making one sentence carry a construction, a result, an interpretation, and a repeated significance claim at once. Let each sentence resolve a question raised by the preceding discussion, while retaining necessary qualifications. Do not invent a physical cause when the actual link is a mathematical implication or evidential comparison.
-
-Use problem, key idea, supporting reasoning or evidence, result, and meaning as connected questions for the writer, not a compulsory sequence of sentences. Do not import a reference example's subject, proof structure, vocabulary, or result type into the manuscript.
-
-Before polishing, check what is already known about the physical meaning and what this paper newly establishes. Then trace the specific contribution through the central method to the result and its interpretation. Journal-specific ordering remains applicable, including finding-before-detail guidance for PRA Letters; there is no compulsory contribution → method → reasoning sentence order.
+Distinguish what was already known from what the paper establishes. Follow applicable journal instructions, including the finding-before-detail guidance for PRA Letters.
 
 ## Inputs: extract the claim record
 
-Read the relevant manuscript/results before drafting. Extract the following internally; do not deliver a mandatory worksheet to the reader:
+Read the relevant results before drafting. These questions can help identify missing information. Use the ones that bear on the contribution. Existing material can supply the answers directly.
 
 - **Target:** journal, article type, readership, and whether the item is a technical Abstract, Popular Summary, or suitability statement.
 - **Question:** the specific uncertainty, obstacle, conflict, or capability at stake. A field being important is not a research question.
 - **Answer:** one organizing contribution or proposition, with its system/object, decisive conditions, and evidence level. A framework or platform paper may contain several dependent or complementary findings under that contribution.
-- **Core method:** the indispensable idea and what it transforms, reveals, distinguishes, or makes possible. Record it separately from a list of routine tools.
+- **Core method:** the indispensable idea and what it transforms, reveals, distinguishes, or makes possible. Distinguish it from routine tools.
 - **New increment:** what previous work already established and which assumption, regime, scale, guarantee, mechanism, or capability the present contribution changes.
 - **Reason:** the physical mechanism, mathematical structure, controlled comparison, or other warranted relation explaining the answer. If the mechanism is unresolved, retain an observational or constraint-based account.
 - **Evidence:** the indispensable theorem, measurement, quantitative comparison, or numerical diagnostic, including the comparison baseline and demonstrated versus projected status. Distinguish what was measured from what was inferred.
 - **Consequence:** what can now be understood, distinguished, measured, prepared, computed, controlled, or ruled out under those conditions.
 
-Trace each substantive claim to an actual result, equation, figure, or documented observation. If an input is missing, use the supported narrower claim or ask a specific question. Do not fill a missing scientific link with smooth prose. A proof, simulation, hardware measurement, extrapolation, and proposal are different evidential objects.
+Trace each substantive claim to an actual result, equation, figure, or documented observation. For substantive development, [resolve recoverable gaps](mechanism-evidence.md) before settling on the final abstract. For an abstract-only edit or an unresolved gap, use the supported narrower claim or identify the missing input. Do not fill a missing scientific link with smooth prose. A proof, simulation, hardware measurement, extrapolation, and proposal are different evidential objects.
 
 ## Compose a story, not labeled slots
 
-1. State the question and answer in plain working language. Identify the result a reader should retain. Prioritize supporting results by their role in that answer, not by their position in the manuscript.
-2. Choose the appropriate reasoning spine. Examples include obstacle → enabling structure → result → capability; competing explanations → discriminating evidence → interpretation; conjectured necessity → counterexample → revised boundary; phenomenon → controlling parameter → regimes → observable consequence. These are alternatives, not mandatory sentence sequences.
-3. Choose an opening that makes the advance intelligible. A concrete physical tension often works; a result-first opening is preferable when extra background only delays an already understandable question. Do not manufacture a literature gap or assert priority without checking.
-4. Present the main finding early enough that technical details have a purpose. State the core method and the reasoning that connects it to the finding. Preserve an essential method name when informative, but explain its role rather than treating the name as an explanation. Replace routine procedural detail with its scientific function where possible; do not replace the central method with a vague label or remove it for concision.
-5. Attach quantitative results to what they establish. A lifetime needs a state/object and conditions; an advantage needs a metric and a meaningful comparator; a scaling law needs its resource and regime. Do not force a number into a conceptual paper or force all numbers out of an experimental paper.
-6. Close on a consequence, synthesis, observable prediction, important boundary, or decisive result that follows from the argument. Significance may already be carried by earlier sentences. A separate promotional final sentence is optional, not a requirement.
-7. Rewrite as one continuous paragraph unless current journal/article-type instructions require otherwise. Vary sentence length for comprehension, keep referents identifiable, and carry a scientific object from one sentence into the next. Avoid a parade of “we propose / we derive / we simulate / we discuss.” “We” and chronological connectors are not prohibited; unsupported sequencing is the problem.
+Choose an entry point that makes the advance intelligible. A concrete tension can orient the reader. A result can open an abstract when its meaning is already clear. A formal construction may deserve the opening when it defines a new capability. Verify any literature gap or priority claim.
+Let the argument determine when to introduce the decisive idea and the evidence that makes it work. Preserve an essential method name where informative. A compressed description should still tell the reader what the method accomplishes and how it bears on the finding.
+Quantities need the comparisons and conditions that give them meaning. A lifetime refers to a state, a performance advantage depends on a comparator and a scaling law depends on its resource and regime. A conceptual finding may need no numerical value.
+A boundary, a prediction labeled as such, or the finding itself can close the argument. When the consequence is clear, extra claims about significance add little.
 
 ## Test continuity at the level of inference
 
-For each neighboring sentence pair, ask what the second sentence does: answers a question, gives a reason, supplies evidence, establishes a contrast, narrows a condition, or draws a consequence. Complementary evidence can support the same claim without either result causing the other. A story is coherent when these relations are visible, not when every pair contains “therefore.”
+If the argument feels disconnected, ask how the adjacent statements relate. They might describe a contrast, a qualification or complementary evidence. Independent results can support one conclusion without either causing the other.
 
-If two sentences have no identifiable relation, first check whether one is irrelevant; then clarify the shared question or reorder. Do not invent causation to join independent results. Conversely, if a missing bridge is a definition or physical interpretation, restore it rather than compressing the text further.
+An unclear transition may call for restoring a definition, rearranging the discussion or omitting an irrelevant detail.
 
 Check topic continuity: avoid silently changing from conditional fidelity to success probability, from a local correlation to a global entanglement measure, from bit-flip protection to coherent quantum storage, or from asymptotic query complexity to elapsed runtime. Such changes require a real argument, not a transition word.
 
 ## Journal and article-type profiles
 
-The profiles select emphasis, not seven mutually exclusive writing styles. Consult [the evidence notes](abstract-evidence.md) for source versions and examples. For each target, retain the manuscript's real contribution type rather than rewriting its science to imitate the journal's branding.
+The profiles illustrate differences in emphasis. Select only the relevant guidance, keeping the paper's real contribution intact. The [evidence notes](abstract-evidence.md) document versions and examples. Explicit journal instructions still govern the corresponding article type.
 
 ### PRL: one consequential physical answer, understandable beyond the specialty
 
@@ -69,7 +64,7 @@ The profiles select emphasis, not seven mutually exclusive writing styles. Consu
 
 Bring one decisive conclusion into view. Background should create the actual question or tension, not provide a field survey. Preserve the central method, apparatus principle, or formal construction and explain how it makes that conclusion credible or intelligible; compress routine details instead. Additional findings should refine, explain, test, or delimit the same answer. Necessary technical assumptions remain even in a short abstract.
 
-A useful route is physical puzzle → decisive answer → key evidence or enabling idea → revised understanding. A contribution-first route can be equally effective. A resource bound or experimental capability may be the physical advance; neither a new phase nor a microscopic mechanism is compulsory.
+A resource bound or experimental capability can supply the central physical advance. The result itself may be the best opening when readers can understand why it matters.
 
 Prefer a concrete conceptual distinction over “novel,” “important,” or “promising.” If a numerical value matters, explain the boundary it crosses or the alternative it excludes. Do not force all motivation into the first sentence or all significance into the last. The inherited decoherence example ends with an additional non-Markovian diagnostic after the central significance has already been established.
 
@@ -81,7 +76,7 @@ Prefer a concrete conceptual distinction over “novel,” “important,” or �
 
 Retain the model and conditions that determine the answer. Link a formal result to quantities such as correlation, coherence, transport, uncertainty, thermodynamic work, or measurement accessibility when that is what the paper studies. Technical precision is useful when it carries meaning, not when it merely names tools.
 
-A useful route is specific system/question → construction or finding → physical interpretation → consequence within the stated regime. Direct method-first writing is appropriate for a formalism whose defining principle fixes physically meaningful quantities. Do not add a generic “quantum technologies are important” sentence to an already self-contained technical opening.
+A formalism whose defining principle fixes physically meaningful quantities may warrant a method-first opening. Background earns space when the finding otherwise lacks context.
 
 For example, the inherited Kerr-dimer abstract connects its driving choice to attainable parameters, its correlation function to temporal resolvability, and compensation to fabrication tolerance. Each technical detail carries a consequence.
 
@@ -99,7 +94,7 @@ When shortening a submission-ready PRA Letter abstract, retain a sentence devote
 
 Name the system, degrees of freedom, regime, or symmetry needed to interpret the result. Organize observables around the same physical question: a phase distinction, excitation, response, correlation, dynamical regime, or constraint. A phase diagram is more informative when the text identifies what competes or changes across its boundaries; a fitted exponent is meaningful only with its evidential status.
 
-A useful route is unresolved material/model behavior → decisive observable result → supported mechanism or organizing principle → prediction or implication. Numerical or methodological work can instead connect computational access to a physical quantity or regime. An unresolved mechanism calls for a carefully stated phenomenon and discriminating evidence, not an invented explanation.
+A calculation may provide access to a new physical quantity or regime. Where a mechanism remains open, describe the phenomenon and what its evidence distinguishes.
 
 State finite-size, temperature, approximation, or ideal-model conditions when they change the physical inference. A model calculation does not by itself establish an actual material phase, and finite-size trends do not automatically prove a thermodynamic transition.
 
@@ -111,7 +106,7 @@ State finite-size, temperature, approximation, or ideal-model conditions when th
 
 Give a shared entry point before dense subfield terminology. The central contribution may be an operational capability, a resource limit, a connection between theoretical frameworks, or a physical insight. Organize its conditions, construction, benchmarks, and implications around that single contribution. A hardware record and a theoretical bridge are both possible; do not force the former onto the latter.
 
-A useful route is task or diagnostic problem → enabling idea → result and evidence → new capability or conceptual relation. For theory, translate the formal object into what it reveals. For devices, connect the metric to the operation it supports. Preserve preparation requirements, assumptions, and the difference between component performance and a complete quantum function.
+For theory, translate the formal object into what it reveals. For devices, connect the metric to the operation it supports. Preserve preparation requirements, assumptions and the distinction between component performance and a complete quantum function.
 
 The inherited boundary-scrambling example links higher-order correlation diagnostics, free cumulants, analytic predictions, and random-matrix behavior. Its physical significance is a theoretical connection, not a hardware speedup.
 
@@ -123,7 +118,7 @@ Write the **Popular Summary separately**. Its accessible-language and length gui
 
 **Reader's question:** Which physical limitation of a device, measurement, control task, or technological process is addressed, how is it addressed, and what capability results?
 
-Prefer a connected chain: application-relevant physical obstacle → mechanism, identifiable feature, or design principle → strategy → supported performance or capability. Engineering details belong when they explain why the approach works or can be used. Quantitative performance should have the object, operating conditions, and relevant baseline needed for interpretation.
+A feature or design principle may explain how the work overcomes an application-relevant obstacle. Engineering details are useful when they explain the advance or its use. Preserve the operating conditions and baseline that give the performance metric meaning.
 
 Evidence can be theoretical, numerical, or experimental; do not demand an experiment for every paper. A new characterization capability or diagnosis of a noise source can matter without a record performance number. Conversely, improved benchmark accuracy alone does not establish a physical application.
 
@@ -137,7 +132,7 @@ A useful ending is a demonstrated capability, design implication, or precisely c
 
 Give broad physics readers the entry point while retaining the conceptual or quantitative substance specialists need. Several results can belong in the abstract if they collectively resolve a single question: definitions and consequences, obstructions and constructions, mechanism and controls, or platform performance and its limiting physics. Do not force a long paper into a one-result slogan, but do not mistake length for synthesis.
 
-A useful route is fundamental question or limitation → central framework/advance → logically related findings and evidence → changed understanding or capability. A framework is not mandatory; a decisive experiment or tool can be the central advance. Avoid making “paradigm shift” a required closing claim.
+A decisive experiment or tool can carry the whole argument. Let the advance determine how much wider context the reader needs.
 
 For platform papers, connect scale, stability, uniformity, and control to the underlying usable physical interactions. The inherited cavity-array example connects multiple engineering issues through one scalability question; demonstrated hundreds of modes remain distinct from a proposed route to many thousands.
 
@@ -149,7 +144,7 @@ For platform papers, connect scale, stability, uniformity, and control to the un
 
 This scope includes fundamental and applied physics and technical/methodological advances. Do not require a new microscopic mechanism, broad-field breakthrough, or experimental demonstration. The contribution still needs a clear scientific object and consequence.
 
-A useful route for mechanism papers is phenomenon → competing influences or control parameters → distinguishable regimes → interpretation. For methods papers, use physical task → structural reason the method works → validated capability and applicability. If the result is itself the clearest entry point, start there.
+When a mechanism is central, conditions that distinguish regimes may explain the observation. For a method, the physical task, the reason it works or its demonstrated capability can each provide an entry point.
 
 An ending on a new observable, a useful boundary, or a concrete prediction can be more informative than an applications claim. Necessary enumeration is legitimate when two parameters or two cases organize the physics. Explain their roles rather than deleting them merely to make the paragraph look less structured.
 
@@ -167,11 +162,13 @@ An ending on a new observable, a useful boundary, or a concrete prediction can b
 
 ## Check the delivered abstract against the paper
 
-On a full draft, a revision or a shortening request, compare the existing abstract with the actual results, the conclusion and any figure or table carrying a central claim. An existing abstract may already omit one of the findings. Identify the shortest supported answer to each part of the central question. A second outcome belongs here when dropping it would change the answer, for example the operating regime in which an apparent gain reverses.
+A short test for drafts dominated by validation is to ask how much of the scientific contribution remains after setting aside routine assurance. A genuine error bound, measured threshold or solver breakdown may itself be the discovery. Preserve consequential uncertainty. See the [prose revision pass](argument-and-paragraphs.md#revise-a-validation-led-draft).
 
-Read the **exact final paragraph** once as its intended reader. Can you tell what physical system or task is at stake, which idea, operation or comparison made the answer accessible, what happened, and what that establishes? Check in both directions. Locate the words conveying each indispensable finding. Then locate the source for every substantive claim in the paragraph. Attach the evidence type, comparator, units or condition where it changes the reading. A predicted crossover and a measured gain at one setting require distinct verbs. A theorem may close on a guarantee and its assumptions. A measurement may close on the discriminating observation. These facts can share sentences and take the order suited to the contribution.
+Compare the final abstract with the actual results and the evidence for them. If omitting a finding changes the answer, restore it, even when the previous abstract omitted it. A regime in which an apparent gain reverses may be essential.
 
-If a supported answer disappeared, restore it from the paper and cut routine setup or repeated motivation. After the final length edit, read the **delivered** version again, including its last sentence. For a manuscript PDF, compare the beginning and ending with the approved source. For an abstract-only request, deliver the whole paragraph. If the material supplies only a method and the central outcome is genuinely absent, identify the missing result to the author outside the manuscript. A narrower supported answer can stand on its own when it resolves a real part of the question.
+Can a reader identify what was found, the decisive idea or comparison, and why the evidence supports the answer? Trace each substantive claim in the delivered abstract to its source. Keep evidence type, assumptions, units and comparators where they affect meaning. A predicted crossover and a measured gain at one setting require distinct verbs.
+
+Recheck essential results and their scope after shortening or typesetting. For an abstract-only revision, deliver the complete paragraph unless the user requests a narrower edit. If the central outcome is absent from the source, identify that gap outside the manuscript. A narrower supported answer may settle a real part of the question.
 
 ## Format and source conflicts
 

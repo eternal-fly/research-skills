@@ -1,5 +1,7 @@
 # Physical Review Research: develop a verifiable physical advance around a clear question
 
+For current requirements read the [2026-12-16 journal check](paper-studies/official-b.md) and [submission matrix](aps-format.md). Dated examples below illustrate writing choices.
+
 ## Abstract focus
 
 State the physical question, the comparison that answers it and the range over which the answer holds. If two descriptions agree in one regime and diverge in another, preserve both sides when the crossover is the finding. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).
@@ -25,7 +27,7 @@ For a model-based comparison, the measured quantity can come first and the infer
 
 Keep controls on matching coordinates, normalizations, and panel correspondences where possible. When data processing affects the interpretation, make the raw quantity, intermediate estimate, and final quantity traceable. A workflow can show transformations through successive snapshots of the same circuit, graph, state, or data object, retaining real branches, constraints, and return paths. An extra layer of generic process boxes is unnecessary.
 
-Continue to apply the general [FIGURES branch](branch-figures.md): make scientific structure recognizable and information compact. Cropping uninformative whitespace on the y-axis side, centering bottom labels on their reference spans, and using approximately square ordinary data panels are configurable working preferences. The comparison task determines the actual layout.
+Follow the [FIGURES branch](branch-figures.md). Let the physical relationship guide the proportions and visual detail. Check legibility on the final page.
 
 ## Basis
 

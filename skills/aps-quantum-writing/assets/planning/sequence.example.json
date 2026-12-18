@@ -1,0 +1,27 @@
+{
+  "question": "Under what conditions can a spin echo recover coherence lost to a spread of static detunings?",
+  "study": {
+    "phenomenon": "Loss and refocusing of transverse magnetization in an ensemble of noninteracting spins.",
+    "observation": "In the ideal static-offset model, an instantaneous pi pulse at tau reverses the phase dispersion at twice tau.",
+    "interpretation": "The two free intervals accumulate opposite offset phases in the toggling frame. An irreversible transverse decay envelope can still attenuate the echo.",
+    "significance": "A short free-induction decay alone does not determine the irreversible coherence time.",
+    "passages": [
+      {"where":"Opening", "place":"main_text", "evidence_use":"primary", "point":"A spread of spin frequencies can erase the ensemble signal even when each spin retains phase coherence."},
+      {"where":"Results", "place":"main_text", "evidence_use":"primary", "point":"Track rephasing at twice the pulse delay and the dependence of echo height on that delay."},
+      {"where":"Scope", "place":"main_text", "evidence_use":"qualification", "point":"The refocusing argument assumes static offsets and ideal pulses.", "decision_at_risk":"Inferring irreversible loss from incomplete recovery under pulse errors."},
+      {"where":"Supplementary numerical details", "place":"supplement", "evidence_use":"routine", "point":"Compare the echo amplitude at two detuning quadrature resolutions against the analytic expression."}
+    ]
+  },
+  "diagram":"workflow",
+  "diagram_reason":"A timing sequence locates the inversion pulse and rephasing time. A hardware drawing would not clarify this idealized calculation.",
+  "palette":"Ink for free evolution, blue for echo, gray reference for the expected rephasing time. Retain direct labels in grayscale.",
+  "retained_limit":"Refocusing of static offsets alone does not establish recovery from time-dependent fluctuations or pulse errors.",
+  "destinations":[
+    {"evidence":"Ideal rotation and static offset assumption","where":"Model paragraph","why":"They determine whether the two phases cancel.","place":"main_text","evidence_use":"primary"},
+    {"evidence":"Quadrature sensitivity in the proposed calculation","where":"Proposed supplement, Table S1","why":"A short deterministic comparison against analytic recovery suffices.","place":"supplement","evidence_use":"routine","support_display":"table","interval_kind":"sensitivity","method":"Change in the echo amplitude upon doubling quadrature order. No sampling interpretation."}
+  ],
+  "figures":[
+    {"id":"1","question":"When does the phase spread reverse?","show":"A pi pulse at tau above two normalized transverse magnetization traces over physical time. Mark twice tau.","source":"Illustrative plan. Use exact static phase evolution and the stated offset distribution.","comparison":"Same initial transverse state, detuning ensemble and time scale with and without inversion.","layout":"timing above traces","width":"single","why_width":"The time axes can align vertically within one column.","diagram":"workflow","encoding":"Line style and direct labels.","colors":{"free":"#192F45","echo":"#1866AC"},"marks":["line"],"evidence_use":"primary"},
+    {"id":"2","question":"How much signal returns as the delay increases?","show":"Normalized signal versus time for matched pulse delays alongside the amplitude at twice each delay. Compare static offsets alone with a specified exponential transverse decay.","source":"Illustrative plan only. The ensemble and decay model must be specified before rendering.","comparison":"Same time units and normalization. Mark the sampled echo times on their parent traces.","layout":"trace family beside an echo envelope","width":"double","why_width":"Track corresponding peak heights without compressing the time evolution.","encoding":"Direct labels for model conditions and matched pulse delays. Mark actual readout times on traces.","colors":{"free":"#192F45","echo":"#1866AC"},"evidence_use":"primary"}
+  ]
+}

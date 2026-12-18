@@ -1,10 +1,12 @@
 # Usage guide
 
+The prompts below illustrate possible requests. Adapt the prompts and visual settings freely. Before recommending, drawing or revising a figure, [inspect a relevant sample image](../references/branch-figures.md#inspect-a-sample-figure). Use the [planning tools](../references/physics-tools.md#optional-review-of-evidence) when helpful.
+
 ## Supply the scientific material
 
-For a full manuscript, provide the intended audience, target journal and article type, core model or experiment, definitions, derivations, numerical/experimental data, trustworthy references, and any existing draft. State the working language and relevant constraints. The agent should use what is available and ask only about gaps that block a scientific conclusion or an authorized action.
+For a full manuscript, provide the intended audience, target journal and article type, core model or experiment, definitions, derivations, numerical/experimental data, trustworthy references, and any existing draft. State the working language and relevant constraints. Begin by [identifying the physical link a reader needs](../references/mechanism-evidence.md). In substantive development, recover, derive or compute missing information within the authorized scope and let the results determine the claim. Preserve the limits of fixed-data editing. Beyond the author's figure choices, ask only about critical gaps that cannot be resolved independently.
 
-The workflow is continuous: background and research context → journal/type → central question and claim → conceptual-unity check → outline and working title → evidence/figure plan → draft → title/abstract revision → compile and inspect → substantive assessment. It resumes from the current state; it does not restart all stages for a paragraph edit.
+Before drafting a paper, [let the author select figures and tables by section](../references/branch-planning.md#choose-figures-and-tables-by-section). Explain any proposed supplementary calculations or scans. Continue from the choices already made or delegated. A local edit can proceed directly.
 
 ## Full-manuscript prompt
 
@@ -12,7 +14,8 @@ The workflow is continuous: background and research context → journal/type →
 Use aps-quantum-writing for this manuscript, targeting Physical Review X.
 Use the supplied derivations and data as the factual source of truth.
 First state the single scientific question and the evidence needed to answer it.
-Plan an outline and figure set around that question, then continue drafting.
+Show me all recommended figures and tables with their proposed locations.
+Ask which ones I want in each section and wait for my choices before drafting.
 Keep mathematically distinct results only when their role in the answer is clear.
 Finish with a conceptual-unity assessment and a concrete revision priority.
 ```
@@ -44,28 +47,23 @@ This is not an authorship-detector evasion tool. Natural prose comes from precis
 ## Data-figure prompt
 
 ```text
-Design figures from these data to test the paper's central claim.
-For each panel, state the scientific question, observable, comparison, units,
-uncertainty treatment, and source. Select the plot type accordingly.
-Render at final publication size; inspect tick labels, y-axis-label extent,
-bottom-label centering, aspect ratio, legends, and shared panel alignment.
-Provide editable source, final exports, and a stand-alone caption.
+Use the paper's data to help readers see the phenomenon and understand the
+central result. Choose the views and layout freely. Keep the source, units,
+conditions and relevant uncertainty clear. Inspect the final placement
+with the caption. Provide editable source and final exports.
 ```
 
-Use curves for dependence, scatter plots for relationships, distributions for variability, heat maps for two-dimensional structure, and tables for compact exact comparisons when appropriate. Match chart type to what the reader needs to judge. Do not generate synthetic points to fill missing research data.
+Several views can explain the same result. If the records support only a summary, keep its limits clear. Do not invent observations to fill a gap.
 
 ## Scientific-schematic prompt
 
 ```text
-Build a compact, information-dense scientific schematic for this method.
-Show the actual relevant components and their internal structure, not three generic boxes.
-Label what each arrow carries. Distinguish training, inference, feedback,
-calibration, and frozen parameters wherever they occur in the method.
-Use recognizable model/device structures, a restrained functional color system,
-and readable labels at final size. Verify the science as well as the composition.
+Draw the process that helps readers understand the paper's central question.
+Show how the physical objects or information change through the relevant
+operations. Check connections against the model and labels at the final size.
 ```
 
-A neural-network diagram is useful only when the architecture matters; a hardware inset is useful only when the physical implementation matters. Detail earns space by explaining a mechanism, interface, or condition. Dense does not mean crowded.
+See the [figure guide](../references/branch-figures.md) for examples.
 
 ## Heading and layout prompt
 

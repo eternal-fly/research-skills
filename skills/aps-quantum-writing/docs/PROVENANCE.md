@@ -1,5 +1,11 @@
 # Provenance and evidence boundaries
 
+## Field examples
+
+The eight short field notes embed 50 complete numbered figure crops selected from 33 papers. Each image is rendered directly from the cited PDF page. The comments draw attention to observable relationships in individual figures. Some groups show related figures from one paper. This collection is selective, overlaps earlier studies and carries no frequency or venue claims. Its counts are separate from historical bibliographic counts. Image permissions differ from the project license, as detailed in the [third-party notices](../THIRD_PARTY_NOTICES.md).
+
+The [phonon spectroscopy example](../references/field-matter.md#phonon-dispersion-and-stacked-spectra) added in 1.9.4 is a separate supplied screenshot. Its seven thumbnails correspond to Figs. 1–3 and A1–A4 in [arXiv:2606.15818v1](https://arxiv.org/abs/2606.15818v1), with the last one partially visible. It is excluded from the 50 PDF crops and from the paper counts.
+
 ## Introduction and conclusion passage review
 
 On November 19, 2026, a purposive subset of 21 papers from the original index was reopened, three per journal. The passage review records 13 APS versions of record and eight fixed author manuscripts. It identifies 20 concluding passages and one Letter that ends in Methods. The section locators and reading versions support conditional advice in the Writing branch and the seven journal profiles. The original corpus counts and earlier review scopes retain their historical meaning. [Passages and observations](../evidence/paragraph-order-review.md)
@@ -102,6 +108,6 @@ Luofei Wang is the author identified for this release. The author-approved origi
 
 Five redundant generated EPS exports are excluded from this lightweight edition. The retained PDFs, PNGs, editable sources, and generation scripts preserve the examples and the ability to regenerate those exports. The unchanged source archive is separate from this public distribution.
 
-Included evidence is limited to bibliographic metadata, public source links, original rule-level observations and locators, scope summaries, source fingerprints, and component/font records. Excluded materials include downloaded paper PDFs, full abstracts, JATS bodies, original paper figures, screenshots of source papers, private paths, identifying email addresses, credentials, conversation records, and historical execution logs. The unmodified license files necessarily retain their legal notices. [Source fingerprints](../evidence/source-fingerprints.json) identify archival inputs without distributing those inputs or promising that excluded working records are publicly accessible.
+The original evidence collection was limited to bibliographic metadata, public source links, original rule-level observations and locators, scope summaries, source fingerprints, and component/font records. Materials excluded from that collection included downloaded paper PDFs, full abstracts, JATS bodies, original paper figures, screenshots of source papers, private paths, identifying email addresses, credentials, conversation records, and historical execution logs. The unmodified license files necessarily retain their legal notices. [Source fingerprints](../evidence/source-fingerprints.json) identify archival inputs without distributing those inputs or promising that excluded working records are publicly accessible.
 
 No part of this evidence constitutes independent proof verification, experimental or numerical reproduction, human expert certification, legal certification of every possible right, or endorsement by APS or another cited organization.

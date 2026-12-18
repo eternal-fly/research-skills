@@ -1,0 +1,383 @@
+{
+  "tasks": {
+    "pair": [
+      "cobalt",
+      "lagoon",
+      "graphite"
+    ],
+    "paired-distribution": [
+      "lagoon",
+      "cobalt",
+      "graphite"
+    ],
+    "prediction": [
+      "plum",
+      "cobalt",
+      "graphite"
+    ],
+    "focus": [
+      "ember",
+      "plum"
+    ],
+    "algorithms": [
+      "fjord",
+      "iris",
+      "plum"
+    ],
+    "sizes": [
+      "depth",
+      "graphite"
+    ],
+    "print": [
+      "graphite"
+    ],
+    "phases": [
+      "terrane",
+      "circuit"
+    ],
+    "blocks": [
+      "circuit",
+      "terrane"
+    ],
+    "weight": [
+      "magma",
+      "viridis",
+      "cividis",
+      "Blues"
+    ],
+    "probability": [
+      "Blues",
+      "cividis",
+      "viridis",
+      "magma"
+    ],
+    "population": [
+      "cividis",
+      "viridis",
+      "Blues",
+      "magma"
+    ],
+    "signed": [
+      "RdBu_r",
+      "PuOr_r",
+      "BrBG"
+    ],
+    "residual": [
+      "PuOr_r",
+      "BrBG",
+      "RdBu_r"
+    ],
+    "angle": [
+      "twilight"
+    ]
+  },
+  "choices": {
+    "cobalt": {
+      "primary_task": "pair",
+      "category": "line",
+      "roles_or_samples": [
+        "#215695",
+        "#BD4928"
+      ],
+      "decision": "Two peer observables or decoders. Keep the two roles stable across cuts. Use direct labels, dashes or aligned facets at crossings.",
+      "cases": [
+        "A12",
+        "Q10",
+        "NC16"
+      ]
+    },
+    "lagoon": {
+      "primary_task": "paired-distribution",
+      "category": "line",
+      "roles_or_samples": [
+        "#00877C",
+        "#8A2859"
+      ],
+      "decision": "Two matched groups. Use the strong colors for contours over pale fills. Show paired differences when they carry the claim.",
+      "cases": [
+        "NP07",
+        "M13",
+        "NC17"
+      ]
+    },
+    "plum": {
+      "primary_task": "prediction",
+      "category": "line",
+      "roles_or_samples": [
+        "#684592",
+        "#A26400",
+        "#334351"
+      ],
+      "decision": "Theory, computation and reference. Use line versus marker where hue already denotes a physical species.",
+      "cases": [
+        "NP03",
+        "Q10",
+        "M14"
+      ]
+    },
+    "ember": {
+      "primary_task": "focus",
+      "category": "line",
+      "roles_or_samples": [
+        "#BA3D28",
+        "#52606F",
+        "#777D83"
+      ],
+      "decision": "One prespecified mechanism against visible controls. Keep the strongest competitor and failures legible.",
+      "cases": [
+        "A16",
+        "M05",
+        "N12"
+      ]
+    },
+    "fjord": {
+      "primary_task": "algorithms",
+      "category": "line",
+      "roles_or_samples": [
+        "#203E73",
+        "#007966",
+        "#B34827",
+        "#98579E"
+      ],
+      "decision": "Three to four peers at matched cost. Use direct labels and dashes, or facet by dataset.",
+      "cases": [
+        "A15",
+        "A19",
+        "M07"
+      ]
+    },
+    "iris": {
+      "primary_task": "algorithms",
+      "category": "line",
+      "roles_or_samples": [
+        "#5B468F",
+        "#C23B59",
+        "#007B85",
+        "#926511",
+        "#223341"
+      ],
+      "decision": "Five persistent identities across tasks. Reserve missing roles. Facet before reusing colors or covering the crossover.",
+      "cases": [
+        "NC03",
+        "M11",
+        "M13"
+      ]
+    },
+    "depth": {
+      "primary_task": "sizes",
+      "category": "line",
+      "roles_or_samples": [
+        "#568899",
+        "#2E6C84",
+        "#184B69",
+        "#102946"
+      ],
+      "decision": "Ordered discrete sizes or budgets. Label actual values. Do not imply equally spaced steps unless warranted.",
+      "cases": [
+        "N02",
+        "N03",
+        "M09"
+      ]
+    },
+    "graphite": {
+      "primary_task": "print",
+      "category": "line",
+      "roles_or_samples": [
+        "#171B20",
+        "#52565B",
+        "#858585"
+      ],
+      "decision": "Monochrome fallback. Test complete dash patterns, overlaps and symbols on the final proof.",
+      "cases": [
+        "N01",
+        "Q01",
+        "A17"
+      ]
+    },
+    "terrane": {
+      "primary_task": "phases",
+      "category": "fill",
+      "roles_or_samples": [
+        "#C3DBED",
+        "#F6D6AC",
+        "#B4DBCC",
+        "#DBC8E6"
+      ],
+      "decision": "Nominal phases. Keep borders and names dark. Mask unassigned cells and preserve the resolution of the classification.",
+      "cases": [
+        "N06",
+        "NC04",
+        "NC10"
+      ]
+    },
+    "circuit": {
+      "primary_task": "blocks",
+      "category": "fill",
+      "roles_or_samples": [
+        "#D9E3F4",
+        "#F7D9DE",
+        "#F8E8AD",
+        "#CCEBE8"
+      ],
+      "decision": "Functional circuit or architecture groups. Put labels and wires in ink, reserve fill for role rather than magnitude.",
+      "cases": [
+        "NP10",
+        "N04",
+        "M15"
+      ]
+    },
+    "viridis": {
+      "primary_task": "weight",
+      "category": "sequential",
+      "roles_or_samples": [
+        "#440154",
+        "#443983",
+        "#31688E",
+        "#21918C",
+        "#37B878",
+        "#93D741",
+        "#FDE725"
+      ],
+      "decision": "Ordered response surfaces and lengths. Fix limits before comparing panels. Test overlays on the brightest end.",
+      "cases": [
+        "A11",
+        "A13",
+        "A14"
+      ]
+    },
+    "magma": {
+      "primary_task": "weight",
+      "category": "sequential",
+      "roles_or_samples": [
+        "#000004",
+        "#2C115F",
+        "#721F81",
+        "#B73779",
+        "#F2625D",
+        "#FEB27A",
+        "#FCFDBF"
+      ],
+      "decision": "Nonnegative spectra on dark backgrounds. Show a calibrated cut. Separately scaled frames cannot establish amplitude ratios.",
+      "cases": [
+        "N10",
+        "A05",
+        "Q15"
+      ]
+    },
+    "cividis": {
+      "primary_task": "population",
+      "category": "sequential",
+      "roles_or_samples": [
+        "#00224E",
+        "#2A3F6D",
+        "#575D6D",
+        "#7D7C78",
+        "#A69C74",
+        "#D3C05F",
+        "#FEE838"
+      ],
+      "decision": "Lightness-first intensity comparisons. Test faint structure in print. Switch families when sign matters.",
+      "cases": [
+        "NP06",
+        "N11",
+        "N13"
+      ]
+    },
+    "Blues": {
+      "primary_task": "probability",
+      "category": "sequential",
+      "roles_or_samples": [
+        "#F7FBFF",
+        "#D6E6F4",
+        "#ACD0E6",
+        "#6BAED6",
+        "#3787C0",
+        "#105BA4",
+        "#08306B"
+      ],
+      "decision": "White-page density or probability. Mark missing values separately from zero and saturation.",
+      "cases": [
+        "A08",
+        "N13",
+        "NC06"
+      ]
+    },
+    "RdBu_r": {
+      "primary_task": "signed",
+      "category": "diverging",
+      "roles_or_samples": [
+        "#053061",
+        "#3783BB",
+        "#A6CFE4",
+        "#F7F7F7",
+        "#F7B698",
+        "#C94641",
+        "#67001F"
+      ],
+      "decision": "Signed correlations. Label sign, zero and extrema. Do not assume another paper uses the same orientation.",
+      "cases": [
+        "N07",
+        "NC05",
+        "A10"
+      ]
+    },
+    "PuOr_r": {
+      "primary_task": "residual",
+      "category": "diverging",
+      "roles_or_samples": [
+        "#2D004B",
+        "#70589F",
+        "#BEBADA",
+        "#F7F7F7",
+        "#FDC57E",
+        "#D0730F",
+        "#7F3B08"
+      ],
+      "decision": "Model minus reference. Write the subtraction order and physical midpoint. Prefer symmetric limits for equal increments.",
+      "cases": [
+        "N14",
+        "M06",
+        "NP04"
+      ]
+    },
+    "BrBG": {
+      "primary_task": "residual",
+      "category": "diverging",
+      "roles_or_samples": [
+        "#543005",
+        "#AD7020",
+        "#E6CE93",
+        "#F5F5F5",
+        "#97D6CD",
+        "#22857D",
+        "#003C30"
+      ],
+      "decision": "Direction of gain or loss. For positive ratios consider log ratio centered at zero. Label what counts as better.",
+      "cases": [
+        "M04",
+        "N14",
+        "Q04"
+      ]
+    },
+    "twilight": {
+      "primary_task": "angle",
+      "category": "cyclic",
+      "roles_or_samples": [
+        "#E2D9E2",
+        "#7DA3C3",
+        "#5E45A6",
+        "#2F1436",
+        "#8E2C50",
+        "#C68B6E",
+        "#E2D9E2"
+      ],
+      "decision": "Wrapped angles. Match endpoints, mask the undefined core and add direction cues. Use the period of the observable.",
+      "cases": [
+        "NC07",
+        "NC13",
+        "N15",
+        "A20"
+      ]
+    }
+  }
+}

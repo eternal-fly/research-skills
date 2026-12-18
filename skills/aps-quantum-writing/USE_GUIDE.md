@@ -1,5 +1,17 @@
 # User guide
 
+Use the material selectively. Start from the current work and skip irrelevant steps. Editorial suggestions can be set aside without an explanation. The optional [review commands](references/physics-tools.md#optional-review-of-evidence) accept short records. Use `--strict` only for a detailed record check.
+
+Before drafting a paper, [list all recommended figures and tables by section](references/branch-planning.md#choose-figures-and-tables-by-section) and ask the author to choose. Honor prior choices and delegation. This conversation is separate from the optional technical records.
+
+For [figures](references/branch-figures.md), look for the [physical observation or operation](references/mechanism-evidence.md) that helps the reader understand the paper's central question. Follow it through a flowchart, data plot or several complementary views as appropriate. Before recommending or drawing a figure, [open a related sample and inspect the image](references/branch-figures.md#inspect-a-sample-figure). Optional tables offer ideas [by physical quantity](references/observable-views.md) or [by field](references/figures-by-field.md), with links to examples.
+
+For a physical study, consult [the narrative and supporting record](references/physical-study.md). For structured review see the [placement fields](references/evidence-display.md#structured-placement).
+
+For a complete sequence start with [selection, diagrams and page design](references/whole-figures.md). From the package root run `python scripts/figure_sequence.py A03 NC08` for two short papers with opposite width choices or `python scripts/figure_sequence.py M10 M09` for two algorithmic papers with different diagram decisions. See [methods and limits](references/sequence-studies.md). The new comparison option in the per-figure validator is `single_column_check="comparison_prefers_double"`. Give the observed advantage in `reason` when both designs fit.
+
+The [color and layout options](references/color-and-layout.md), [100-paper color study](references/color-evidence.md) and [data guide](references/evidence-display.md) can help with specific decisions. The [study index](references/study-index.md) distinguishes publication PDFs from author layouts. Check the [APS article type and declarations](references/aps-format.md) before submission.
+
 For [version 1.4](docs/RELEASE-1.4.md), see [results and reproducibility](references/branch-writing.md#results-and-reproducibility) when presenting numerical evidence and [inserted layout checks](references/figure-style.md#measure-the-inserted-layout) when plotting. The checksum manifest covers the installed files. Earlier validation reports describe their respective versions.
 
 Start with [installation](docs/INSTALL.md), then read [detailed usage](docs/USAGE.md).

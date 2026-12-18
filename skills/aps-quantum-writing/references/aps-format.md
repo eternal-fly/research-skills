@@ -2,18 +2,18 @@
 
 In a complete research manuscript, give the opening and closing sections visible Introduction and Conclusions headings. Use descriptive headings for the substantive divisions in between. Select the [journal heading table](microtypography.md#headings-for-a-complete-manuscript) by journal and article type, and use native section semantics where the submission template provides them.
 
-Use this reference for formatting and submission tasks. Requirements for the three additional journals and the applicability of the length formulas were rechecked on 2026-10-09; the original PRL rules were rechecked on 2026-10-07, and the original PRA/PRB rules on 2026-10-06. Recheck the relevant journal page before formal submission. Once the journal and article type are known, work directly on the applicable items.
+Use the public policy checks of 2026-12-16 for [PRL, PRA, PRB and Applied](paper-studies/official-a.md) and [PRX, PRX Quantum, Research and shared production guidance](paper-studies/official-b.md). The headings above are an author choice. Distinguish explicit instructions from recommendations, examples and private defaults. Recheck journal and article type before an actual submission. These checks do not cover authenticated portal behavior.
 
 ## Article-type matrix
 
 | Target | Length | Materials to distinguish |
 |---|---|---|
-| PRL Letter | Core article: 3,750 APS-equivalent words; up to 2 additional pages of End Matter | End Matter follows the references; submit a separate suitability statement of approximately 100 words |
+| PRL Letter | Core article: 3,750 APS-equivalent words; up to 2 additional pages of End Matter | End Matter follows the references; submit a separate suitability statement of 100 words |
 | PRA Regular Article | No general word limit | Standard technical abstract; sections follow the needs of the argument |
-| PRA Letter | 4,500 APS-equivalent words | Organize the abstract as problem → findings → work accomplished → background/outlook |
+| PRA Letter | 4,500 APS-equivalent words | Justify the format in the submission letter. Organize the abstract as problem → findings → work accomplished → background/outlook |
 | PRB Regular Article | No general word limit | Standard technical abstract; sections follow the needs of the argument |
-| PRB Letter | 4,500 APS-equivalent words | Do not reuse the old Rapid Communication word limit |
-| PRX Quantum Research Article | No general word limit | A separate Popular Summary accompanies the technical abstract: approximately 150 words recommended, with a 250-word maximum on the general submission page |
+| PRB Letter | 4,500 APS-equivalent words | Justify Letter format in the submission letter |
+| PRX Quantum Research Article | No general word limit | A separate Popular Summary is required before publication. Aim for about 150 words. The general submission page mentions a maximum of 250 words. |
 | Physical Review Applied Regular Article | No general word limit | Submit a separate 100-word suitability statement; generally prefer appendices in the manuscript for technical details |
 | Physical Review Applied Letter | 4,500 APS-equivalent words | Submit a separate 100-word suitability statement; do not apply the PRL End Matter exemption |
 | Physical Review X Research Article | No general word limit | A Popular Summary is required before publication; the journal-specific page sets a maximum of 150 words |
@@ -28,7 +28,7 @@ The technical abstract is one self-contained paragraph. Keep displayed equations
 
 ## Abstract length and content
 
-Apply the [current abstract guidance](abstract-narrative.md#format-and-source-conflicts). The November 2026 APS guide gives PRL a 600-character limit. For the other six journals it gives about 5% of the article length and fewer than 500 words. Check the paragraph again for scientific completeness after meeting the relevant limit. [APS Journals Style Guide, II.E](https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf)
+Apply the [current abstract guidance](abstract-narrative.md#format-and-source-conflicts). The November 2026 APS guide gives PRL a 600-character limit including spaces. For the other six journals it gives about 5% of the article length and fewer than 500 words. Check the paragraph again for scientific completeness after meeting the relevant limit. [APS Journals Style Guide, II.E](https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf)
 
 ## REVTeX: select the correct class options first
 
@@ -78,7 +78,7 @@ Published reference lists for PRB, Physical Review Applied, PRX, and Physical Re
 
 The APS count includes the main text, figure and table captions, and notes, together with equivalent-word contributions from displayed equations, figures, and tables. It excludes items such as the title, author information, abstract, references, and acknowledgments. Do not report only a word processor's text count.
 
-The following aspect-ratio formulas apply to APS Letter/short-article counting; they are not a universal algorithm for every article type. For single-column material: count 16 words per equation line; `150 / aspect ratio + 20` words per figure; and `13 + 6.5 × number of rows` words per table. For two-column material: count 32 words per equation line; `600 / aspect ratio + 40` words per figure; and `26 + 13 × number of rows` words per table. PRL End Matter has a separate page count. Conservatively include ordinary appendices in the full manuscript budget for Applied/Research Letters; do not use PRL-specific End Matter to evade their limits. Calculate from the complete assets and leave reasonable layout headroom. See the [APS Length Guide](https://journals.aps.org/authors/length-guide).
+The following aspect-ratio formulas apply to APS Letter/short-article counting; they are not a universal algorithm for every article type. Use width divided by height of the entire inserted figure for the aspect ratio. For single-column material, count 16 words per equation line; `150 / aspect ratio + 20` words per figure; and `13 + 6.5 × number of rows` words per table. For two-column material: count 32 words per equation line; `600 / aspect ratio + 40` words per figure; and `26 + 13 × number of rows` words per table. PRL End Matter has a separate page count. Conservatively include ordinary appendices in the full manuscript budget for PRA, PRB, Applied and Research Letters; do not use PRL-specific End Matter to evade their limits. Calculate from the complete assets and leave reasonable layout headroom. See the [APS Length Guide](https://journals.aps.org/authors/length-guide).
 
 The class options were checked by read-only inspection of `aps4-2.rtx` in the [official APS 4.2f distribution](https://cdn.journals.aps.org/test/345f0cd4-cab7-4271-9a46-7331fb57618a/revtex-tds-2023-05-30.zip).
 
@@ -86,4 +86,8 @@ The official length guide separately lists a counting table for PRX and Review a
 
 ## Submission compliance and AI-tool use
 
-Prepare the Data Availability Statement from the actual research and writing process, and check the [APS policy on appropriate AI-tool use](https://journals.aps.org/authors/appropriate-use-ai-tools) before submission. Distinguish light copyediting from substantive scientific reasoning, literature synthesis, drafting conclusions, generating graphics, and analyses that affect results. When disclosure is required, record the actual tool and version, its purpose, and the authors' verification; place the disclosure in the methods, acknowledgments, or relevant caption as the policy requires. Natural-sounding prose does not change disclosure obligations, and tool versions must not be invented. Authors remain responsible for verifying scientific results, citations, notation, and figures.
+Use the [stage-specific checklist](paper-studies/official-b.md) and [journal-specific checks](paper-studies/official-a.md) as applicable. At initial submission or revision, a main PDF including figures and tables can suffice for the manuscript. Prepare any separate editorial and supplemental items. On acceptance use the current source instructions, verify a clean rebuild with the final bibliography and separate figure assets, and inspect the generated proof. Keep production-only source restrictions away from working drafts and the separate Chinese translation.
+
+1. Supply a truthful [Data Availability Statement](https://journals.aps.org/authors/data-availability-statements) and obtain actual conflict information. Cite shared data and software where required. Source disclosure language from the authors and records. Never assume an absence of conflicts or unrestricted release rights.
+2. Log AI use. The [dedicated APS policy](https://journals.aps.org/authors/appropriate-use-ai-tools) calls for substantive use to be reported under **AI Use Disclosure** after **Conflicts of Interest**, following **Data Availability**. This includes substantive scientific drafting, reasoning, analysis and figure generation. Describe the tool, actual version, task, direction and human checks. Research use also belongs in methods and generated figures need caption information. Light editing alone is exempt from disclosure. The current dedicated policy and the November guide II.J and II.P supersede inconsistent acknowledgment advice. Flag unavailable facts for the author.
+3. Keep every central result convincing in the paper. If using [Supplemental Material](https://journals.aps.org/authors/supplemental-material-instructions), provide the actual files and README.TXT with description, a cited numbered entry for the deposit, and include sources cited there in the main bibliography. Recheck numbering and cross-links in the finished PDF. A supplement cannot rescue an incomplete argument.

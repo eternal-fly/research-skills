@@ -1,43 +1,51 @@
 # WRITING: Develop a Question into a Testable Physical Answer
 
-Use this branch for manuscript prose, introductions, conclusions, and references. [PLANNING](branch-planning.md) coordinates the target, outline, title/abstract, and layout; [FIGURES](branch-figures.md) handles graphical evidence. Follow the user's requested language. The English examples below are original illustrations of expression.
+Give the [scientific finding or method](physical-study.md) the space it needs. A [comparison](mechanism-evidence.md#what-can-the-reader-decide) may establish a difference, its domain, its cause or some combination. Keep those claims distinct. If the text jumps from a number to its interpretation, [recover the missing physical step](mechanism-evidence.md). Consult [argument and paragraphs](argument-and-paragraphs.md) or [evidence placement](evidence-display.md) where helpful.
+
+For a new paper, [offer the author a choice of figures and tables by section](branch-planning.md#choose-figures-and-tables-by-section) before drafting. Write around the agreed choices, or choose freely if delegated. [Figures](branch-figures.md) covers visual evidence. Follow the requested language, scope and scientific order.
 
 Apply [prose punctuation and literature wording](prose-conventions.md) in local edits and supporting material. Preserve heading joins, notation, citations and the distinction between simulation, measurement and proof. On the final read, follow what each sentence adds to the argument. Keep clear prose intact. For an unsupported qualification or prospective claim, use [direct scientific prose](prl-direct-prose.md).
 
 ## Continue from the background, target, and argument
 
-For a new manuscript, [PLANNING](branch-planning.md) first examines the background and closest literature, clarifies the physical question, and selects the target journal/article type. Then develop the argument and outline described below, propose a working title, plan the figures, and continue drafting. If the background, target, and outline already exist, resume from the current step. Revise the title and abstract after the complete draft. Do not add a separate Related Work section merely to fit a generic template, or impose IMRaD or one file per section.
+Start where the manuscript needs work. Preserve a sound structure. A new draft might take shape around the closest unresolved problem, an unexpected observation, a proof or a useful method. For a full paper check the title and abstract against the completed argument.
+
+## Show what gives rise to the result
+
+Read the relevant figure without its conclusion. Then try the reverse. Can the text explain why the visible contrast matters without narrating the axes or repeating every value? Locate the observation, explain the operation or constraint connecting it to the reported result, and say why the difference matters. Distinguish a mechanism that changes the state from one that changes what is observed. A result can also expose a failure, a limit or a difference between systems with no identified cause. Use the strongest evidence for each statement. If two explanations remain compatible, say what is unresolved.
+
+Let the next paragraph answer the question the last comparison left open. A conditional reversal can belong beside the first apparent rule. A figure showing where an effect comes from can be indispensable even when a table gives the final number. Retain the conditions and consequences in the text, the encoding and operations needed to read the visual in its caption, and routine checks in a traceable supporting location. Avoid inserting a future project to fill a gap.
 
 ## Establish the argument first
 
-Extract from the actual materials: the central question; why existing explanations or methods are insufficient; the core observation or theorem; the physical claim the evidence allows; and the controls that distinguish alternative explanations. Use one internal working sentence to connect question and answer, for example: “In the specified dissipative model, which coupling channel determines the slow mode, and which spectral and dynamical controls identify it?” This does not require reducing the manuscript to a one-line conclusion and does not authorize inventing a mechanism.
+What does the evidence allow the paper to claim? Consider the strongest existing answer, what changes under the present conditions, and which observation, derivation or comparison establishes the difference. Leave a mechanism open when the study resolves only the phenomenon.
 
-Experiments, theorems, methods, and observations whose mechanisms remain unresolved require their respective kinds of evidence. Read [physics narrative](physics-narrative.md) for inference between equations or paragraphs; use the [precision audit](precision-audit.md) only for scientific contradictions.
+The [physics narrative](physics-narrative.md) offers ways to connect equations and paragraphs. The [precision audit](precision-audit.md) can help resolve scientific contradictions.
 
 Before outlining, use [conceptual unity](conceptual-unity.md) to select and prioritize results. State each major result's assumptions, conclusion, and role in the central question. Distinguish genuine technical dependencies, independent complementary evidence, and a merely shared topic. Deletion and splitting tests help establish priorities; do not assemble results by inventing a connecting theorem. Check mathematical novelty, scientific importance, and correctness separately. Compare the closest literature at the level of questions, assumptions, and conclusions; crowded keywords do not establish a lack of novelty.
 
 ## Abstract: develop the physical answer into a continuous argument
 
-In a complete draft give the Introduction and Conclusions visible headings in the target journal's form. For the abstract, read the title, central results and concluding judgment together. After shortening, recover each indispensable finding, its decisive method or comparison, and the condition that makes the finding true from the final paragraph alone.
+In a complete research manuscript give the Introduction and Conclusions visible headings in the target journal's form. For the abstract, read the title, central results and concluding judgment together. After shortening, recover each indispensable finding, its decisive method or comparison, and the condition that makes the finding true from the final paragraph alone.
 
 Apply the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper) and the target journal profile, including when tightening a supplied abstract. Preserve the scope of a request limited to proofreading.
 
 ## Introduction: develop the problem fully, rather than expanding the abstract
 
-The introduction performs connected tasks. Let the content determine paragraph count and length; combine or expand as needed instead of imposing three paragraphs or a fixed word count.
+Build the introduction around what a reader needs to understand the problem. These considerations can overlap or appear in any order. Keep the background and literature that make the contribution intelligible.
 
-1. **The physical problem and why it matters:** Identify the actual system, observable, or theoretical relationship, and explain how the problem affects understanding, capabilities, or existing conclusions. Broad statements such as “quantum technologies are important” cannot replace a specific difficulty. Give readers in adjacent fields the concepts needed for subsequent inferences.
-2. **Existing approaches and mechanisms:** Organize the most relevant literature by physical mechanism, theoretical assumption, experimental capability, or methodological route. Explain what these approaches have already explained or achieved and where their applicability ends. Avoid a string of author names and phrases such as “extensively studied.”
-3. **The precise unresolved issue:** Express the gap as a verifiable distinction between existing results and the present question, such as two unresolved mechanisms, a missing observable, a restricted parameter range, or different applicability conditions. Compare the closest work specifically; do not claim “first” or “previously unstudied” before checking.
-4. **The contribution and its evidence.** Connect the preceding gap to the idea, observation, or calculation that can resolve it. Choose where to introduce the answer by reading the end of the introduction together with the opening of the main argument.
+- **Physical stakes.** Identify the relevant system, observable or theoretical relation and the consequence of the difficulty for understanding or capability. Give adjacent readers enough context to follow the argument.
+- **Earlier work.** Explain which approaches already answer part of the question and where their applicability ends. A physical mechanism, assumption, capability or methodological choice can organize the comparison.
+- **Unresolved issue.** Distinguish the present question from the closest results under their actual assumptions. Verify any claim of priority.
+- **Contribution.** Show why the idea, observation or calculation can address the issue. The result may be clear immediately or may need a definition or comparison first.
 
 ### Closing the introduction
 
-**If the answer is intelligible here, give the contribution.** Name the distinction raised above, explain what makes the design or argument decisive, and give the finding or the comparison that will test it. A long paper can then guide readers to a derivation, control, or benchmark by saying what they will learn there. Section references can accompany substantive results, and a scientific synthesis can follow the roadmap. The reader should still know what the paper contributes if the section numbers are removed.
+When the answer is already intelligible, a short statement of the contribution can anchor the reader. A roadmap helps if it clarifies where a difficult derivation, control or benchmark fits. Describe what the reader will learn there.
 
-**If the answer needs evidence the reader has yet to see, hand the question to the next section.** End on the precise alternatives, observable, or operating condition to be distinguished. Open the next section with the specimen, comparison, or measurement that starts to resolve them. The answer can emerge over several paragraphs. Read across the break to check that the reader can recognize what the first piece of evidence is for.
+When the answer depends on unfamiliar evidence, the introduction can leave the reader with the precise alternatives, observable or operating condition at stake. Check whether the next section makes the purpose of the first result clear.
 
-After drafting, check whether readers understand why the problem is difficult, how far prior work reaches, the exact unresolved issue, and which part this manuscript answers. If the introduction consists only of field background followed by “Here we…”, return to the materials to develop the argument and references. If the materials are insufficient, formulate specific author questions or literature searches rather than lengthening the text with generalities.
+If only broad background precedes the contribution, check whether readers can see what prior work leaves unresolved and why this paper can address it. Return to the materials and relevant sources where needed. Identify genuine gaps outside the manuscript.
 
 Concision removes synonymous repetition, irrelevant history, and self-evaluation; it does not remove the literature and explanation needed to understand the science. Address PRL's short format through an evidence hierarchy and a whole-manuscript space budget, rather than sacrificing the introduction's logical chain first.
 
@@ -45,21 +53,23 @@ For short conference or journal manuscripts using a reference's fuller material,
 
 ## Main text: sustain the question-to-answer argument
 
-Organize the full body around the central question, the obstacle to answering it, the decisive idea, the proof or evidence that makes that idea work, and the resulting physical understanding. These are reasoning relationships, not required headings or a fixed chronology. Make the key construction or mechanism understandable before its technical expansion. Give readers a short account of why the necessary proof steps, measurements, or controls establish the answer; a method name alone does not explain the idea. Independent complementary results can jointly answer the question without a fabricated dependency.
+If the draft follows the computation log, try the [prose revision pass](argument-and-paragraphs.md#revise-a-validation-led-draft). Recover the scientific question, the substantive result and why it matters. Keep a method prominent when its design or capability is the advance.
 
-At each substantial transition, identify what has been established and which unresolved part of the same question the next result addresses. Interpret equations, tables, and figures at the point where they change the answer. Keep the central idea, decisive conditions, and enough of the reasoning in the main text for its argument to be understood; use appendices or Supplemental Material for extended derivations and supporting detail. Check the introduction-to-conclusion progression after drafting, in addition to checking individual paragraphs.
+Organize the body around the relationships that make the result understandable. A construction may need intuition before technical detail. An anomaly may motivate the very comparison that explains it. Independent findings can answer the same question without a causal connection.
 
-Build paragraphs around a judgment, evidence, and explanation. An equation should show which term or limit produces a phenomenon; a figure should show which trend discriminates between explanations. A parameter sweep alone is not a mechanism. Causal language requires an intervention, control, or derivation. Negative results, counterexamples, and limits of applicability can be central findings.
+Where a transition is unclear, ask which observation or unresolved issue connects the passages. Explain the significance of an equation, table or figure where the inference depends on it. Keep the central idea, decisive conditions and necessary reasoning in the main text. Supporting material can carry longer derivations and implementation records.
+
+A paragraph may introduce a definition, develop a proof, compare systems or explain a result. A parameter sweep can establish a dependence. Causal language needs a discriminating intervention, control or derivation. A negative result, counterexample or boundary of applicability may be central.
 
 Remove repeated qualifications already established locally. Keep necessary approximations, finite-size conditions, and the fitted nature of results next to those results. For concrete editing actions and examples, see [direct scientific prose](prl-direct-prose.md). When prose sounds templated, awkwardly translated, inflated, or excessively compressed, consult [natural scientific prose and original prompts](natural-prose.md) as needed; preserve language that is already natural.
 
 ### Results and reproducibility
 
-Read the passage without its list of numbers. If that removes the observation, its reliability, the fairness of the comparison or a condition that changes the answer, restore the decisive information where the inference occurs. If it only impedes exact replay, relocate the details. Do not require a statistic, control or section that the study does not need.
+Ask what the reader needs to judge the result. Routine accuracy and reliability records usually fit a referenced appendix or supplement. Keep the relevant evidence in the body whenever the check changes the conclusion or the behavior being tested is itself the question.
 
-- **Main text.** Lead with the scientific relationship. Give the effect or relevant bound, units, comparator, domain, and the uncertainty or variation needed to interpret it. Identify the independent unit and effective counts where they matter. Keep consequential selection, stopping, exclusions, missing runs, failed budgets, counterexamples and instability visible. State whether the comparison was paired or tested on new data when that changes its meaning. A thousand shots on one device state are not a thousand independent devices.
-- **Figure, caption or compact table.** Let a distribution, paired changes, a scaling plot or an ordered table carry many comparable values. Define error bars, sample units and normalization close to the display. Use the prose to explain the decisive contrast. Avoid reciting each cell or legend entry. Keep tails and exceptions visible when they determine the conclusion.
-- **Appendix, End Matter, Supplemental Material or reproducibility artifact.** Follow the journal and article type. Group the exact seed list or generation rule, software versions, split indices, full grids, secondary fits, run-level tables and residual diagnostics by the claim they substantiate. Use a versioned machine-readable artifact for bulky records when appropriate and permitted. Preserve the generator, randomization unit and mapping to runs needed to reproduce the calculation. A pointer must lead to an existing, accessible destination. Never imply an upload or manufacture a citation.
+- **Main text.** Give the effect or relevant bound, units, comparator, domain, and the uncertainty or variation needed to interpret it. Identify the independent unit and effective counts where they matter. Keep consequential selection, stopping, exclusions, missing runs, failed budgets, counterexamples and instability visible. State whether the comparison was paired or tested on new data when that changes its meaning. A thousand shots on one device state are not a thousand independent devices.
+- **Main exhibits.** Use the text to guide the reader through the [physics visible in the figures](branch-figures.md). A trajectory can show how the system reaches a state that a parameter map locates. A matched comparison can show where an advantage ends. Keep uncertainty, tails and exceptions visible when they affect the inference. Define error bars, units and normalization.
+- **Appendix, End Matter, Supplemental Material or reproducibility artifact.** Follow the journal and article type, or use a report appendix. A compact [statistical or numerical table](physical-study.md#compact-honest-supplemental-evidence) often suffices. A plot may help when structure matters. Group the exact seed list or generation rule, software versions, split indices, full grids, secondary fits, run-level tables and residual diagnostics by the claim they substantiate. Use a versioned machine-readable artifact for bulky records when appropriate and permitted. Preserve the generator, randomization unit and mapping to runs needed to reproduce the calculation. A pointer must lead to an existing, accessible destination. Never imply an upload or manufacture a citation.
 
 For example, if a gain reverses on two of twenty paired initializations, keep that reversal beside the typical gain and uncertainty. Put the twenty seed identifiers and individual estimates in the supporting table. If the claim concerns seed sensitivity, the spread and the reversals are primary evidence. When an exact seed specifies a minimal witness, retain the seed and necessary generator details with the witness. A best-of-many search on test data requires disclosing selection even when the search grid moves.
 
@@ -67,7 +77,7 @@ Check both directions after moving material. The main result should remain asses
 
 ## Proofs and terminology: explain in the order readers can understand
 
-First explain what is to be proved, where the difficulty lies, and how the key idea resolves it. Before introducing a lemma, make clear why it is needed. Where helpful, build intuition with a simple example or limit before presenting the general proof. Exposition need not follow the proof-dependency graph mechanically: a precisely stated, defined result may be introduced first, with an explicit forward reference and its proof later. Internally, still check every dependency and assumption for circular reasoning. Every use requires an accurate statement and a traceable proof.
+Let the difficulty of the proof guide the exposition. A simple limit can clarify a construction. A precisely defined result can appear first, with an explicit forward reference to its proof. Check all dependencies and assumptions for circular reasoning. Every use requires an accurate statement and a traceable proof.
 
 Prefer standard, concrete, readily understandable terminology. When a new mathematical object is necessary, provide a clear definition, notation, and an illustrative example rather than substituting an invented abstract label for explanation. Define symbols before or at first use; keep meanings, units, indices, and quantifiers consistent throughout. Figures and standalone abstracts also need sufficient definitions. Natural, elegant, readable prose comes from clear reasoning and rhythm. Restrained wit may occasionally help understanding, but do not force jokes or sacrifice precision.
 
@@ -79,23 +89,23 @@ State approximation orders, noise models, finite sizes, sampling units, converge
 
 ## Conclusion
 
+Discussion can draw out the physical consequence, connect independent observations, compare an interpretation with earlier work or locate the limits of a method. State what the evidence leaves indistinguishable when it matters. In a report, a justified next decision may help the intended audience.
+
 ### Opening the conclusion
 
-Choose the first piece of information the reader needs to understand the answer. A conclusion can occupy a Discussion, an Outlook, or the closing passage of Results. A final Methods paragraph can keep its technical purpose.
+Choose the first piece of information the reader needs to understand the answer. A source article or a user-specified format can place the closing argument in Discussion, Outlook or the last passage of Results. Preserve that structure for local edits. For a complete research manuscript use the standing visible Conclusions heading unless directed otherwise. For a report use the requested format. Fold interpretation into that section when a separate Discussion would repeat it. A final Methods paragraph can keep its technical purpose.
 
-- **Work first** when a construction, device, or intervention is itself the advance. Name the decisive change and say in the same sentence or the next what it enables, establishes, or measures. A list of completed operations delays the answer.
+- **Work first** can help when a device, construction or intervention is itself the advance. Explain what it enables, establishes or measures.
 - **Result first** when a relationship, mechanism, or observation is already intelligible. Give it with any condition that changes its meaning, then bring in the evidence that distinguishes it from the nearest alternative. A sentence that starts with “we found” can still lead with a physical result.
-- **Question or criterion first** when the answer depends on an operational definition, a constraint, or a particular comparison. Recover just that prerequisite and give the verdict as soon as it has a meaning. A substantial definition may occupy the opening paragraph, with the answer at the start of the next.
+- **Question or criterion first** may help when an operational definition, constraint or particular comparison determines the meaning of the answer.
 
-The introduction explains why the proposed test can tell the alternatives apart. The conclusion states what the evidence now lets the reader infer. Give the evidence that directly answers the question first, followed by the control that changes its interpretation or the observation that establishes its range. Section order can work when it also serves this reasoning. If a proof supplies a bound, simulations explore its range, and measurements test one setting, attach each to its own claim. Say what two independent measurements agree on when they probe the same quantity.
+Choose the order that clarifies what the evidence now lets the reader infer. A control can motivate a reinterpretation, or the result itself can prompt the question of where it holds. If a proof supplies a bound, simulations explore its range and measurements test one setting, attach each to its own claim. Explain what complementary measurements jointly establish.
 
 Repeat a number when it defines a capability, resolves a comparison, or marks the edge of a regime. Keep its units, comparator, and relevant conditions close. A qualitative answer can be complete on its own. [Paired reading notes from seven journals](../evidence/paragraph-order-review.md)
 
-End with the physical meaning of the result or a direct implication. State applicability conditions beside the relevant claims. Omit unstudied extensions, absent operations, and tasks the paper has not solved instead of turning them into an outlook, "not yet validated" qualification, or limitations section. If several explanations fit the evidence, state the observed relationship or established constraints without inventing a unique mechanism or appending a generic unresolved-problem sentence. The conclusion may span several paragraphs, and its final sentence need not repeat the main claim, but the conclusion as a whole must have a clear center.
+A physical consequence, an operational limit or the decisive observation can provide a natural ending. Preserve conditions that change the conclusion. When several explanations fit, state the supported relationship and what remains indistinguishable. Avoid speculative promises and generic inventories of unstudied extensions.
 
-Original illustration, usable only when the materials support it: “The narrow response is governed by coherent transfer into the weakly damped mode. Its spectral evolution and the delayed population transfer identify the same slow channel, linking the frequency-domain feature to energy storage in time.” Without the controls and time-domain data, the second sentence cannot be used.
-
-After completing and checking a full manuscript, provide a separate concise substantive assessment following [conceptual unity](conceptual-unity.md). Do not turn that assessment into authorial self-defense inside the paper. First repair structural problems that can be fixed with the available materials, then deliver the judgment.
+After completing and checking a full manuscript, provide a separate concise substantive assessment following [conceptual unity](conceptual-unity.md). Do not turn that assessment into authorial self-defense inside the paper. First repair structural problems that can be fixed with existing or newly established evidence within scope, then deliver the judgment.
 
 **Alignment check:** The title's object and relationship, the abstract's main result, the introduction's unresolved question, the main text's key evidence, and the conclusion's central claim should form one argument. The conclusion must not increase causality, extrapolation range, or priority beyond the evidence.
 
@@ -105,7 +115,7 @@ The configurable default for a complete manuscript is about 30–40 references, 
 
 Coverage may include foundational or classic work; relevant mechanisms and theory; the closest competing or preceding work; necessary experimental or platform evidence; methods actually used; and recent advances relevant to the gap. Each reference should perform a specific task. Several may jointly support one accurate general statement. Do not impose numerical allocations by category or add unrelated reviews to reach 30.
 
-Work in this order:
+Preserve the following checks wherever the literature enters the work.
 - Identify gaps and claims requiring literature support, then search for direct sources. Use reviews to find leads and trace key results to the original papers.
 - Verify authors, titles, journal, year, DOI/preprint version, and the cited result and its applicability conditions. Distinguish verified sources from sources awaiting checks; the latter must not masquerade as submission-ready references.
 - Compare the closest work by its scientific differences, rather than announcing novelty from title or abstract keywords. Search recent work until the principal relevant approaches are covered. Stop when the argument is adequately supported, not when a numerical target is met.

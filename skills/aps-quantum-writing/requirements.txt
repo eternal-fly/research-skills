@@ -3,3 +3,8 @@ numpy
 scipy
 matplotlib
 cycler
+Pillow
+# Optional only for ASE structure file input or an Atoms object: install ase separately.
+# Optional caption proof only
+pdfplumber
+pypdfium2

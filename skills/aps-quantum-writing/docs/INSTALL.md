@@ -4,7 +4,11 @@
 
 This is a file-based agent skill, not a desktop executable or a Python package. No account credentials, background service, browser extension, or API key are bundled. Review [the license](../LICENSE) before using it.
 
-### A. Versioned ZIP (recommended)
+### A. Current source or historical ZIP
+
+For 1.9.4, open the [source folder](https://github.com/eternal-fly/research-skills/tree/main/skills/aps-quantum-writing) in a checkout as described in section D. Check `VERSION` and verify the files against `SHA256SUMS` from inside that folder, for example with `sha256sum -c SHA256SUMS` on Linux. Continue with section B or C.
+
+For the historical 1.4 package only, follow these steps.
 
 1. Download `aps-quantum-writing-1.4.zip` and `SHA256SUMS` from the repository's [v1.4 release](https://github.com/eternal-fly/research-skills/releases/tag/v1.4).
 2. Verify the checksum using your operating system's checksum utility.
@@ -15,19 +19,19 @@ Do not place the ZIP itself in a skill folder and expect local folder discovery 
 
 ### B. Codex local skill
 
-For a project-local installation, copy the extracted folder to:
+For a project-local installation, copy the complete skill folder so its entry file is at the following path.
 
 ```text
 <your-project>/.agents/skills/aps-quantum-writing/SKILL.md
 ```
 
-For a personal installation, use:
+For a personal installation, use the following path.
 
 ```text
 <your-home>/.agents/skills/aps-quantum-writing/SKILL.md
 ```
 
-Keep every sibling file and directory from the release. Confirm the skill appears in your client's skill list, then invoke it explicitly, for example `$aps-quantum-writing`. Restart the client if discovery has not refreshed. Avoid installing two copies with the same skill name in overlapping scopes.
+Keep every sibling file and directory from the skill folder. Confirm the skill appears in your client's skill list, then invoke it explicitly, for example `$aps-quantum-writing`. Restart the client if discovery has not refreshed. Avoid installing two copies with the same skill name in overlapping scopes.
 
 These are local skill-folder instructions. They do not register a hosted plugin or publish anything to an application marketplace. Current discovery details: [OpenAI skill documentation](https://learn.chatgpt.com/docs/build-skills).
 
@@ -44,7 +48,7 @@ A chat interface that cannot read the folder cannot automatically follow its rel
 
 ### D. Source checkout
 
-Clone the public repository into a new directory. Use the `v1.4` tag for this version. The default branch may include later changes. In the multi-skill repository, use `skills/aps-quantum-writing` as the skill folder. Do not run an unreviewed remote shell installer.
+Clone the [public repository](https://github.com/eternal-fly/research-skills) into a new directory. The default branch holds the latest source. Select a specific commit to reproduce a version. Copy the complete `skills/aps-quantum-writing` directory, including `SHA256SUMS` and `LICENSE`.
 
 ## Requirements by task
 

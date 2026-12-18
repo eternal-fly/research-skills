@@ -11,7 +11,7 @@ from matplotlib.layout_engine import ConstrainedLayoutEngine
 from cycler import cycler
 import numpy as np
 
-# Same accessible categorical identity across all journal profiles.
+# Compatibility colors for historical figures. For a new study pass task and roles.
 COLORS = ('#0072B2', '#D55E00', '#009E73', '#CC79A7', '#222222')
 MARKERS = ('o', 's', '^', 'D', 'v')
 LINESTYLES = ('-', '--', '-.', ':', '-')
@@ -48,15 +48,13 @@ def data_colormap(name):
         raise ValueError(f'{name} supplies named mark colors; select them with data_palette().')
     missing = spec['colors'].get('missing', spec['colors'].get('undefined'))
     if missing:
-        cmap.set_bad(missing)
+        cmap = cmap.with_extremes(bad=missing)
     return cmap
 
 
 PROFILES = {
-    'prl': {'width_mm': 85, 'height_mm': 105},
-    'pra': {'width_mm': 85, 'height_mm': 68},
-    'prb': {'width_mm': 178, 'height_mm': 76},
-    'prx-quantum': {'width_mm': 178, 'height_mm': 125},
+    name: {'width_mm': 85, 'height_mm': 68}
+    for name in ('prl','pra','prb','prx-quantum','prxquantum','prresearch','prx','prapplied')
 }
 # Width 85 mm follows APS single-column guidance. 178 mm is a configurable
 # working double-column canvas, NOT a universal APS requirement.
@@ -88,17 +86,95 @@ RC = {
     'figure.dpi': 150, 'savefig.dpi': 600,
 }
 
+# Typography and frame only. The audience, quantity and sampling still determine
+# panel geometry, palette, marks and whether a particular axis needs minor ticks.
+CLASSIC_RC = {
+    'font.family': 'DejaVu Serif', 'mathtext.fontset': 'dejavuserif',
+    'axes.linewidth': .6, 'lines.marker': 'None',
+    'xtick.labelbottom': True, 'xtick.labeltop': False,
+    'ytick.labelleft': True, 'ytick.labelright': False,
+    'xtick.minor.visible': True, 'ytick.minor.visible': True,
+    'xtick.major.width': .6, 'ytick.major.width': .6,
+    'xtick.minor.width': .55, 'ytick.minor.width': .55,
+    **{f'{axis}tick.{level}{side}': True
+       for axis, sides in [('x', ('bottom', 'top')), ('y', ('left', 'right'))]
+       for side in sides for level in ('', 'major.', 'minor.')},
+}
+
+
 @contextmanager
-def style():
-    """Temporary rcParams; importing this module does not change global style."""
-    with mpl.rc_context(RC):
-        yield
+def style(*, task=None, palette=None, roles=None, marks="line", preset="legacy",
+          font_family=None, mathtext_fontset=None, usetex=False, rc=None):
+    """Pass the yielded role styles to ax.plot across panels.
+
+    Named line palettes support marks="line", "samples" or "points".
+    Empty arguments replay v1.5. preset="classic" selects matching serif
+    text and math with inward major and minor ticks on all four sides.
+    font_family and mathtext_fontset take Matplotlib rc values. usetex=True
+    uses the caller's local TeX setup instead of MathText. Keep the context
+    active through drawing and export. preset="native" preserves the current
+    Matplotlib style. The optional rc mapping overrides any preset locally,
+    including axes.prop_cycle for an arbitrary palette. Use ordinary plot
+    arguments without named roles for unrestricted styling.
+    """
+    config, keys = ({} if preset == "native" else dict(RC)), None
+    if preset == "classic":
+        config.update(CLASSIC_RC)
+    elif preset not in ("legacy", "native"):
+        raise ValueError("Choose preset='legacy', 'classic' or 'native'")
+    if not isinstance(usetex, bool):
+        raise ValueError("usetex must be True or False")
+    if usetex:
+        config["text.usetex"] = True
+        config["font.family"] = "serif" if preset == "classic" else "sans-serif"
+    if font_family is not None:
+        config["font.family"] = font_family
+    if mathtext_fontset is not None:
+        config["mathtext.fontset"] = mathtext_fontset
+    if task is not None or palette is not None or roles is not None or marks != "line":
+        if __package__:
+            from . import figure_theme as ft
+        else:
+            import figure_theme as ft
+        if task is None or not roles or isinstance(roles, str):
+            raise ValueError("Specify a mark task and the complete study role list")
+        names = ft.options(task, len(roles))
+        if palette is None:
+            palette = names[0]
+        if palette not in names:
+            raise ValueError(f"Choose one of {names} for {task}")
+        keys = ft.registry(palette, roles, marks=marks)
+        if palette in ft.LINES:
+            config["axes.prop_cycle"] = cycler(color=[s["color"] for s in keys.values()],
+                                               linestyle=[s["linestyle"] for s in keys.values()])
+            config["lines.marker"] = next(iter(keys.values()))["marker"]
+    if rc is not None:
+        config.update(rc)
+    with mpl.rc_context(config):
+        yield keys
 
 
 def size(journal, width_mm=None, height_mm=None):
+    """Return inches. With no dimensions this replays the legacy narrow canvas."""
     p = PROFILES[journal]
+    if any(v is not None and (not isinstance(v, (int, float)) or isinstance(v, bool)
+                              or not np.isfinite(v) or v <= 0) for v in (width_mm, height_mm)):
+        raise ValueError("Provide finite positive physical dimensions in mm")
     return ((width_mm if width_mm is not None else p['width_mm']) / 25.4,
             (height_mm if height_mm is not None else p['height_mm']) / 25.4)
+
+
+def width_trials(journal, *, column_mm, text_mm, stack_height_mm, wide_height_mm):
+    """Two independent trial canvases in inches, without grading either width.
+
+    Call the drawing routine for each arrangement rather than resizing a bitmap.
+    Use measured template widths and panel-specific height estimates.
+    """
+    narrow = size(journal, column_mm, stack_height_mm)
+    wide = size(journal, text_mm, wide_height_mm)
+    if any(v is None for v in (column_mm,text_mm,stack_height_mm,wide_height_mm)) or text_mm <= column_mm:
+        raise ValueError("Give explicit dimensions with text width larger than column width.")
+    return {"single": narrow, "double": wide}
 
 
 def panel(ax, letter):
@@ -112,7 +188,12 @@ def _legend_space(ax, legend, renderer, width, height):
     fig = ax.figure.canvas.figure
     # Paint the final artwork onto transparency. Even white data marks, shaded
     # intervals and the interiors of raster images then register as occupied.
-    backgrounds = [fig.patch, ax.patch, legend]
+    # A native inset belongs to its parent's draw tree. A parent background
+    # would otherwise mark the entire inset as occupied. Keep actual strokes
+    # behind it in the mask, including those under a transparent inset.
+    ancestors = [other for root in fig.axes for other in _data_frames(root)
+                 if other is not ax and ax in _data_frames(other)]
+    backgrounds = [fig.patch, ax.patch, legend, *(a.patch for a in ancestors)]
     for other in fig.axes:
         if other is not ax and other.bbox.bounds == ax.bbox.bounds:
             backgrounds.append(other.patch)
@@ -126,12 +207,19 @@ def _legend_space(ax, legend, renderer, width, height):
             artist.set_visible(visible)
     ink = np.asarray(renderer.buffer_rgba())[::-1, :, 3] != 0
     # Reserve adjacent panels and insets even when their face is transparent.
-    for other in [*fig.axes, *ax.child_axes]:
-        if not other.axison or not other.get_visible() or other.bbox.bounds == ax.bbox.bounds:
+    for other in (a for root in fig.axes for a in _data_frames(root)):
+        if other in ancestors or other.bbox.bounds == ax.bbox.bounds:
             continue
         x0, y0 = np.maximum(0, np.floor(other.bbox.p0).astype(int))
         x1, y1 = np.maximum(0, np.ceil(other.bbox.p1).astype(int))
         ink[y0:y1, x0:x1] = True
+    if ancestors:
+        # Only the inset interior is free to host its own key. Do not appropriate
+        # the neighbouring parts of the parent for an exterior inset legend.
+        x0, y0 = np.maximum(0, np.ceil(ax.bbox.p0).astype(int))
+        x1, y1 = np.maximum(0, np.floor(ax.bbox.p1).astype(int))
+        ink[:y0, :] = ink[y1:, :] = True
+        ink[:, :x0] = ink[:, x1:] = True
     if width > ink.shape[1] or height > ink.shape[0]:
         return np.array([], dtype=int), np.array([], dtype=int)
     # A summed-area table examines every possible position, including gaps
@@ -197,18 +285,25 @@ def data_legend(ax, *, preferred=(1, 1), **kwargs):
 
     preferred is a point in axes fractions, e.g. (1, 0) for lower right.
     If all interior positions are occupied, use clear space on the same canvas.
+    Native inset axes search their own interior only. If crowded, use a shared key.
     A single subplot can reserve a row. For a fixed or multipanel layout with
     no room left, allocate a gutter and retry. Ordinary legend options such as
-    handles, labels, ncols and fontsize pass through.
+    handles, labels, ncols and fontsize pass through. Explicit loc or
+    bbox_to_anchor uses Matplotlib placement without an automatic search.
     """
+    if "loc" in kwargs or "bbox_to_anchor" in kwargs or "bbox_transform" in kwargs:
+        return ax.legend(**kwargs)
     previous = ax.get_legend()
-    legend = ax.legend(loc='lower left', bbox_to_anchor=(0, 0), borderaxespad=0,
-                       frameon=False, **kwargs)
+    kwargs.setdefault('frameon', False)
+    kwargs.setdefault('borderaxespad', 0)
+    legend = ax.legend(loc='lower left', bbox_to_anchor=(0, 0), **kwargs)
     legend.set_in_layout(False)
     undo = None
     try:
         if _place_legend(ax, legend, preferred):
             return legend
+        if ax not in ax.figure.axes:
+            raise ValueError('Enlarge the inset or use a shared legend outside it.')
         undo = _reserve_legend_row(ax, legend)
         if undo is not None and _place_legend(ax, legend, preferred):
             return legend
@@ -221,7 +316,16 @@ def data_legend(ax, *, preferred=(1, 1), **kwargs):
         raise
 
 
-def _tick_review(axes, renderer, pt_per_pixel):
+def _data_frames(ax):
+    """Group visible child axes with their parent, including nested insets."""
+    if ax.get_visible():
+        if ax.axison:
+            yield ax
+        for child in ax.child_axes:
+            yield from _data_frames(child)
+
+
+def _tick_review(axes, renderer, pt_per_pixel, record_label=None):
     """Check rendered tick boxes at print scale, including shared corners."""
     labels, issues = [], {}
 
@@ -253,6 +357,8 @@ def _tick_review(axes, renderer, pt_per_pixel):
                     box = label.get_window_extent(renderer)
                     if not np.isfinite(box.extents).all():
                         continue
+                    if record_label is not None:
+                        record_label(ax, label, box)
                     tag = f'axes[{i}] {side} {label.get_text()}'
                     labels.append((box, tag))
                     if frame is not None:
@@ -271,6 +377,27 @@ def _tick_review(axes, renderer, pt_per_pixel):
                 check('tick_overlap', gap * pt_per_pixel, (other, tag))
         active.append((box, tag))
     return issues
+
+
+def _inset_line_overlap(axes, boxes):
+    """Screen native inset frames and tick labels against parent line strokes."""
+    from matplotlib.transforms import Bbox
+
+    for ax in axes:
+        regions = [Bbox.intersection(ax.bbox, box) for inset in ax.child_axes
+                   for box in boxes.get(inset, ())]
+        regions = [r for r in regions if r is not None]
+        if not regions:
+            continue
+        for line in ax.lines:
+            if (not line.get_visible() or line.get_linewidth() <= 0
+                    or line.get_linestyle() == 'None' or line.get_alpha() == 0):
+                continue
+            path = line.get_transform().transform_path(line.get_path())
+            half_width = ax.figure.dpi * line.get_linewidth() / 144
+            if any(path.intersects_bbox(r.padded(half_width), filled=False) for r in regions):
+                return True
+    return False
 
 
 def layout_report(fig, *, target_width_mm=None):
@@ -309,13 +436,9 @@ def layout_report(fig, *, target_width_mm=None):
             if rect.width > 0 and rect.height > 0 and np.isfinite(rect.extents).all():
                 group.append(rect)
 
-    panel_area = 0.
-    tick_axes = []
-    for ax in fig.axes:
-        if not ax.get_visible() or not ax.axison:
-            continue
+    def measure_frame(ax, parts):
         tick_axes.append(ax)
-        parts = [ax.bbox]
+        parts.append(ax.bbox)
         box = ax.get_tightbbox(renderer)
         if box is not None:
             parts.append(box)
@@ -326,21 +449,28 @@ def layout_report(fig, *, target_width_mm=None):
                 visible_text(t)
         for axis in (ax.xaxis, ax.yaxis):
             if axis.get_visible():
-                for t in [axis.label, axis.offsetText, *axis.get_ticklabels()]:
-                    visible_text(t)
+                visible_text(axis.label)
+                visible_text(axis.offsetText)
+                # Rectilinear labels are measured below, after excluding
+                # ticks outside the actual view (common on zoomed spectra).
+                if ax.name != 'rectilinear':
+                    for t in axis.get_ticklabels(which='both'):
+                        visible_text(t)
         for t in [ax.title, *ax.texts]:
             visible_text(t)
-        for inset in ax.child_axes:
-            if inset.get_visible() and inset.axison:
-                tick_axes.append(inset)
-                child_box = inset.get_tightbbox(renderer)
-                if child_box is not None:
-                    parts.append(child_box)
-                for t in [inset.title, inset.xaxis.label, inset.yaxis.label, *inset.texts,
-                          *inset.get_xticklabels(), *inset.get_yticklabels()]:
-                    visible_text(t)
+
+    panel_area = 0.
+    tick_axes = []
+    for ax in fig.axes:
+        parts = []
+        for frame in _data_frames(ax):
+            measure_frame(frame, parts)
+        if not parts:
+            continue
         tight = Bbox.union(parts)
         boxes.append(tight)
+        if not ax.axison:
+            continue  # A schematic can contain a quantitative inset.
         # A scale occupies real gutter space but is not another data frame.
         panels.append((ax.bbox, tight))
         if ax.get_label() != '<colorbar>' and getattr(ax, '_colorbar', None) is None:
@@ -362,6 +492,18 @@ def layout_report(fig, *, target_width_mm=None):
         flags.add('clipped')
     if (margins > limit).any():
         flags.add('outer_space')
+    inset_boxes = {child: [child.bbox] for ax in tick_axes for child in ax.child_axes
+                   if child.get_visible() and child.axison and min(child.bbox.size) > 1}
+
+    def record_label(ax, label, box):
+        visible_text(label)
+        if ax in inset_boxes:
+            inset_boxes[ax].append(box)
+
+    tick_issues = _tick_review(tick_axes, renderer, 72 * scale / fig.dpi, record_label)
+    flags.update(tick_issues)
+    if inset_boxes and _inset_line_overlap(tick_axes, inset_boxes):
+        flags.add('inset_line_overlap')
     if sizes and min(sizes) < 8:
         flags.add('small_text')
 
@@ -384,8 +526,6 @@ def layout_report(fig, *, target_width_mm=None):
         flags.add('panel_gap')
     if gaps and min(gaps) < -.1:
         flags.add('panel_overlap')
-    tick_issues = _tick_review(tick_axes, renderer, 72 * scale / fig.dpi)
-    flags.update(tick_issues)
     return dict(width_mm=float(width * scale), height_mm=float(height * scale),
                 tick_issues=tick_issues,
                 margins_mm={k: round(float(v), 2) for k, v in zip(('left','right','bottom','top'), margins)},
@@ -396,13 +536,14 @@ def layout_report(fig, *, target_width_mm=None):
 
 def export(fig, stem, formats=('pdf', 'png'), dpi=600, *, review=True, target_width_mm=None):
     """Preserve physical canvas. No bbox_inches='tight' (would change width).
-    PDF: embedded TrueType text + vector paths; artist rasterization is explicit.
+    PDF: native font embedding + vector paths; artist rasterization is explicit.
+    Check fonts separately when using external TeX.
     PNG: entire figure raster. EPS optionally supported for opaque artwork;
     transparency must be resolved deliberately before EPS export.
     The optional review measures ordinary data axes at target_width_mm.
     For composite drawings inspect the entire drawing and use review=False.
     """
-    if review and any(ax.axison and ax.has_data() for ax in fig.axes):
+    if review and any(frame.has_data() for ax in fig.axes for frame in _data_frames(ax)):
         report = layout_report(fig, target_width_mm=target_width_mm)
         if report['flags']:
             import warnings

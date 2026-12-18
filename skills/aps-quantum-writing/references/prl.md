@@ -1,5 +1,7 @@
 # PRL: bring the central result into view for a broad physics readership
 
+For current requirements read the [2026-12-16 journal check](paper-studies/official-a.md) and [submission matrix](aps-format.md). Dated examples below illustrate writing choices.
+
 ## Abstract focus
 
 For a Letter, give a general physics reader the physical question, the decisive idea or test, and what it established in the stated regime. Either the finding or its motivation can open. Preserve separate observables when they answer distinct questions, such as efficiency for weak optical pulses and fidelity for encoded qubits. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).

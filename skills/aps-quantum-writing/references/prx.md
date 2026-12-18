@@ -1,5 +1,7 @@
 # Physical Review X: carry an important new insight through multiple layers of evidence
 
+For current requirements read the [2026-12-16 journal check](paper-studies/official-b.md) and [submission matrix](aps-format.md). Dated examples below illustrate writing choices.
+
 ## Abstract focus
 
 Identify the judgment made possible by the combined evidence. Keep an observed feature, a model-based interpretation and any tentative implication distinct. Give the technical answer in the abstract and prepare the journal's Popular Summary separately. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).
@@ -26,7 +28,7 @@ Lead the closing passage with the physical judgment the evidence changes. Explai
 
 Use spatial placement to express scientific correspondence: put components beside their diagnostic quantities, give mathematical branches their actual decision criteria, and place theoretical predictions beside the results that test them. In multilayer mechanisms or computational workflows, retain object transformations, fixed versus updated states, and real connections. Schematics and data panels can coexist when they explain the same conclusion.
 
-Otherwise follow the general [FIGURES branch](branch-figures.md), including readability at the final column width. Compact y-axis-side spacing, centered bottom labels, and approximately square ordinary data panels are configurable working defaults. Dense layouts in examples are not journal-wide requirements.
+Follow the [FIGURES branch](branch-figures.md). Choose the detail and proportions that let readers follow the physics across fields. Check readability at the final column width.
 
 ## Basis
 

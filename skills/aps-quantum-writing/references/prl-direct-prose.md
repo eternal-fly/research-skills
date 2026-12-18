@@ -122,6 +122,8 @@ After: "Independent local-response tests give a low mean target-wise error for a
 
 ## Final manuscript pass
 
+Read across sections for recurring validation language. Keep a method where it explains access to the phenomenon and the quantitative qualification that limits the interpretation. Consolidate recurring convergence, implementation agreement and tolerance details in the actual supporting section. Rebuild missing transitions and check the [argument without graphics](argument-and-paragraphs.md#revise-a-validation-led-draft).
+
 Read the ending in context. A sentence such as “This opens a route to universal calibration” can reintroduce an untested generalization without a single negative word. If deleting it leaves the physical answer complete, stop there. If it also contains a necessary assumption, attach that assumption to the finding. Apply the same check in captions and supporting material. Read an observed null or a counterexample for its scientific meaning and keep it.
 
 Confirm that actual approximations, simulation or experiment status, tested sizes, measurement uncertainty, citation keys, and genuine negative findings remain intact. A word search is only a review aid. Keep a necessary process-status report or a request for an indispensable missing input outside the manuscript; this editorial rule never turns an unexecuted validation into a passed test.
