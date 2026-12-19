@@ -1,6 +1,6 @@
 # Ideas for illustrating quantum physics
 
-Use these examples to explore the paper's [central question](branch-figures.md). A recipe suggests a physical relationship and the evidence that would support it. Adapt the view to your material or invent a better one. No fixed layout, panel roles or additional study is implied.
+Use these examples to explore the paper's [central question](branch-figures.md). A recipe suggests a physical relationship and the evidence that would support it. Adapt the view to your material or invent a better one. No recipe dictates the layout or panel roles. For the selected question, [compute the needed observables and controls](mechanism-evidence.md#develop-the-evidence-the-argument-needs) within scope.
 
 ## Task routes
 

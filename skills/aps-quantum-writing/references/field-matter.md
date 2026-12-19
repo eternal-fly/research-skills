@@ -2,6 +2,8 @@
 
 What ties the feature in the observable to a structure, a state or its coupling to a probe? The most visible feature and the one that changes can be different.
 
+For a profile beside a field, inspect [the localized state](#where-the-in-gap-state-lives). For a set of related cuts, inspect [the correlation length](#correlation-length-along-three-cuts). For repeated comparisons on the same coordinates, inspect [the two regimes](#two-relaxation-regimes). Check the original float span in the [sequence ledger](sequence-studies.md) if available. A crop alone cannot tell you the insertion width. For an executable comparison, try [the same spectra at two widths](paper-composition.md).
+
 ## From a disordered lattice to a local bond rule
 
 ![From a disordered lattice to a local bond rule](../assets/fields/matter/from-a-disordered-lattice-to-a-local-bond-rule.png)

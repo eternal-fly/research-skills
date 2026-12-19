@@ -4,7 +4,9 @@ Start with [what the reader should be able to see](branch-figures.md). Use this 
 
 ## Allocate the page
 
-Give the physics that matters to the paper room to unfold. If an average hides two populations moving in opposite directions, show the resolved motion where available. If rescaling reveals a common law across systems, the collapse may deserve the largest panel. Both the original and transformed views can be valuable.
+[Verify the need for each panel](branch-figures.md#does-this-panel-need-a-figure). A numerical distinction can remain in the main argument even if the supporting values move to a table.
+
+Give the physics that matters to the paper room to unfold. If an average hides two populations moving in opposite directions, [recover or compute the separate contributions](mechanism-evidence.md#develop-the-evidence-the-argument-needs) and show how they combine. If rescaling reveals a common law across systems, the collapse may deserve the largest panel. Both the original and transformed views can be valuable.
 
 Use the actual coordinates, units, sample support and matched conditions. Time step and physical time usually answer different questions. A marked cut on a map can connect a local event to a wider parameter range. Preserve crossovers, saturation, failed regimes and uncertainty where they matter. A plot can make an explanation intelligible. Establishing its cause requires evidence that distinguishes it from alternatives.
 
@@ -22,11 +24,11 @@ For example, two certified deterministic intervals [0.68, 0.72] and [0.56, 0.60]
 |---|---|---|
 | Where does a phase, response or algorithmic benefit survive? | Two independent controls sampled jointly. Use a common-scale field, a baseline or paired difference and targeted cuts at the contrasting regimes. Identify finite-size pseudocritical contours. | Heatmap from two unrelated marginal scans, filled holes, every pixel called a phase, or different color limits masquerading as improvement. |
 | How does response change with time, field, noise, distance or budget? | Ordered trace on actual x, separate branches if hysteretic. Break at missing segments or jumps. Put theory, baseline or threshold on the same coordinates when meaningful. | Connecting solver settings, categories, unrelated models or eigenstates. Every computed sample need not be a marker. |
-| Which states carry weight or which events matter? | Stick spectra, resolved positions, discrete witness, event raster, counts or survival curve. Pair with shared-coordinate character or selection rules. | Smooth density implying a continuum or connecting peaks with a fictitious dispersion. |
+| Which states carry weight or which events matter? | Show the change in occupancy, intensity or spatial pattern against a shared physical coordinate. Preserve state identity, resolution and selection rules. | A catalog of isolated values, an invented continuum or an unsupported connection between peaks. |
 | What is typical, heavy-tailed, multimodal or risky? | Paired raw differences, ECDF, survival, quantiles, box, violin or split violin depending on the sampling design. Show denominator and failures. | Kernel density reconstructed from a mean and interval, or a mean bar concealing bimodality. |
 | Which method wins at usable cost? | Matched performance versus total budget, failure fraction versus load, or a cost–quality frontier of realizable options. Condition on access model and tuning budget. | Decorative fit through unordered architectures, exclusion of failed runs, or claiming efficiency from performance alone. |
 | Which step makes a protocol possible? | Map physical operations to observable, estimator and validation. Place an exact limit or counterexample near the step it constrains. | A generic pipeline and a precision panel that together omit the inference. |
-| Which magnitudes, signs or limits must be retrievable? | Aligned table with units and signs. If cancellations are the result, a zero-centered comparison or signed stack with well-defined additivity. | A separate bar for each printed number, a clipped baseline or stacking incompatible normalizations. |
+| Which magnitudes, signs or limits must be retrievable? | An aligned table with units and signs, or a short equation for a sum. When cancellation is central, show how the opposing terms vary with the physical coordinate that controls it. | Drawing a sequence of arithmetic operations as if it were a physical process, or comparing incompatible normalizations. |
 | Is calibration, exclusion or coverage the result? | Nominal versus empirical coverage, calibration curve, uncertainty budget by cause, matched contrasts with a decision line or simultaneous band where justified. | A stand-alone confidence chart merely because intervals are available. |
 
 ### Physical and algorithmic scope

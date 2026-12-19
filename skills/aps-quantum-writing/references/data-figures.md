@@ -2,16 +2,18 @@
 
 Choose the [evidence](evidence-display.md) from the scientific question. Combine marks, scales, color and layout freely, or develop another representation that better reveals the relationship. Use real coordinates, sampling units, transformations and normalization. The [color guide](color-and-layout.md), [case comparisons](color-evidence.md), [frame and legend options](figure-style.md#data-frames-and-legend-placement) and [worked plots](worked-plots.md) are optional. The 178 mm gallery pages are teaching sheets.
 
+[Choose between a graphic and its compact numerical equivalent](branch-figures.md#does-this-panel-need-a-figure) before using this catalog. The availability of a plotting function is independent of the need for a main panel.
+
 ## When to show individual points
 
-Keep individual coordinates when they expose a relationship, such as a paired change, an influential residual or a sign reversal near a threshold. Even a handful of observations may suffice. If aggregation preserves the question, a summary can be clearer. Check for important exceptions and preserve the actual sampling support.
+First [identify and obtain the observations](branch-figures.md#choose-by-the-physical-question) that distinguish the physical explanations. Use a scatter when individual pairings, exceptional points or group structure carry the finding. Use a line when its evolution conveys the physical result. If either would reduce the phenomenon to a summary metric, give priority to the observation that explains it. Do not fabricate a field by smoothing scattered values.
 
 | What the reader needs to compare | Suitable display |
 |---|---|
 | Shape or spread within groups | With enough independent observations of a continuous quantity to resolve the shape, use a violin or half-violin. Its width shows estimated density at that value. Give group sizes and use comparable smoothing and width normalization. For sparse or heavily tied values, use empirical cumulative steps, counts at the observed levels or a small table. A mean, error bar or bound alone supplies no distribution. |
-| Change along time or a physical control | Use a line for an ordered series when connections are meaningful. Keep gaps visible. A known pair may be joined to show its change. Two isolated settings alone do not establish the intervening response. |
-| Totals, magnitudes or threshold fractions across categories | Use bars from a meaningful zero. For fractions show the count and denominator for each group and follow the stated rule for values tied at the threshold. On a measurement-scale plot, retain the threshold line and the specific estimates being compared with it. |
-| A few estimates, intervals or limits | A table can preserve exact values. Aligned ranges can show where estimates cross zero or a threshold. A mark within each range identifies the estimate. Define the interval, label any one-sided bound separately, and preserve units and the direction of the inequality. |
+| Change along time or a physical control | Preserve the coordinate on which the change occurs. A trajectory can suffice if it shows the decisive behavior. If an endpoint obscures the evolution, compute the relevant control range and show the resolved change. |
+| Totals, magnitudes or threshold fractions across categories | Default to a table for exact values and arithmetic. A graphic is useful if a pattern across conditions matters and would be hard to see in that table. Use a meaningful zero for lengths. Give the denominator for fractions and the rule for ties at a threshold. |
+| A few estimates, intervals or limits | Use prose or a table, with units and coverage. Retain a graphic when variation in the intervals changes the physical inference across conditions. Distinguish upper and lower limits from two-sided intervals. |
 
 ## Visual forms
 

@@ -18,7 +18,7 @@ Support: [PRL_003](../evidence/quantum-figure-review/sources.md#prl-003), [PRL_0
 
 Begin with the energy, momentum, frequency or time range carrying the effect. Couple the structure or microscopic path to the spectrum or dynamical observable. At fixed conditions align peaks, state character, transition amplitudes and competing branches by a common coordinate. Use distinct labels for different experiments or cluster geometries. A response at fixed eigenstates after subtracting a current term differs from recomputing the eigenstates after changing a coupling. Show the distinction when it matters.
 
-Read the line shape before fitting or integrating it if the mechanism concerns peak transfer. For genuinely discrete states show sticks, or state the broadening model and resolution. Use ordered offset spectra or a common-scale map only when supported by scans. A table of integrated windows cannot determine a frequency-resolved spectrum. See [physical representations and a worked decision](physical-study.md).
+Read the line shape before fitting or integrating it if the mechanism concerns peak transfer. For discrete states, preserve their positions and strengths. Use a figure when it reveals a meaningful relationship. Tabulate simple inventories. State any broadening model and resolution. When spectral evolution matters, [compute the missing response over the relevant range](mechanism-evidence.md#develop-the-evidence-the-argument-needs). Use ordered offset spectra or a common-scale map when the scan supports it. A table of integrated windows cannot determine a frequency-resolved spectrum. See [physical representations and a worked decision](physical-study.md).
 
 ## Phase identification and universality
 

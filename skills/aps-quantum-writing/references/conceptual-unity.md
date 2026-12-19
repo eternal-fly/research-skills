@@ -18,7 +18,7 @@ Compare prior work at the level of the specific question, assumptions/access mod
 
 The value of a toy or oracle model depends on what it reveals, whether its key structure explains the target problem, and within which model its conclusions hold. If an advantage depends on special access, compare the actual tasks and resources. When Grover search, amplitude amplification, or concentration inequalities are used, distinguish direct substitution into a standard tool from a nontrivial new construction, tight bound, implementable scheme, or physical insight. Neither dismiss a contribution automatically because its tools are familiar nor present a tool's name as the contribution.
 
-When gaps remain, first recover the explanatory link from the current results. Prioritize what changes or clarifies the central answer within its scope. Narrative alone can improve the presentation of an existing scientific relationship. Propose a connecting theorem only if it is scientifically necessary, supported by the materials, and genuinely provable. Do not invent a dependency, theorem, or causal conclusion to create an appearance of unity.
+When gaps remain, identify what could establish the explanatory link. Check existing results and [obtain missing evidence](mechanism-evidence.md#develop-the-evidence-the-argument-needs) within scope. Prioritize what changes or clarifies the central answer within its scope. Narrative alone can improve the presentation of an existing scientific relationship. Propose a connecting theorem only if it is scientifically necessary, supported by the materials, and genuinely provable. Do not invent a dependency, theorem, or causal conclusion to create an appearance of unity.
 
 ## The brief assessment delivered with a complete manuscript
 

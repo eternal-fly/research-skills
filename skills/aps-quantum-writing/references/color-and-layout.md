@@ -8,6 +8,8 @@ Start from what the reader needs to see. The same data might call for contrast b
 
 Preserve the meaning of a visual cue across related views. If color identifies a species, stroke or local labels might distinguish theory and observation. Distinct phases can use named regions. A continuous order parameter may instead call for a calibrated scale. The phase of a complex amplitude has periodicity of its own.
 
+Check the reverse direction too. If two familiar hues represent two carriers in one panel, do not silently reassign that same pair to two models in its neighbor. Keep the carriers as the color key or change the model encoding to position, direct labels, line pattern or a neutral reference with one accent. A signed field can use an independent calibrated colorbar. Keep shared magnitude scales and meaningful open or filled states intact.
+
 When a detail is hard to distinguish, try a different mapping while holding the data and their transformations fixed. Check that weak features, nulls, failures, missing samples and counterexamples remain visible. Check the finished plot against the values, caption and units. No fixed number of alternatives or written comparison is expected.
 
 ## Select a route
@@ -54,7 +56,7 @@ import matplotlib.pyplot as plt
 
 roles = list(physical_roles)  # Defined from the scientific comparison.
 choices = options(task, len(roles))
-with style(task=task, palette=chosen, roles=roles, marks=mark_policy) as key:
+with style(preset="paper", task=task, palette=chosen, roles=roles, marks=mark_policy) as key:
     fig, ax = plt.subplots(figsize=size(journal, width_mm, height_mm), layout="constrained")
     for role in roles:
         # Use only when position on these coordinates serves the inference.

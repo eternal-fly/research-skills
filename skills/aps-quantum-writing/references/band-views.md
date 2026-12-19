@@ -2,11 +2,11 @@
 
 Use this route when branch location, wave-function character or momentum-space connectivity could distinguish explanations. Choose the view that resolves the ambiguity. A dispersion alone can locate an avoided crossing. A statement about orbital exchange also needs wave functions or equivalent projectors. A claim about what survives away from a symmetry line needs independent momentum coverage.
 
-Use the following options only when this relationship belongs to the current claim. [Start with the existing record](mechanism-evidence.md#start-inside-the-study). A recipe describes how to resolve a specific ambiguity. It does not add a new study to a figure request.
+[Plan the physical evidence and compute what is missing](mechanism-evidence.md#develop-the-evidence-the-argument-needs) within the study. Compute the momentum range and state information needed to test the claim. A high-symmetry path cannot establish a global minimum if off-path extrema are possible. The examples below are optional.
 
 ## Decide what to compute
 
-| Reader's question | Next calculation if the saved data are insufficient | Physical comparison |
+| Reader's question | Calculation that could resolve it | Physical comparison |
 |---|---|---|
 | Is the apparent splitting resolved? | Locate the candidate crossing, evaluate both branches on a finer local path and follow any displacement off that path. | Compare the local minimum separation with a symmetry-allowed control in the same cell. Distinguish direct splitting from an indirect gap. |
 | Which states mix? | Recover eigenvectors and a defined projection metric. At crossings examine overlaps or degenerate subspaces. | Follow the same projector on both sides of the feature and compare to the unmixed limit. |

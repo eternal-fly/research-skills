@@ -3,6 +3,7 @@ Use at FINAL physical width; do not shrink a completed figure to fit.
 Requires Matplotlib. Data selection, fitting and uncertainty remain caller-owned.
 """
 from contextlib import contextmanager
+from contextvars import ContextVar
 from pathlib import Path
 import json
 import matplotlib as mpl
@@ -102,11 +103,35 @@ CLASSIC_RC = {
 }
 
 
+_paper_active = ContextVar("aps_paper_active", default=False)
+
+# Private defaults for new manuscript plots. Legacy callers retain their style.
+PAPER_RC = {
+    **CLASSIC_RC,
+    'font.family': 'STIXGeneral', 'mathtext.fontset': 'stix',
+    'font.size': 9.6, 'axes.labelsize': 9.95, 'axes.titlesize': 9.95,
+    'xtick.labelsize': 9.25, 'ytick.labelsize': 9.25, 'legend.fontsize': 9.25,
+    'legend.handlelength': 1.95, 'legend.handletextpad': .45,
+    'legend.columnspacing': 1.05, 'legend.numpoints': 1, 'legend.markerscale': 1.,
+    'legend.frameon': False, 'legend.labelspacing': .32,
+    'xtick.major.pad': 7.0, 'ytick.major.pad': 3.8, 'axes.labelpad': 2.3,
+    'xtick.minor.pad': 7.0, 'ytick.minor.pad': 3.8,
+    'axes.linewidth': .66, 'lines.linewidth': 1.12, 'lines.markersize': 3.85,
+    'lines.markerfacecolor': 'auto', 'markers.fillstyle': 'full',
+    'scatter.marker': 'o', 'lines.solid_capstyle': 'round',
+    'axes.edgecolor': '#101720', 'text.color': '#101720',
+    'xtick.color': '#101720', 'ytick.color': '#101720', 'axes.labelcolor': '#101720',
+    'axes.prop_cycle': cycler(color=['#172937', '#146D70', '#9D452C', '#69538F']),
+}
+
+
 @contextmanager
 def style(*, task=None, palette=None, roles=None, marks="line", preset="legacy",
           font_family=None, mathtext_fontset=None, usetex=False, rc=None):
     """Pass the yielded role styles to ax.plot across panels.
 
+    Use preset="paper" for new work at final size (STIX and fine full frames).
+    For semantic pairs choose the palette according to the physical identities.
     Named line palettes support marks="line", "samples" or "points".
     Empty arguments replay v1.5. preset="classic" selects matching serif
     text and math with inward major and minor ticks on all four sides.
@@ -118,15 +143,17 @@ def style(*, task=None, palette=None, roles=None, marks="line", preset="legacy",
     arguments without named roles for unrestricted styling.
     """
     config, keys = ({} if preset == "native" else dict(RC)), None
-    if preset == "classic":
+    if preset == "paper":
+        config.update(PAPER_RC)
+    elif preset == "classic":
         config.update(CLASSIC_RC)
     elif preset not in ("legacy", "native"):
-        raise ValueError("Choose preset='legacy', 'classic' or 'native'")
+        raise ValueError("Choose preset='paper', 'legacy', 'classic' or 'native'")
     if not isinstance(usetex, bool):
         raise ValueError("usetex must be True or False")
     if usetex:
         config["text.usetex"] = True
-        config["font.family"] = "serif" if preset == "classic" else "sans-serif"
+        config["font.family"] = "serif" if preset in ("classic", "paper") else "sans-serif"
     if font_family is not None:
         config["font.family"] = font_family
     if mathtext_fontset is not None:
@@ -151,7 +178,11 @@ def style(*, task=None, palette=None, roles=None, marks="line", preset="legacy",
     if rc is not None:
         config.update(rc)
     with mpl.rc_context(config):
-        yield keys
+        token = _paper_active.set(preset == "paper")
+        try:
+            yield keys
+        finally:
+            _paper_active.reset(token)
 
 
 def size(journal, width_mm=None, height_mm=None):
@@ -177,10 +208,13 @@ def width_trials(journal, *, column_mm, text_mm, stack_height_mm, wide_height_mm
     return {"single": narrow, "double": wide}
 
 
-def panel(ax, letter):
+def panel(ax, letter, *, x=.025, y=.97, **kwargs):
     """Place panel label inside reserved upper-left whitespace; check overlap."""
-    return ax.text(.025, .97, f'({letter})', transform=ax.transAxes,
-                   va='top', ha='left', fontsize=8.5, fontweight='bold')
+    options = dict(va='top', ha='left', fontsize=8.5, fontweight='bold')
+    if _paper_active.get():
+        options.update(fontsize=9.45, fontfamily='DejaVu Sans')
+    options.update(kwargs)
+    return ax.text(x, y, f'({letter})', transform=ax.transAxes, **options)
 
 
 def _legend_space(ax, legend, renderer, width, height):
@@ -230,7 +264,7 @@ def _legend_space(ax, legend, renderer, width, height):
     return columns, rows
 
 
-def _place_legend(ax, legend, preferred):
+def _place_legend(ax, legend, preferred, *, inside_only=False):
     fig = ax.figure.canvas.figure
     fig.draw_without_rendering()
     renderer = RendererAgg(fig.bbox.width, fig.bbox.height, fig.dpi)
@@ -244,6 +278,8 @@ def _place_legend(ax, legend, preferred):
         x, y = x[inside], y[inside]
         target = box.p0 + np.asarray(preferred) * (box.size - [width, height])
         transform = ax.transAxes
+    elif inside_only:
+        return False
     else:
         tight = ax.get_tightbbox(renderer, bbox_extra_artists=[])
         outside = (x + width <= tight.x0) | (x >= tight.x1) | (y + height <= tight.y0) | (y >= tight.y1)
@@ -280,7 +316,7 @@ def _reserve_legend_row(ax, legend):
     return None
 
 
-def data_legend(ax, *, preferred=(1, 1), **kwargs):
+def data_legend(ax, *, preferred=(1, 1), inside_only=False, **kwargs):
     """Place a frameless key inside first, after all artists and layout.
 
     preferred is a point in axes fractions, e.g. (1, 0) for lower right.
@@ -290,18 +326,55 @@ def data_legend(ax, *, preferred=(1, 1), **kwargs):
     no room left, allocate a gutter and retry. Ordinary legend options such as
     handles, labels, ncols and fontsize pass through. Explicit loc or
     bbox_to_anchor uses Matplotlib placement without an automatic search.
+
+    With the paper preset or ncols='auto', try a stack and then wider keys
+    before using exterior space. An explicit column count takes priority.
+    inside_only=True never reallocates axes
+    or puts a key outside. It raises ValueError when no internal key fits.
+    The two options apply only to automatic placement.
     """
-    if "loc" in kwargs or "bbox_to_anchor" in kwargs or "bbox_transform" in kwargs:
+    auto = kwargs.get('ncols') == 'auto'
+    if any(k in kwargs for k in ('loc', 'bbox_to_anchor', 'bbox_transform')):
+        if auto or inside_only:
+            raise ValueError("Use automatic placement or supply an explicit anchor, not both.")
         return ax.legend(**kwargs)
+    if _paper_active.get() and 'ncol' not in kwargs and 'ncols' not in kwargs:
+        auto = True
+    if auto:
+        if 'ncol' in kwargs:
+            raise ValueError("Use either ncols='auto' or an explicit ncol.")
+        # A supplied iterator must give the same artists on every attempt.
+        for k in ('handles', 'labels'):
+            if kwargs.get(k) is not None:
+                kwargs[k] = list(kwargs[k])
+        kwargs['ncols'] = 1
     previous = ax.get_legend()
     kwargs.setdefault('frameon', False)
     kwargs.setdefault('borderaxespad', 0)
-    legend = ax.legend(loc='lower left', bbox_to_anchor=(0, 0), **kwargs)
-    legend.set_in_layout(False)
+
+    def make_key(options):
+        key = ax.legend(loc='lower left', bbox_to_anchor=(0, 0), **options)
+        key.set_in_layout(False)
+        return key
+
+    legend = make_key(kwargs)
     undo = None
     try:
-        if _place_legend(ax, legend, preferred):
+        if _place_legend(ax, legend, preferred, inside_only=auto or inside_only):
             return legend
+        if auto:
+            # Test different layouts using unchanged handles and printed type.
+            count = len(legend.get_texts())
+            for n in range(2, count + 1):
+                legend = make_key(dict(kwargs, ncols=n))
+                if _place_legend(ax, legend, preferred, inside_only=True):
+                    return legend
+        if inside_only:
+            raise ValueError('No clear space inside the frame. Use a shared key or reflow the panel.')
+        if auto:
+            legend = make_key(kwargs)
+            if _place_legend(ax, legend, preferred):
+                return legend
         if ax not in ax.figure.axes:
             raise ValueError('Enlarge the inset or use a shared legend outside it.')
         undo = _reserve_legend_row(ax, legend)
@@ -400,11 +473,69 @@ def _inset_line_overlap(axes, boxes):
     return False
 
 
-def layout_report(fig, *, target_width_mm=None):
+def _label_conflicts(axes, renderer, pt_per_pixel):
+    """Flag text over visible traces or point symbols after drawing.
+
+    The area of an annotation's text excludes its arrow. Check custom marks,
+    filled regions, legend content and dash gaps visually. Explicit marker
+    subsampling falls back to the stroke check rather than guessing its indices.
+    """
+    from matplotlib.collections import PathCollection
+    from matplotlib.text import Text
+    from matplotlib.transforms import Bbox
+
+    def hits(points, box, pad):
+        if not len(points):
+            return False
+        x, y = np.ma.filled(points, np.nan).T
+        return bool(np.any((x >= box.x0-pad) & (x <= box.x1+pad) &
+                           (y >= box.y0-pad) & (y <= box.y1+pad)))
+
+    def visible(artist):
+        return artist.get_visible() and artist.get_alpha() != 0
+
+    out = []
+    for i, ax in enumerate(axes):
+        for t in ax.texts:
+            if not visible(t) or not t.get_text().strip():
+                continue
+            text_box = Text.get_window_extent(t, renderer)
+            box = Bbox.intersection(ax.bbox, text_box.padded(.45 / pt_per_pixel))
+            if box is None or not np.isfinite(box.extents).all():
+                continue
+            for line in ax.lines:
+                if not visible(line):
+                    continue
+                path = line.get_transform().transform_path(line.get_path())
+                stroke = (line.get_linestyle() != "None" and line.get_linewidth() > 0
+                          and path.intersects_bbox(box.padded(.5*line.get_linewidth()/pt_per_pixel),
+                                                   filled=False))
+                marks = (line.get_marker() not in (None, 'None', '', ' ')
+                         and line.get_markevery() is None and line.get_markersize() > 0
+                         and hits(path.vertices, box, .5*line.get_markersize()/pt_per_pixel))
+                if stroke or marks:
+                    out.append(dict(axes=i, text=t.get_text(), kind='line' if stroke else 'marker'))
+                    break
+            else:
+                for artist in ax.collections:
+                    if not isinstance(artist, PathCollection) or not visible(artist):
+                        continue
+                    sizes = artist.get_sizes()
+                    xy = artist.get_offset_transform().transform(artist.get_offsets())
+                    if len(sizes) and len(sizes) in (1, len(xy)) and hits(
+                            xy, box, .5*np.sqrt(np.maximum(0, sizes))/pt_per_pixel):
+                        out.append(dict(axes=i, text=t.get_text(), kind='scatter'))
+                        break
+    return out
+
+
+def layout_report(fig, *, target_width_mm=None, check_labels=None):
     """Measure the final data layout without cropping or rescaling the artwork.
 
     Flags are review prompts for ordinary data plots. The printed point-size
     range is not a measurement of glyph outlines. Check math and insets visually.
+    Inside the paper preset, check text against plotted paths and sampled marks.
+    Pass check_labels=True to request this check with an existing external style.
     """
     from matplotlib.transforms import Bbox
 
@@ -472,8 +603,9 @@ def layout_report(fig, *, target_width_mm=None):
         if not ax.axison:
             continue  # A schematic can contain a quantitative inset.
         # A scale occupies real gutter space but is not another data frame.
-        panels.append((ax.bbox, tight))
-        if ax.get_label() != '<colorbar>' and getattr(ax, '_colorbar', None) is None:
+        is_scale = ax.get_label() == '<colorbar>' or getattr(ax, '_colorbar', None) is not None
+        panels.append((ax.bbox, tight, is_scale))
+        if not is_scale:
             panel_area += np.prod(ax.bbox.size)
     for artist in [*fig.texts, *fig.legends]:
         include(artist, boxes)
@@ -502,6 +634,14 @@ def layout_report(fig, *, target_width_mm=None):
 
     tick_issues = _tick_review(tick_axes, renderer, 72 * scale / fig.dpi, record_label)
     flags.update(tick_issues)
+    extra = {}
+    if check_labels is None:
+        check_labels = _paper_active.get()
+    if check_labels:
+        conflicts = _label_conflicts(tick_axes, renderer, 72 * scale / fig.dpi)
+        extra["label_conflicts"] = conflicts
+        if conflicts:
+            flags.add("label_on_data")
     if inset_boxes and _inset_line_overlap(tick_axes, inset_boxes):
         flags.add('inset_line_overlap')
     if sizes and min(sizes) < 8:
@@ -509,25 +649,31 @@ def layout_report(fig, *, target_width_mm=None):
 
     # In each row / column, measure the nearest neighbour with substantial overlap
     # on the other axis. Count the clearance left after ticks and titles.
-    gaps = []
-    for frame, decorated in panels:
+    gaps, panel_gaps = [], []
+    for frame, decorated, is_scale in panels:
         for dim in (0, 1):
             other = 1 - dim
             near = []
-            for candidate, bounds in panels:
+            for candidate, bounds, other_scale in panels:
                 span = min(frame.p1[other], candidate.p1[other]) - max(frame.p0[other], candidate.p0[other])
                 if span < .5 * min(frame.size[other], candidate.size[other]):
                     continue
                 if candidate.p0[dim] >= frame.p1[dim] - .01:
-                    near.append((candidate.p0[dim], bounds.p0[dim] - decorated.p1[dim]))
+                    near.append((candidate.p0[dim], bounds.p0[dim] - decorated.p1[dim],
+                                 is_scale and other_scale))
             if near:
-                gaps.append(min(near)[1] * mm)
-    if gaps and max(gaps) > 7:
+                _, distance, between_scales = min(near)
+                # Two short scales can sit far apart above adjacent plots.
+                # Their clearance still matters for collisions and tick labels.
+                gaps.append(distance * mm)
+                if not between_scales:
+                    panel_gaps.append(distance * mm)
+    if panel_gaps and max(panel_gaps) > 7:
         flags.add('panel_gap')
     if gaps and min(gaps) < -.1:
         flags.add('panel_overlap')
     return dict(width_mm=float(width * scale), height_mm=float(height * scale),
-                tick_issues=tick_issues,
+                tick_issues=tick_issues, **extra,
                 margins_mm={k: round(float(v), 2) for k, v in zip(('left','right','bottom','top'), margins)},
                 text_range_pt=[round(float(v), 2) for v in (min(sizes), max(sizes))] if sizes else [],
                 axes_area_fraction=round(float(panel_area / np.prod(fig.bbox.size)), 4),

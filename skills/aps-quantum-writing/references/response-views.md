@@ -1,8 +1,8 @@
 # Response laws, physical insets and phase boundaries
 
-Begin with the distinction the reader needs to resolve. A local dependence can matter more than the full range. A comparison at specified operating conditions may be sufficient. If the claim concerns an intervening change, recover the original dependence or derive it. Sample a missing region only if it is needed and authorized. Use the appropriate criterion to interpret an apparent change of regime. See [what the reader can decide](mechanism-evidence.md#what-can-the-reader-decide).
+Begin with the distinction the reader needs to resolve. A comparison of specified operating conditions can suffice for a claim about those conditions. If their evolution matters, cover the full relevant range and refine where the predictions diverge. Use the appropriate criterion to interpret an apparent change of regime. See [what the reader can decide](mechanism-evidence.md#what-can-the-reader-decide).
 
-Use the following options only when this relationship belongs to the current claim. [Start with the existing record](mechanism-evidence.md#start-inside-the-study). A recipe describes how to resolve a specific ambiguity. It does not add a new study to a figure request.
+[Plan the physical evidence and compute what is missing](mechanism-evidence.md#develop-the-evidence-the-argument-needs) within the study. Set the range from the physical scales and the comparison. Resolve changes inside the interval and check both sides of a proposed boundary before selecting representative points. The examples below are optional.
 
 Run `python scripts/demo_response.py --out examples` to reproduce two independent teaching figures at 86.46 × 81 mm as PDF and PNG. Both use `scripts/response_views.py`. Their observables, layout and model assumptions belong to these examples alone.
 

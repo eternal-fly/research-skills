@@ -6,9 +6,11 @@ Read the graphics alongside the paper's central argument. A check in the supplem
 
 Consider how a reader moves from one view to the next. A real-space pattern and a momentum-space feature may express the same order. Pointing out their correspondence can give the reader a physical picture that neither view offers alone. Preserve the [scope of the result](conceptual-unity.md).
 
-Follow the phenomenon through the [current evidence](mechanism-evidence.md#start-inside-the-study). Order comparisons by what the reader needs to understand next. Keep an exception next to the generalization it limits. Put a proposed mechanism close to the observation it explains. A later method or reliability section should not separate these solely because files were produced in that order. Trace each plot to its source arrays, measurements or defining equations. Keep matched conditions, uncertainty and relevant failures visible. Include unfavorable regimes when they bear on the claim.
+[Develop the evidence](mechanism-evidence.md#develop-the-evidence-the-argument-needs) for each central physical change. Order comparisons by what the reader needs to understand next. Keep an exception next to the generalization it limits. Put a proposed mechanism close to the observation it explains. A later method or reliability section should not separate these solely because files were produced in that order. Trace each plot to its source arrays, measurements or defining equations. Keep matched conditions, uncertainty and relevant failures visible. Include unfavorable regimes when they bear on the claim.
 
-Choose the medium for the reader's task. A figure can reveal dependence or structure. A table can preserve exact quantities. Routine checks generally belong in supporting material, while a dependence of operational error on physical parameters may be the discovery. State the interpretation and its scope in prose.
+Look across the set for repeated reductions. Many different final quantities may all have lost the same coordinate or competing process. [Restore it where the reader needs it](resolved-data.md). A central effect may be best served by one detailed comparison in place of several small summaries.
+
+Choose the medium for the reader's task. [Try replacing each panel](branch-figures.md#does-this-panel-need-a-figure) by its concise numerical equivalent. If the same physical relationship remains equally clear, use the shorter form. When a supporting table already contains the values, cite it once. Routine checks generally belong in supporting material, while a dependence of operational error on physical parameters may be the discovery. State the interpretation and its scope in prose.
 
 Let the order follow the science. An anomaly may precede the model. A workflow can appear when the operation first becomes essential. [Published sequences](sequence-studies.md) can suggest alternatives if the arrangement is unclear. Transfer useful relationships without inheriting another paper's panel counts, widths or subject matter.
 
@@ -39,6 +41,14 @@ Choose visual correspondences worth preserving across a page turn. A common iden
 For direct magnitude comparisons, keep units, normalization and limits comparable. Distinguish missing observations, clipping and zero. Local scales may expose shape differences when their meanings are explicit. Label changes that could lead to misreading.
 
 Inspect the finished figures at insertion size, looking for ambiguities at crossings, overlaps, sign changes and weak features. Check monochrome reproduction or color-vision simulations where color is important. A stroke change, direct label or separate panel can preserve the comparison.
+
+## Check the sequence against actual pages
+
+Compare the physical information conveyed by each candidate before comparing page layouts. After pruning, renumber panels, reflow the remaining artwork and verify captions, text references and table references. Keep an accepted composite together when it relates the phenomenon to its control. For changes of width begin with independently readable comparisons. Uniformity alone does not justify dismantling a useful figure.
+
+Check all figure thumbnails in reading order, then the real placements with captions. For a run of three or more wide floats or the same grid serving different tasks, compare the simplest figure at column width, keeping the same printed text and scientific limits. Also check whether the most coupled figure benefits from adjoining panels. Earlier user choices take priority. Retain a repeated layout when it makes a comparison easier. Avoid quotas.
+
+In the optional sequence JSON, `width`, `layout`, `why_width` and `colors` refer to actual figure choices. For a panel-level check supply `panel_colors` as a list of object-to-color mappings in reading order. Use stable role names and exact color strings. Reusing at least two colors for disjoint roles prompts an inspection. A local key or a deliberate reset can be described in `color_reason`. This check cannot see rasterized palettes or undeclared choices. A missing record never substitutes for reading the actual pages.
 
 ## Structured review when useful
 

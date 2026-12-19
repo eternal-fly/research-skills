@@ -31,6 +31,8 @@ Figure aspect ratios affect both length conversion and readability: a tall singl
 
 ## Choose the column width for each figure
 
+Apply the [new-figure width comparison](paper-composition.md) before deciding a two-column float. Retain the chosen printed text scale when moving between widths.
+
 - **Single-column `figure`:** normally insert at the actual `columnwidth`/`linewidth`. Approximately 85 mm is APS guidance for single-column artwork; the target template is authoritative. This format suits one clear relationship, a small group of shared-axis panels, or a compact control comparison.
 - **Two-column `figure*`:** use the actual `textwidth`. The package's 178 mm value is a configurable working default, not a uniform requirement across the journals. This format suits long axes, a main mechanism figure, or composite evidence requiring side-by-side comparison.
 - Draw at the final width first. Keep type sizes and line weights consistent between single- and two-column figures; different heights and aspect ratios are allowed. Recheck all text and markers after any later scaling.

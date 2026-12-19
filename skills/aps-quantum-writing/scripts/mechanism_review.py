@@ -61,26 +61,44 @@ def review_links(plan, *, ready=False):
     return problems
 
 
-def review_views(rows, *, strict=False):
-    """Review the main set as a whole. Preserve legacy plans and proof-only work."""
+def review_views(rows, *, strict=False, label="Main view"):
+    """Review declared main views individually. Never infer intent from a mark type."""
     errors, prompts = [], []
     advice = errors if strict else prompts
-    rows = [row for row in rows if isinstance(row, dict)]
-    if not rows:
-        return errors, prompts
-    for i, row in enumerate(rows):
+
+    def review(row, tag):
+        if specific(row.get("id")):
+            tag += f" ({row['id']})"
         if "visual_use" not in row:
-            continue
+            if row.get("source") == "summary" and not specific(row.get("visible_relation")):
+                prompts.append(f"{tag}. What would a sentence or small table hide? "
+                               "If only values matter, use that shorter form.")
+            return
         use = row["visual_use"]
-        if use not in ("relation", "endpoint"):
-            if not isinstance(use, str) or not use.strip():
-                errors.append(f"Main view {i+1} has an invalid visual_use.")
-            elif strict:
-                errors.append(f"Main view {i+1} needs visual_use relation or endpoint.")
-        if use == "relation" and not specific(row.get("visible_relation")):
-            advice.append(f"Main view {i+1}. What comparison or process is visible (visible_relation)?")
-    if all(row.get("visual_use") == "endpoint" for row in rows):
-        advice.append("Only endpoint summaries are declared. Is the comparison itself the finding? "
-                      "If a mechanism is claimed, could different processes give the same result? "
-                      "Look for a distinction in the present record before requesting new data.")
+        if use == "endpoint":
+            advice.append(f"{tag} is an endpoint summary. Use text or a table for values alone, "
+                          "and the appendix or supplement for supporting detail. "
+                          "Keep the inference and its limits with the claim. "
+                          "If the mechanism needs a visual comparison, compute the missing evidence.")
+        elif use == "relation":
+            if not specific(row.get("visible_relation")):
+                advice.append(f"{tag}. What physical comparison or process would be hard "
+                              "to see in a small table (visible_relation)?")
+        elif not isinstance(use, str) or not use.strip():
+            errors.append(f"{tag} has an invalid visual_use.")
+        elif strict:
+            errors.append(f"{tag} needs visual_use relation or endpoint.")
+
+    for i, row in enumerate(rows, 1):
+        if not isinstance(row, dict) or row.get("place", "main_figure") != "main_figure":
+            continue
+        tag = f"{label} {i}"
+        review(row, tag)
+        # A useful figure can include a dispensable summary. A sequence can
+        # optionally describe its individual panels without a second record.
+        children = row.get("panels")
+        if isinstance(children, list):
+            for j, child in enumerate(children, 1):
+                if isinstance(child, dict) and child.get("place", "main_figure") == "main_figure":
+                    review(child, f"{tag}, panel {j}")
     return errors, prompts

@@ -13,11 +13,15 @@ Use the answers to order sections. A familiar material may need only a short mod
 - **Discussion and ending.** Say how the result changes an explanation, identifies a regime, constrains a theory, or predicts a distinguishable observation. Name a real limitation. If an effect changes sign, explain when. If its cause is unresolved, state that. End with the physical consequence.
 - **Research report.** Use the audience's requested format. Put the main finding and its consequence near the beginning, then the observations and reasoning a reader needs to evaluate them. In a progress report distinguish established findings from open alternatives and name the observation that would settle the issue. Put run histories and routine diagnostics in a technical appendix or backup pages. Do not impose APS headings, a target journal, reference counts or submission machinery on reports. A requested verification report can focus on verification.
 
+## Plan the output of the study
+
+Before the production run, [identify what a summary would hide](resolved-data.md). Include the distinguishing observations and controls in the solver output. Retain coordinates, state or sample identity and units through postprocessing. A small pilot should verify that the chosen records recover both the reported quantity and the physical comparison. A discrepancy in the interior can change the research conclusion.
+
 ## Choose the main exhibits before styling
 
 Start with the [phenomenon or operation](branch-figures.md) that a reader should be able to picture. A figure belongs in the story when it helps the reader understand the paper's central question. The same result can invite several views. For example, a spectrum shows where a state lies in energy, while a spatial profile shows where it lives in the sample. Knowing its energy exactly would still leave the second question open.
 
-If space is tight, consider what readers would lose in understanding. Give physical features room to be seen. A compact summary can reveal a pattern, and a detailed view can explain it. Let the paper and the material decide which to use or whether to keep both. There is no need to classify each panel.
+[Consider the loss of physical understanding](branch-figures.md#does-this-panel-need-a-figure) even when space is ample. Keep a summary graphic beside a detailed observation only if the two together reveal a relationship the reader would otherwise struggle to see. For a parameter list, a numerical decomposition or routine statistical results, prefer a sentence or table. Reuse supporting material when it already contains the needed detail.
 
 At final size, follow the important feature through the figure and check the physical coordinates, labels, signs and scales against the source. Help the reader distinguish a proposed explanation from what was observed. Include regimes that limit the interpretation.
 

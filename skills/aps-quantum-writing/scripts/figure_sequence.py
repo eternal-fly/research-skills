@@ -5,6 +5,7 @@ No component infers scientific validity, real data coverage or visual quality.
 """
 import argparse
 import json
+import re
 from collections import Counter, defaultdict
 from itertools import groupby
 from pathlib import Path
@@ -48,6 +49,26 @@ def brief(x):
         pg = q["page"] or "?"
         rows.append(f"  {q['n']}  p{pg}  {q['span']}  {q['role']}  {q['show']}")
     return "\n".join(rows + [x["layout"], x["color"], x["lesson"]])
+
+
+def _layout_name(layout):
+    """Compare spelling variants of grid sizes without guessing an absent layout."""
+    name = str(layout or '').strip().casefold()
+    return re.sub(r'(?<=\d)\s*[x×]\s*(?=\d)', 'x', name)
+
+
+def _palette_reset(before, after):
+    """Detect reused color sets with new identities, ignoring keys that persist."""
+    def roles_by_color(mapping):
+        roles = defaultdict(set)
+        if isinstance(mapping, dict):
+            for name, color in mapping.items():
+                if isinstance(color, str) and color.strip() and isinstance(name, str) and name.strip():
+                    roles[color.strip().casefold()].add(name.strip().casefold())
+        return roles
+
+    old, new = roles_by_color(before), roles_by_color(after)
+    return sum(old[c].isdisjoint(new[c]) for c in old.keys() & new.keys()) >= 2
 
 
 def audit(plan, *, strict=False):
@@ -137,6 +158,22 @@ def audit(plan, *, strict=False):
                 if k in registry and registry[k] != val.casefold().strip():
                     prompts.append(f"{name}: {key} changed {channel}. Restore it or explain the changed domain beside the plot.")
                 registry[k] = val.casefold().strip()
+        colors = x.get("colors", {})
+        panels = x.get("panel_colors", [])
+        if not isinstance(panels, list) or any(
+            not isinstance(m, dict) or not all(isinstance(v, str) and v.strip()
+                                               and isinstance(k, str) and k.strip()
+                                               for k, v in m.items()) for m in panels
+        ):
+            errors.append(f"{tag}.panel_colors must be a list of role-to-color maps.")
+        elif not present(x, "color_reason"):
+            if i > 1 and _palette_reset(figs[i-2].get("colors"), colors):
+                prompts.append(f"{name}: adjacent figures reuse colors for different roles. "
+                               "Check local keys, direct labels or a separate encoding.")
+            for j, (a, b) in enumerate(zip(panels, panels[1:]), 1):
+                if _palette_reset(a, b):
+                    prompts.append(f"{name}: panels {j} and {j+1} reuse colors for different roles. "
+                                   "Keep shared identities, label the new roles or change the encoding.")
         if present(x, "family"):
             shared[x["family"]].append(x)
         marks = x.get("marks", [])
@@ -153,7 +190,7 @@ def audit(plan, *, strict=False):
     actual = "both" if len(diagrams) > 1 else next(iter(diagrams), "neither")
     if "diagram" in plan and plan.get("diagram") != actual:
         advice.append(f"Diagram decision differs from the included panels ({actual}).")
-    for layout, it in groupby(figs, key=lambda x: str(x.get("layout") or "").strip().lower()):
+    for layout, it in groupby(figs, key=lambda x: _layout_name(x.get("layout"))):
         run = list(it)
         if layout and len(run) >= 3 and not (all(present(x, "family") for x in run)
                                   and len({x["family"] for x in run}) == 1
@@ -164,6 +201,13 @@ def audit(plan, *, strict=False):
             prompts.append(f"{family}: check matched axes, scale, normalization and sampling before comparing panels.")
     if len(figs) >= 3 and sum(spans.values()) == len(figs) and len(spans) == 1 and not present(plan, "uniform_reason"):
         prompts.append("Uniform width. Compare the densest and simplest figures at final size. Keep the common width if it helps.")
+    if not present(plan, "uniform_reason"):
+        for span, items in groupby(figs, key=lambda item: item.get("width")):
+            run = list(items)
+            if span == "double" and len(run) >= 3 and len(run) < len(figs):
+                if any(not present(item, "why_width") for item in run):
+                    prompts.append(f"{len(run)} successive wide figures in a mixed sequence. "
+                                   "Try the simplest at column width before accepting the run.")
     if figs and not present(plan, "proof"):
         prompts.append("Inspect the full sequence in order, in monochrome and on the composed pages.")
     output["widths"] = dict(spans)

@@ -6,7 +6,7 @@ This is a file-based agent skill, not a desktop executable or a Python package. 
 
 ### A. Current source or historical ZIP
 
-For 1.9.4, open the [source folder](https://github.com/eternal-fly/research-skills/tree/main/skills/aps-quantum-writing) in a checkout as described in section D. Check `VERSION` and verify the files against `SHA256SUMS` from inside that folder, for example with `sha256sum -c SHA256SUMS` on Linux. Continue with section B or C.
+For 2.0, open the [source folder](https://github.com/eternal-fly/research-skills/tree/main/skills/aps-quantum-writing) in a checkout as described in section D. Check `VERSION` and verify the files against `SHA256SUMS` from inside that folder, for example with `sha256sum -c SHA256SUMS` on Linux. Continue with section B or C.
 
 For the historical 1.4 package only, follow these steps.
 

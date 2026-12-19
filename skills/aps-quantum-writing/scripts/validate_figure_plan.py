@@ -8,13 +8,13 @@ import re
 
 if __package__:
     from .evidence_policy import SUPPORT, check_use, check_study
-    from .mechanism_review import COMPARISONS, review_links
+    from .mechanism_review import COMPARISONS, review_links, review_views
 else:
     import sys
     if str(Path(__file__).resolve().parent) not in sys.path:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
     from evidence_policy import SUPPORT, check_use, check_study
-    from mechanism_review import COMPARISONS, review_links
+    from mechanism_review import COMPARISONS, review_links, review_views
 
 ROLES = COMPARISONS | {'orientation', 'validation', 'finding', 'explanation', 'limits'}
 KINDS = {'measurement', 'simulation', 'theory', 'schematic', 'layout_mock'}
@@ -87,6 +87,10 @@ def validate(plan, *, strict=False, notes=None):
         elif ready and (check == 'not_checked' or column == 'pending' or
                         (column == 'single' and check in ('fails_readability', 'fails_mechanism', 'fails_geometry'))):
             suggestions.append('Inspect the chosen layout at final size for readability and scientific meaning.')
+        elif ready and column == 'double' and check != 'user_specified_double':
+            if check in (None, 'passes') or not layout.get('reason'):
+                suggestions.append('Compare a column-width redraw at identical type size. '
+                                   'Identify the relationship or feature gained by spanning both columns.')
         for dim in ('width_mm','height_mm'):
             if not strict and dim not in layout:
                 continue
@@ -114,6 +118,10 @@ def validate(plan, *, strict=False, notes=None):
     panels = plan.get('panels')
     if not isinstance(panels, list) or not panels:
         errors.append('panels: nonempty list required'); return errors
+    if place == 'main_figure':
+        issues, advice = review_views(panels, strict=strict, label='Main panel')
+        errors.extend(issues)
+        suggestions.extend(advice)
     ids = set()
     for i, p in enumerate(panels):
         pre = f'panels[{i}]'

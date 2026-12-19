@@ -136,6 +136,27 @@ class PrintLayoutTests(unittest.TestCase):
         self.assertNotIn('panel_gap', report['flags'])
         self.assertAlmostEqual(report['axes_area_fraction'], .525)
 
+    def test_two_independent_scale_lengths_do_not_define_the_panel_gutter(self):
+        fig = plt.figure(figsize=(7, 3.5))
+        for left in (.07, .55):
+            ax = fig.add_axes([left, .14, .41, .64])
+            im = ax.imshow([[0, 1]], aspect='auto')
+            bar = fig.add_axes([left + .18, .918, .23, .036])
+            fig.colorbar(im, cax=bar, orientation='horizontal', ticks=[0, 1])
+        report = appearance.layout_report(fig)
+        self.assertGreater(max(report['gaps_mm']), 20.)
+        self.assertNotIn('panel_gap', report['flags'])
+
+    def test_overlapping_scale_labels_still_count(self):
+        fig = plt.figure(figsize=(7, 3.5))
+        for left in (.08, .481):
+            bar = fig.add_axes([left, .79, .40, .05])
+            fig.colorbar(mpl.cm.ScalarMappable(), cax=bar, orientation='horizontal',
+                         ticks=[0, 1])
+        report = appearance.layout_report(fig)
+        self.assertIn('panel_overlap', report['flags'])
+        self.assertIn('tick_overlap', report['flags'])
+
     def test_gallery_colorbars_and_schematic_inset_keep_ticks_clear(self):
         import draw_data_figures as gallery
         import draw_floquet_example as circuit

@@ -1,6 +1,6 @@
 # APS figure generation: technical style baseline
 
-Choose the [physical view](branch-figures.md) freely. The library, frame, type, palette and arrangement below are options. Respect explicit user choices, scientific accuracy and [applicable publication requirements](paper-studies/official-b.md). The [color guide](color-and-layout.md) and [100-paper study](color-evidence.md) offer examples.
+Start new data figures with the [local paper profile](paper-composition.md). Keep existing reproduction calls stable. Respect explicit user choices, scientific accuracy and [applicable publication requirements](paper-studies/official-b.md). The [color guide](color-and-layout.md) and [100-paper study](color-evidence.md) offer examples.
 
 Applies to PRL, PRA, PRB, PRX Quantum, Physical Review Applied, Physical Review X, and Physical Review Research. Styling for the original four journals was checked on 2026-10-07; official requirements for the three added journals were rechecked on 2026-10-09. Load this reference only when generating or modifying figures/tables. Deliverables should prioritize appearance at final size: artwork, reproducible Python scripts, and necessary captions. Preserve real data and the paper's own visual semantics instead of imposing example layouts on every article.
 
@@ -20,7 +20,7 @@ Choose the width in the context of the [whole paper](whole-figures.md). A wide f
 
 Read a supplied reference at two scales. Across the whole figure, identify which comparison carries the claim, which axis or color scale is shared, and what would be lost by separating the panels. Within a panel, identify what the reader follows, such as a branch, a transfer of weight, a sign reversal or a spatial pattern. Name the missing observable and how to obtain it before adapting the visual treatment. An energy cut through a measured or calculated field and a magnified crossing answer different questions even if both fit in the same inset.
 
-For spectra, reciprocal-space cuts and other plots with fine structure, try `style(preset="classic")`. It pairs DejaVu Serif with matching MathText, 0.6 pt spines and inward major and minor ticks on four sides. Labels appear on the bottom and left by default. The preset leaves the palette, panel count, aspect ratio and physical size independent. Lines start without markers. Keep a point symbol where its position identifies a discrete observation. The default `style()` retains the earlier sans-serif settings for reproducibility. Either treatment can suit any journal.
+For new spectra, fields and measurements use `style(preset="paper")`. It pairs STIXGeneral with STIX math. Historical `style()` retains DejaVu Sans and `classic` uses DejaVu Serif. Actual glyphs, units, masks, captions and final print size still need inspection.
 
 - Use minor ticks for a meaningful subdivision. Turn them off on an individual categorical, broken or nonuniform path axis with `ax.xaxis.set_minor_locator(NullLocator())` from `matplotlib.ticker` when automatic spacing would suggest an unmeasured coordinate. Preserve physical path distances and mark discontinuities explicitly.
 - A stacked sequence can reveal how an excitation evolves. Align the energy axes, give each trace its true control value, report offsets and normalization and retain a common amplitude scale for weight comparisons. Use a shared key or label traces directly. A long strip or tall stack is appropriate when it makes this reading easier.
@@ -32,15 +32,15 @@ For spectra, reciprocal-space cuts and other plots with fine structure, try `sty
 | Item | Package default or check |
 |---|---|
 | Final canvas | Single-column: 85 mm. The 178 mm double-column example is only a working preset; use the target REVTeX/template's actual textwidth. Set the width before plotting. |
-| Fonts | DejaVu Sans or classic DejaVu Serif with matching MathText. Start with 9 pt axis titles and 8.25 pt ticks and legends. Treat an isolated indexed quantity separately when its numeric script needs extra height. Both presets run without LaTeX. |
+| Fonts | Paper profile uses 9.95 pt axis titles and 9.25 pt ticks and keys. Use matching STIX math. Preserve comparable type across widths. |
 | Glyph height | Check actual glyph height: 2 mm cannot simply be converted to a 5.67 pt font size. Recheck after changing fonts, subscripts, or scale. In the examples, a 9 pt capital H is approximately 2.31 mm high; an 8.25 pt H is about 2.12 mm and a 70%-size subscript H under an 11.25 pt setting is about 2.03 mm. |
 | Curves/frames | Start with 1.1 pt curves and 0.7 pt frames (0.6 pt for classic). If needed, set error bars and caps separately, for example at 0.8 and 0.7 pt. Do not conceal discrete structure by thickening lines. |
 | Markers and line styles | A clean line often suits dense traces. Choose markers for meaningful distinctions. A 4 pt circle is about 1.41 mm across. For Matplotlib scatter, try `s=16` pt² and verify the printed diameter. |
 | Categorical colors | Aim for recognizable roles across related views. A pair might use cobalt or lagoon, while ordered sizes may suit depth. Existing, custom and monochrome designs are equally available. |
 | Heatmaps | cividis can suit a one-directional nonnegative quantity. RdBu_r centered at zero can suit signed differences with a meaningful zero. Add sign labels and dashed/solid contours to distinguish positive and negative contours in grayscale. Colormaps are choices; data semantics come first. |
-| Axes | The presets use a white background, inward ticks, four thin sides and no grid. Open axes, outward ticks or a subtle grid may work better for a given field, trace or comparison. Preserve the meaning of zero and sign. |
-| Legends | Start at 8.25 pt. A frameless internal key, direct labels or one shared key for related panels can all work. Keep role colors and markers consistent. |
-| Panels | Upright (a), (b), etc.; examples use bold 8.5 pt labels at upper left. Move them as content requires. Keep them clear of data and maintain contrast on heatmaps. |
+| Axes | White background, fine four-sided frames and inward ticks on quantitative axes and insets. Suppress redundant labels on aligned peers. |
+| Legends | For multiple series, try a small frameless line-and-symbol key inside the frame. Use one shared key for matching roles when clear. Keep a distinct local key if the meaning changes. |
+| Panels | Upright bold (a), (b) in 9.45 pt with `paper`. Reserve clear space and check visibility on the actual background. |
 | Mathematics/units | Italic single-letter variables; upright units, text, and multi-letter functions. Time Jt and Energy E/J indicate dimensionless normalization; actual units take forms such as Time (μs). Avoid ambiguous stacks of units. |
 | Colorbars | State the physical quantity, units/normalization, ticks, and range. Comparisons use a shared norm; do not independently autoscale panels and imply relative strength. Explain out-of-range and missing values separately. |
 | Whitespace | Reserve enough space for labels, colorbars, legends, and captions. Do not make a figure compact by clipping its edges. Panel spacing must first prevent axis-label collisions. |
@@ -49,11 +49,11 @@ Default canvas heights are illustrative choices. A double-column figure does not
 
 ## Data frames and legend placement
 
-A thin four-sided frame can help locate a bounded field or an inset. Open axes may reduce clutter where several traces share one coordinate. Let the reader's use of the scale guide the choice. Keep physical geometry intact.
+Keep all four thin sides for rectangular data plots, including quantitative insets. A shared axis can keep its frame and lose repeated numbers. Let a diagram or lattice keep its actual geometry.
 
-For series identification, choose direct labels, an internal or external key, a shared legend or a clear caption according to the comparison. Preserve readable type, scientific limits and all important marks. For an APS paper, the numbered caption belongs below the artwork in the manuscript template.
+For comparable traces, [try a frameless internal key](paper-composition.md#put-the-key-where-the-reader-compares-the-data) with matching line and marker samples. Place it in open space near the comparison. Direct labels and shared keys can be clearer when there is no suitable interior space. Preserve readable type, scientific limits and all important marks. For an APS paper, the numbered caption belongs below the artwork in the manuscript template.
 
-The optional Matplotlib [helper](../scripts/aps_figure_style.py) `data_legend(ax)` searches for clear interior space and then available exterior space. It can reserve a row for a single subplot. Native `ax.inset_axes(...)` keys search only inside the inset. Underlying marks can count as occupied to protect transparent overlays. Call it after placing artists, or use another method such as `fig.legend(...)`. Check the finished layout at insertion size.
+The optional Matplotlib [helper](../scripts/aps_figure_style.py) `data_legend(ax)` searches for clear interior space and then available exterior space. The paper preset automatically tries additional column counts before using exterior space. An explicit count takes precedence. Use `data_legend(ax, ncols="auto")` for this behavior in other presets. Set `inside_only=True` to keep the original axes fixed and report when no interior placement fits. These options require automatic placement. The default helper can reserve a row for a single subplot. Native `ax.inset_axes(...)` keys search only inside the inset. Underlying marks can count as occupied to protect transparent overlays. Call it after placing artists, or use another method such as `fig.legend(...)`. Check the finished layout at insertion size.
 
 ## Left alignment and panel proportions in data figures
 
@@ -113,11 +113,12 @@ python scripts/generate_figure_examples.py --out new-gallery
 ```python
 import matplotlib.pyplot as plt
 from scripts.aps_figure_style import data_legend, style, size, export
-with style(preset="classic", task="pair", palette="cobalt", roles=[series_name]) as identity:
+with style(preset="paper"):
+    # Use the physical identity already established for this observable.
     fig, ax = plt.subplots(
         figsize=size('pra', width_mm=85, height_mm=86), layout='constrained')
     # Choose the axes proportions for the observable and the intended placement.
-    ax.plot(x, y, label=series_name, **identity[series_name])  # For a sampled trend.
+    ax.plot(x, y, label=series_name, color=series_color)  # Continuous trace.
     ax.set(xlabel='Time (μs)', ylabel='Signal (arb. units)')
     data_legend(ax)  # Use a series key when the reader needs one.
     export(fig, 'result')  # PDF + 600 dpi PNG, retaining the full physical canvas

@@ -1,5 +1,27 @@
 # Changelog
 
+## 2.0 (2026-12-19)
+
+- Plan which observations to preserve before reducing data. Compare competing explanations and show the physical difference that separates them.
+- Check main-text panels at their printed size. The paper profile and four worked images illustrate how to keep the relevant controls, scales and labels visible.
+- Add optional scan checks for missing conditions, lost extrema and changes in selected cuts. Existing rendering defaults and software interfaces are unchanged.
+
+This release incorporates the two figure revisions documented below.
+
+## 1.9.4+figures.6 (private figure revision)
+
+- Check which observation separates the proposed explanation from a credible alternative. Distinguish the effect of an intervention from the cause assigned to it.
+- Test the comparison at print size. If the inference depends on visually subtracting two displays, show the decisive change directly and retain its physical context.
+- Separate the scope of a calculation from the scope of the main figure. Preserve the full records and any exceptions that limit the claim. Rendering defaults and software interfaces remain unchanged.
+
+## 1.9.4+figures.5 (private figure revision)
+
+- Plan what the calculation must retain before selecting or averaging observations. Recover relevant controls, state identities and support throughout the study.
+- Check both the physical range and what remains visible in the rendered figure. A template may suggest a useful comparison. The new evidence determines the actual design.
+- Add optional checks for missing joint conditions, lost extrema and switches between chosen cuts. These work on the recorded data with study-specific reference values and tolerances.
+- Distinguish the distance between separate color scales from the spacing between panels. Keep collision and tick checks on both scales.
+- Keep numerical summaries in prose, tables or the supplement where appropriate. Preserve the four-sided paper profile and its frameless in-panel keys.
+
 ## 1.9.4 (2026-12-18)
 
 - Give the physics room to unfold. Every flowchart, schematic and data plot serves the paper's central question. Several views can explain the same finding.

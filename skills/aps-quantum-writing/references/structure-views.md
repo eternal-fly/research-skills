@@ -2,7 +2,7 @@
 
 Use a structural view when a reader must know which sites, pathways, symmetries or boundaries enter a prediction. A useful drawing lets the reader anticipate what changes when you alter one physical ingredient. A detailed crystal can obscure that ingredient. A reduced model can also hide a crucial offset, broken bond or orbital. Choose the level that resolves the question.
 
-Use the following options only when this relationship belongs to the current claim. [Start with the existing record](mechanism-evidence.md#start-inside-the-study). A recipe describes how to resolve a specific ambiguity. It does not add a new study to a figure request.
+[Plan the physical evidence and compute what is missing](mechanism-evidence.md#develop-the-evidence-the-argument-needs) within the study. Identify the geometric change that affects the prediction. Obtain the geometry and calculate the matched responses when the claim depends on this comparison. The examples below are optional.
 
 ## Relate a structural feature to the observed response
 

@@ -4,7 +4,7 @@
 
 APS Quantum Writing is an English-language agent skill for planning, writing, and illustrating quantum and related physics research. It keeps the scientific argument, evidence, prose, and final layout connected throughout a manuscript workflow.
 
-**Author** Luofei Wang · **Version** 1.9.4 · **License** [Noncommercial source-available terms](LICENSE)
+**Author** Luofei Wang · **Version** 2.0 · **License** [Noncommercial source-available terms](LICENSE)
 
 > This project is source-available, not OSI-approved open-source software. Noncommercial use and private modifications are permitted. Commercial use and public redistribution/repackaging require separate permission, subject to the license's platform and third-party exceptions. Ordinary research outputs are treated separately.
 
@@ -14,11 +14,13 @@ Version 1.2.2 includes the [short-format wording refinement](docs/PROSE-FOLLOWUP
 
 ## Start here
 
+For a new research plot, first decide [what would reveal the physics](references/branch-figures.md#choose-by-the-physical-question). [Trace quantities back through their reductions](references/resolved-data.md). [Compute missing observations and scans](references/mechanism-evidence.md#develop-the-evidence-the-argument-needs) for the question. [Make the deciding observation visible](references/branch-figures.md#make-the-deciding-observation-visible). [Check each main panel against a short textual or tabular alternative](references/branch-figures.md#does-this-panel-need-a-figure). Use the [paper profile and composition guide](references/branch-figures.md#compose-the-comparison) to arrange the resulting comparison. Existing scripts keep their earlier rendering defaults. See [CITATION.cff](CITATION.cff) for citation details.
+
 Choose the presentation freely. The science, user instructions and applicable submission requirements take priority. [Visually inspect a relevant sample figure](references/branch-figures.md#inspect-a-sample-figure) before recommending, drawing or revising a figure. Planning forms, suggested widths and visual presets are optional. The [audit tools](references/physics-tools.md#optional-review-of-evidence) separate suggestions from errors by default. Use `--strict` for the detailed editorial format if helpful.
 
 Before writing a paper, [offer the author a choice by section](references/branch-planning.md#choose-figures-and-tables-by-section). Use targeted calculations or scans within scope when the existing data do not reveal the phenomenon.
 
-In version 1.9.4, [figures](references/branch-figures.md) help readers see the phenomenon and understand the paper. Every flowchart and data plot serves its central question. Visual detail, layout and the number of views are open. Optional suggestions [by physical quantity](references/observable-views.md) and [by field](references/figures-by-field.md) link to the credited examples.
+In version 2.0, [figures](references/branch-figures.md) help readers see the phenomenon and understand the paper. Every flowchart and data plot serves its central question. Visual detail, layout and the number of views are open. Optional suggestions [by physical quantity](references/observable-views.md) and [by field](references/figures-by-field.md) link to the credited examples.
 
 Use [the physical study](references/physical-study.md) for papers and research reports. Keep material limitations and uncertainty with the result.
 
@@ -30,7 +32,7 @@ Read the [1.5 guide](references/study-index.md) for 18 paper studies, [evidence 
 
 [Version 1.4](docs/RELEASE-1.4.md) explains which statistics belong beside a claim and where to put the full record. Its figure tools check printed text sizes, margins, panel spacing and overlapping ticks, including the two labels at an origin.
 
-1. For 1.9.4, copy `skills/aps-quantum-writing` from the [source tree](https://github.com/eternal-fly/research-skills/tree/main/skills/aps-quantum-writing). The [v1.4 ZIP](https://github.com/eternal-fly/research-skills/releases/tag/v1.4) contains the older version.
+1. For 2.0, copy `skills/aps-quantum-writing` from the [source tree](https://github.com/eternal-fly/research-skills/tree/main/skills/aps-quantum-writing). The [v1.4 ZIP](https://github.com/eternal-fly/research-skills/releases/tag/v1.4) contains the older version.
 2. Keep the complete `aps-quantum-writing` folder together. Read [installation](docs/INSTALL.md) for project-local, personal, and manual use.
 3. Ask your agent to read [SKILL.md](SKILL.md), then provide the manuscript, derivations/data, intended journal, and article type.
 

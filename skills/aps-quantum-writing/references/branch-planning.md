@@ -4,7 +4,7 @@ Use the current draft and the scientific question to decide what needs attention
 
 For a report or talk, follow the requested audience and format. A finding and its consequences may belong near the beginning. A dedicated verification report can give diagnostics center stage. Journal selection, article headings, citation counts and submission steps apply only when requested.
 
-For artwork, start with [what to bring into view](branch-figures.md). See [whole-paper figures](whole-figures.md) or [paragraph progression](argument-and-paragraphs.md) where useful. The [study index](study-index.md) offers comparisons when an editorial choice is difficult. Examples illustrate possibilities. Recheck novelty, deletion and splitting at assembly independently of the writing assessment.
+For artwork, [choose the explanatory observation](branch-figures.md#choose-by-the-physical-question) before reviewing available files. Include figures that require [additional calculations](mechanism-evidence.md#develop-the-evidence-the-argument-needs) when the mechanism needs them. Trace each important reduction back to [the needed observation](resolved-data.md). Distinguish a plan to obtain it from a result already available. For a calculation or figure task, carry authorized additions through verification and rendering. [Check each proposed panel](branch-figures.md#does-this-panel-need-a-figure) before offering it. Send lookup values to text or a table, and point to existing supporting tables for routine details. Use [whole-paper figures](whole-figures.md) and [paragraph progression](argument-and-paragraphs.md) for placement. Check novelty and splitting separately.
 
 For a full draft or a structural revision, decide which findings belong together before imposing an outline. A useful test is whether the same evidence also supports a simpler explanation. Keep genuinely independent contributions separate if the link is only topical. Plan a location and a real cross-reference for detailed numerical records using [results and reproducibility](branch-writing.md#results-and-reproducibility). Check that removing the supporting pages leaves the main evidence, assumptions and limitations intelligible.
 
@@ -27,7 +27,7 @@ An illustrative choice for a study of two coupled modes could look like this.
 
 Ask once which options the author wants in each section and wait for their choice. They may combine, move, omit or delegate choices. Respect prior selections and explicit requests to proceed independently. Skip this step for local edits, translation, figure-only tasks or when there is nothing to select.
 
-After selection, develop the chosen views and prose together. [Additional calculations](mechanism-evidence.md#develop-the-evidence-the-argument-needs) may be needed. Keep pending results provisional and revisit a choice if the evidence materially changes it. Keep the selection table out of the manuscript.
+After selection, develop the approved views and prose together. Carry out the [calculations and scans](mechanism-evidence.md#develop-the-evidence-the-argument-needs) needed to reveal the mechanism within scope, even when the final value is known. Keep pending results provisional and reconsider the interpretation if the evidence changes it. Keep the selection table out of the manuscript.
 
 ## Complete-manuscript tasks: continue from the available materials
 

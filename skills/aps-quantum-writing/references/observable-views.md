@@ -1,6 +1,6 @@
 # Ideas by physical quantity
 
-Use a row for inspiration when looking for a way to show the physics. Choose freely, combine views or skip this guide. The paper's central question decides what belongs. See also [ideas by field](figures-by-field.md).
+Start with the observation that would distinguish the physical explanations. [Compute a missing observation or scan](mechanism-evidence.md#develop-the-evidence-the-argument-needs) when the question calls for it. Use a row for inspiration when looking for a way to show the physics. Choose freely, combine views or skip this guide. The paper's central question decides what belongs. See also [ideas by field](figures-by-field.md).
 
 [Space and momentum](#space-and-momentum) · [Spectra](#spectra-and-response) · [Dynamics](#dynamics-and-transport) · [Phases](#phases-and-scaling) · [Quantum states](#quantum-states-and-measurements) · [Performance](#performance-and-resources)
 
@@ -25,7 +25,7 @@ On the same reciprocal plane, occupation, correlations and energy contours answe
 
 | Quantity or object | Possible view | What the reader can follow | Example or nearby technique |
 |---|---|---|---|
-| Discrete levels and transition weights | Draw levels against a control, or sticks at transition frequencies with heights proportional to the weights. An adjacent response can show the effect of resolution. | Whether an excitation moves, loses probe overlap or becomes unresolved | [Spectral tutorial, poles and broadening](spectral-views.md) |
+| Discrete levels and transition weights | Compare the levels and weights as the physical condition changes. Use a table when only values are needed. Preserve any actual selection rule and identify the probe. | Where a level remains present but its optical weight moves or vanishes. | [Spectral tutorial, poles and broadening](spectral-views.md) |
 | Density of states $D(E)$, local or orbital contributions | Align energy axes for total and projected spectra. Mark the reference energy and the region or orbital being sampled. | A gap filling in, a peak moving or a state confined to the edge | [DOS beside an edge profile](field-matter.md#where-the-in-gap-state-lives) · [DOS across doping, Fig. 8](https://doi.org/10.1103/7v3y-tbbr) |
 | Single-particle spectral function $A(\mathbf{k},\omega)$ | With a resolved path, use momentum along the path horizontally, frequency vertically and intensity as color. For selected momenta, place spectra against frequency side by side. | Dispersion, suppressed weight or line-shape changes between momentum sectors. A marked path locates the curves. | [Selected momenta, Fig. 11, and path cuts, Figs. 13–15](https://arxiv.org/pdf/2602.06298#page=12) |
 | Dynamical structure factor $S(\mathbf{q},\omega)$ | Display transferred momentum against frequency with scattering weight as color. Overlay a predicted branch or take a fixed-$q$ cut. | A soft mode, dispersing ridge or continuum in a particular correlation channel | [Calculated spin response with a fitted dispersion, Fig. 11](https://arxiv.org/pdf/2503.01277#page=14) |

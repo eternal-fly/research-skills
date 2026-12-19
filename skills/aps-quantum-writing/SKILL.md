@@ -2,18 +2,20 @@
 name: aps-quantum-writing
 description: Use for physics and quantum research manuscripts, scientific reports and figures, from revealing physical phenomena and explaining mechanisms to writing, visual design, final-size review and APS submission formats. Covers condensed matter, quantum simulation, information, error correction and machine learning.
 metadata:
-  version: "1.9.4"
+  version: "2.0"
 ---
 
 # APS Quantum Research: Papers, Reports, and Figures
 
-Begin with the scientific question and the most revealing observation. What should a reader be able to see, understand or compare? A final value may establish the result while hiding how it arose. Read the relevant physics, equations and records behind it before choosing a layout.
+Begin with the scientific question. Ask what physical change would explain the observation and where competing accounts would differ. Give a clear description of the effect when its cause remains open. A procedure or a counterexample can itself be the main result.
 
-**When explaining a mechanism, could different processes produce the same reported value?** If so, look for a feature that would differ between them. [Recover that distinction](references/mechanism-evidence.md) from the current study when possible. Show the effect even if the cause remains open. A procedure or a counterexample can itself be the main result.
+**Plan the measurement or calculation before reducing the data.** Work back from the proposed explanation. Which physical information would averaging, selecting a state, taking a maximum, or integrating erase? [Preserve the relevant coordinates and alternatives](references/resolved-data.md). Recover verified records or compute the missing evolution, channels and controls within scope. Use the requested compute environment. [Cover the physical domain](references/mechanism-evidence.md#develop-the-evidence-the-argument-needs), including changes between familiar cases, and verify the result before choosing cuts.
 
-**When recommending figures**, give priority to views that directly show a physical phenomenon or explain its mechanism. In machine learning papers, favor figures that show model performance, compare methods or explain how training changes the model. Figures devoted to experimental limits, validation checks or summaries of evidence usually play a supporting role unless the limit or test is itself the main finding.
+**Decide whether each panel belongs in the main text.** Imagine replacing it with one sentence, an equation or a small table. [What physical relation would become hard to see?](references/branch-figures.md#does-this-panel-need-a-figure) If the reader only needs numbers, arithmetic, ranks or statistical limits, use prose or a table. Move supporting detail to the appendix or supplement. Keep consequential limits beside the claim. Do this even inside a strong composite.
 
-**Before recommending, drawing or revising any data plot, schematic or flowchart, you must open and visually inspect at least one [relevant sample figure](references/branch-figures.md#inspect-a-sample-figure) from this skill.** View the image or rendered PDF page. A title, caption or table entry alone is insufficient. Use what you see to guide the design while choosing the layout freely.
+**Make the physical distinction visible.** For a mechanism, ask what a reader would see if a competing explanation held. [Show where the predictions differ](references/branch-figures.md#make-the-deciding-observation-visible). If readers have to subtract panels by eye, bring the change and its reference together. Check the printed figure against the full calculation for hidden exceptions. Borrow the comparison from a sample and choose the form for this problem.
+
+**Before recommending, drawing or revising a figure**, inspect a [relevant sample image](references/branch-figures.md#inspect-a-sample-figure) of your choice. Borrow a useful visual relationship. For new quantitative plots, use the local [paper profile](references/paper-composition.md), four-sided thin frames, inward ticks and consistent printed type. When comparing series, first try a [small frameless legend inside the axes](references/paper-composition.md#put-the-key-where-the-reader-compares-the-data). Show the actual line and marker beside a short label in natural empty space. Try one column first when it preserves the evidence. Respect a specified width.
 
 **Before drafting a paper**, default to [letting the author choose by section](references/branch-planning.md#choose-figures-and-tables-by-section). Present all recommended figures and tables with their proposed locations, ask which to use in each section and wait for the answer before writing manuscript prose. Honor choices already made or delegated.
 
@@ -21,7 +23,7 @@ Begin with the scientific question and the most revealing observation. What shou
 
 - **PLANNING** — [Organize the study](references/branch-planning.md) around the supported finding. Preserve [novelty and centrality](references/conceptual-unity.md). Compare the closest work under matched assumptions. When considering whether to split a paper or remove a result, count what the reader would lose in understanding.
 - **WRITING** — [Develop the argument](references/branch-writing.md). Explain what changes, why the evidence matters and what remains uncertain. Follow [author preferences](references/prose-conventions.md). Keep substantive limitations and negative results beside the finding. [Routine checks](references/physical-study.md) usually fit in supporting material.
-- **FIGURES** — [Bring the physics into view](references/branch-figures.md). Every flowchart, schematic and data plot must serve the paper's central question and fit the logic of its argument. Give the phenomenon room to unfold. If the available data leave it hard to see, pursue [targeted calculations or parameter scans](references/mechanism-evidence.md#develop-the-evidence-the-argument-needs) as needed within scope. Choose the form freely and check the figure with its caption at final size.
+- **FIGURES** — [Bring the physics into view](references/branch-figures.md). Follow the scientific comparison through data generation, visual selection and the final rendered proof. In machine learning work, favor explanatory comparisons of behavior, performance or training. Give routine checks a supporting role unless they carry the finding.
 
 ## Scope and accuracy
 

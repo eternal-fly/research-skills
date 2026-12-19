@@ -8,13 +8,13 @@ This public repository collects file-based agent skills for scientific work. Eac
 
 | Skill | What it covers | Version | License |
 |---|---|---|---|
-| [APS Quantum Writing](skills/aps-quantum-writing/README.md) | Manuscript planning, scientific writing, figures, and journal-specific typography for seven APS journals | [1.9.4](skills/aps-quantum-writing/CHANGELOG.md) | [Noncommercial source-available](skills/aps-quantum-writing/LICENSE) |
+| [APS Quantum Writing](skills/aps-quantum-writing/README.md) | Manuscript planning, scientific writing, figures, and journal-specific typography for seven APS journals | [2.0](skills/aps-quantum-writing/CHANGELOG.md) | [Noncommercial source-available](skills/aps-quantum-writing/LICENSE) |
 
 **Publicly readable does not mean unrestricted open source.** APS Quantum Writing permits noncommercial use and private modifications, with restrictions on commercial use and redistribution/repackaging. Its research-output, third-party, and platform exceptions are described in the license. Future skills may use different terms.
 
 ## Install a skill
 
-For APS Quantum Writing 1.9.4, copy the complete [skill directory](skills/aps-quantum-writing) from the source tree and verify the files against its `SHA256SUMS`. See [APS installation](skills/aps-quantum-writing/docs/INSTALL.md) for details. The [v1.4 release archive](https://github.com/eternal-fly/research-skills/releases/tag/v1.4) contains an earlier version.
+For APS Quantum Writing 2.0, copy the complete [skill directory](skills/aps-quantum-writing) from the source tree and verify the files against its `SHA256SUMS`. See [APS installation](skills/aps-quantum-writing/docs/INSTALL.md) for details. The [v1.4 release archive](https://github.com/eternal-fly/research-skills/releases/tag/v1.4) contains an earlier version.
 
 Before drafting, the skill offers a section-by-section choice of figures and tables. For visual examples, browse the optional guides [by physical quantity](skills/aps-quantum-writing/references/observable-views.md) and [by field](skills/aps-quantum-writing/references/figures-by-field.md).
 
