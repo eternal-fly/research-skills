@@ -34,8 +34,15 @@ def draw(data, wide=False):
     def frame(x, y, dx, dy):
         return fig.add_axes([x/w, y/h, dx/w, dy/h])
 
-    main = frame(12.6, 12.5 if wide else 49, 99 if wide else 70.4, 57 if wide else 49.5)
-    cut = frame(118, 12.5, 58, 57) if wide else frame(12.6, 12, 70.4, 22)
+    if wide:
+        main = frame(12.6, 12.5, 99, 57)
+        cut = frame(118, 12.5, 58, 57)
+    else:
+        # Measure at the preview resolution, with one pair of frame edges.
+        fig.set_dpi(300)
+        left, right = 11.65, w - .4
+        main = frame(left, 49, right - left, 49.5)
+        cut = frame(left, 10, right - left, 24)
     field = main.pcolormesh(q, energy, weight, vmin=0, vmax=1, cmap='viridis',
                             shading='nearest', rasterized=True)
     main.set(xlim=(0, 1), ylim=(0, 6), xlabel=r'Momentum $q$ (r.l.u.)',
@@ -69,6 +76,16 @@ def draw(data, wide=False):
     panel(cut, 'b', y=.96)
     cut.text(.95, .875 if wide else .77, f'$q={q[index]:.2f}$',
              ha='right', va='center', transform=cut.transAxes)
+    if not wide:
+        # These dimensions suit this example's type and tick strings.
+        # Leave the final tick at its true position and take its label inward.
+        fig.canvas.draw()
+        title_width = max(ax.yaxis.label.get_window_extent().width for ax in (main, cut))
+        title_x = title_width / fig.bbox.width + .65 / w
+        for ax in (main, cut):
+            pos = ax.get_position()
+            ax.yaxis.set_label_coords(title_x, (pos.y0 + pos.y1) / 2, transform=fig.transFigure)
+            ax.get_xticklabels()[-1].set_ha("right")
     return fig
 
 

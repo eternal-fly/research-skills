@@ -2,7 +2,7 @@
 name: aps-quantum-writing
 description: Use for physics and quantum research manuscripts, scientific reports and figures, from revealing physical phenomena and explaining mechanisms to writing, visual design, final-size review and APS submission formats. Covers condensed matter, quantum simulation, information, error correction and machine learning.
 metadata:
-  version: "2.0"
+  version: "2.0.1"
 ---
 
 # APS Quantum Research: Papers, Reports, and Figures
@@ -16,6 +16,8 @@ Begin with the scientific question. Ask what physical change would explain the o
 **Make the physical distinction visible.** For a mechanism, ask what a reader would see if a competing explanation held. [Show where the predictions differ](references/branch-figures.md#make-the-deciding-observation-visible). If readers have to subtract panels by eye, bring the change and its reference together. Check the printed figure against the full calculation for hidden exceptions. Borrow the comparison from a sample and choose the form for this problem.
 
 **Before recommending, drawing or revising a figure**, inspect a [relevant sample image](references/branch-figures.md#inspect-a-sample-figure) of your choice. Borrow a useful visual relationship. For new quantitative plots, use the local [paper profile](references/paper-composition.md), four-sided thin frames, inward ticks and consistent printed type. When comparing series, first try a [small frameless legend inside the axes](references/paper-composition.md#put-the-key-where-the-reader-compares-the-data). Show the actual line and marker beside a short label in natural empty space. Try one column first when it preserves the evidence. Respect a specified width.
+
+**For single-column figures**, [check both edges in the typeset paper](references/paper-composition.md#fit-a-single-column). Bring the visible artwork close to both text margins. Align stacked plot frames exactly and keep them thin. Allow small shifts in y-axis titles, but keep every title clear of the tick numbers in all panels and figures printed at the same width.
 
 **Before drafting a paper**, default to [letting the author choose by section](references/branch-planning.md#choose-figures-and-tables-by-section). Present all recommended figures and tables with their proposed locations, ask which to use in each section and wait for the answer before writing manuscript prose. Honor choices already made or delegated.
 

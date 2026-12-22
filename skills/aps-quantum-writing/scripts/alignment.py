@@ -49,3 +49,92 @@ def alignment(fig, *, width_mm=None, stacks=(), rows=(), vertical_keys=(), horiz
     if not report["groups"]:
         raise ValueError("Declare the intended alignment before checking it")
     return report
+
+
+def column_report(*stacks, width_mm=None, review_mm=1.0):
+    """Compare full-column stacks, one sequence of main axes per figure.
+
+    Measure text boxes from the corresponding outer edge at the printed size.
+    The canvas is assumed to fill the column. A positive title-to-tick gap
+    separates all titles from all numbers, including those in other figures.
+    This diagnostic never repositions artists. Inspect actual ink in the PDF.
+    """
+    if not stacks or not np.isfinite(review_mm) or review_mm < 0:
+        raise ValueError("Supply column stacks and a nonnegative review distance")
+    sides = ("left", "right")
+    report = {"warnings": [], "panels": [], "frame_spread_mm": [], "sides": {}}
+    warn = report["warnings"].append
+    width = width_mm
+    for i, group in enumerate(stacks, 1):
+        axes = tuple(group)
+        if not axes or len(set(axes)) != len(axes):
+            raise ValueError("Supply distinct main axes in each stack")
+        fig = axes[0].figure
+        if any(a.figure is not fig or not a.get_visible() or not a.axison for a in axes):
+            raise ValueError("Each stack needs visible axes from one figure")
+        native = 25.4 * fig.get_figwidth()
+        if width is None:
+            width = native
+        if not np.isfinite(width) or width <= 0:
+            raise ValueError("Expected a positive, finite print width")
+        if width_mm is None and abs(native - width) > .01:
+            raise ValueError("Compare like widths or supply the shared inserted width_mm")
+        fig.canvas.draw()
+        renderer = fig.canvas.get_renderer()
+        scale = width / fig.bbox.width
+
+        def interval(box, side):
+            if side == "left":
+                return ((box.x0 - fig.bbox.x0) * scale, (box.x1 - fig.bbox.x0) * scale)
+            return ((fig.bbox.x1 - box.x1) * scale, (fig.bbox.x1 - box.x0) * scale)
+
+        spread = {s: float(np.ptp([interval(a.bbox, s)[0] for a in axes])) for s in sides}
+        report["frame_spread_mm"].append(spread)
+        if max(spread.values()) > 1e-6:
+            warn(f"stack{i}.frame")
+        margins = []
+        for j, ax in enumerate(axes, 1):
+            box = ax.get_tightbbox(renderer)
+            edges = {s: float(interval(box, s)[0]) for s in sides}
+            margins.append(edges)
+            panel = dict(id=f"{i}.{j}", margins_mm=edges, title_mm={}, ticks_mm={})
+            report["panels"].append(panel)
+            axis = ax.yaxis
+            if not axis.get_visible():
+                continue
+            label = axis.label
+            if label.get_visible() and label.get_text().strip():
+                side = axis.get_label_position()
+                panel["title_mm"][side] = interval(label.get_window_extent(renderer), side)
+            lo, hi = sorted(axis.get_view_interval())
+            eps = (hi - lo) * 1e-10
+            for tick in (*axis.get_major_ticks(), *axis.get_minor_ticks()):
+                if not tick.get_visible() or not lo - eps <= tick.get_loc() <= hi + eps:
+                    continue
+                for side, text in zip(sides, (tick.label1, tick.label2)):
+                    if text.get_visible() and text.get_text().strip():
+                        span = interval(text.get_window_extent(renderer), side)
+                        panel["ticks_mm"].setdefault(side, []).append(span)
+        for side in sides:
+            margin = min(m[side] for m in margins)
+            if margin > review_mm or margin < -.05:
+                warn(f"stack{i}.{side}_edge")
+
+    for side in sides:
+        titles = [(p["title_mm"][side], p["id"]) for p in report["panels"]
+                  if side in p["title_mm"]]
+        ticks = [(b, p["id"]) for p in report["panels"] for b in p["ticks_mm"].get(side, ())]
+        info = report["sides"][side] = {}
+        if titles:
+            drift = float(np.ptp([b[0] for b, _ in titles]))
+            info["title_spread_mm"] = round(drift, 3)
+            if drift > review_mm:
+                warn(side + ".title_drift")
+        if titles and ticks:
+            title, a = max(titles, key=lambda t: t[0][1])
+            tick, b = min(ticks, key=lambda t: t[0][0])
+            gap = float(tick[0] - title[1])
+            info.update(title_to_ticks_mm=round(gap, 3), title_panel=a, tick_panel=b)
+            if gap <= 0:
+                warn(side + ".title_tick_overlap")
+    return report

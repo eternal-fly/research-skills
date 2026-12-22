@@ -104,6 +104,23 @@ def measure(ink, dpi, label, left, right, top):
                 status=status, issues=problems)
 
 
+def panel_margins(ink, dpi, bands, left, right, top, bottom):
+    """Read separate horizontal strips in absolute page mm, excluding the caption."""
+    pitch = 25.4 / dpi
+    x0, x1 = round(left / pitch), round(right / pitch)
+    rows = []
+    for start, end in bands:
+        if not top <= start < end <= bottom:
+            raise ValueError("Each panel band must lie inside the artwork slot, above the caption.")
+        crop = ink[round(start / pitch):round(end / pitch), x0:x1]
+        m = metrics(crop, pitch)
+        rows.append(dict(top=start, bottom=end, left=m["left_margin_mm"],
+                         right=m["right_margin_mm"]))
+    spread = {side: round(max(p[side] for p in rows) - min(p[side] for p in rows), 3)
+              for side in ("left", "right")}
+    return dict(panel_margins_mm=rows, panel_margin_spread_mm=spread)
+
+
 def audit(args):
     import pdfplumber
     import pypdfium2 as pdfium
@@ -148,7 +165,16 @@ def audit(args):
                 result.update(metrics(ink, 25.4 / args.dpi), status="measured")
             else:
                 result.update(measure(ink, args.dpi, label, left, right, top))
+            if getattr(args, "panel", None):
+                if args.art:
+                    # Include the partial last pixel of the full PDF page.
+                    pitch = 25.4 / args.dpi
+                    bounds = 0, ink.shape[1] * pitch, 0, ink.shape[0] * pitch
+                else:
+                    bounds = left, right, top, result["caption_ink_top_mm"]
+                result.update(panel_margins(ink, args.dpi, args.panel, *bounds))
         except ValueError as exc:
+            result["status"] = "unclear"
             result["issues"].append(str(exc))
         return result
 
@@ -164,11 +190,15 @@ def main(argv=None):
     parser.add_argument("--figure", type=int, help="numeric FIG. label")
     for key in ("left", "right", "top"):
         parser.add_argument("--" + key, type=float, help="slot " + key + " edge in mm")
+    parser.add_argument("--panel", type=float, nargs=2, action="append", metavar=("TOP", "BOTTOM"),
+                        help="measure a panel's visible outer margins in mm from the page top, repeat per panel")
     parser.add_argument("--dpi", default=300, type=int, help="raster dpi (150-1200)")
     args = parser.parse_args(argv)
     slot = (args.figure, args.left, args.right, args.top)
     if not 150 <= args.dpi <= 1200:
         parser.error("--dpi must be between 150 and 1200")
+    if args.inventory and args.panel:
+        parser.error("choose a placed figure or --art for panel measurements")
     if args.inventory or args.art:
         if any(v is not None for v in slot):
             parser.error("omit the figure and slot in inventory or art mode")

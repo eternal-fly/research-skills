@@ -72,6 +72,34 @@ class TestPrintAudit(unittest.TestCase):
         self.assertAlmostEqual(data["right_margin_mm"], 88 - 230 * audit.MM, delta=0.12)
         self.assertAlmostEqual(data["center_offset_mm"], 190 * audit.MM - 68.5, delta=0.12)
 
+    def test_panel_bands_use_column_coordinates_and_exclude_neighbors(self):
+        data = self.run_pdf(self.slot + " --panel 13 22 --panel 24 40")
+        self.assertEqual(data["status"], "pass")
+        self.assertEqual(len(data["panel_margins_mm"]), 2)
+        for band in data["panel_margins_mm"]:
+            self.assertAlmostEqual(band["left"], data["left_margin_mm"])
+            self.assertAlmostEqual(band["right"], data["right_margin_mm"])
+        self.assertEqual(data["panel_margin_spread_mm"], {"left": 0, "right": 0})
+        invalid = self.run_pdf(self.slot + " --panel 40 58")
+        self.assertEqual(invalid["status"], "unclear")
+
+    def test_panel_bands_reveal_insets_hidden_by_combined_bounds(self):
+        import numpy as np
+        ink = np.zeros((200, 900), dtype=bool)
+        ink[10:75, 35:895] = True
+        ink[110:180, 98:879] = True
+        report = audit.panel_margins(ink, 254, [(0, 9), (10, 19)], 0, 90, 0, 20)
+        self.assertEqual(report["panel_margin_spread_mm"], {"left": 6.3, "right": 1.6})
+        self.assertEqual(report["panel_margins_mm"][1]["left"], 9.8)
+        with self.assertRaises(ValueError):
+            audit.panel_margins(ink, 254, [(8, 10)], 0, 90, 0, 20)
+
+    def test_full_width_band_includes_the_last_partial_pixel(self):
+        data = self.run_pdf("--art --dpi 300 --panel 0 70")
+        panel = data["panel_margins_mm"][0]
+        self.assertEqual(panel["left"], data["left_margin_mm"])
+        self.assertEqual(panel["right"], data["right_margin_mm"])
+
     def test_bad_gaps(self):
         for bottom in (72, 91):
             data = self.run_pdf(self.slot, bottom=bottom)

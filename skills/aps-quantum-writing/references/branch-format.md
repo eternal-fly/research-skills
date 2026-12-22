@@ -1,6 +1,6 @@
 # Manuscript-format reference: titles, abstracts, figure placement, and column layout
 
-For figure span, frame alignment, keys, caption typography, white space and the actual figure-to-caption gap, [check the composed page](color-and-layout.md#fit-the-page-then-the-panel). Measure standalone padding separately from class spacing. Respect the requested class and article type.
+For figure span, frame alignment, keys, caption typography, white space and the actual figure-to-caption gap, [check the composed page](color-and-layout.md#fit-the-page-then-the-panel). For [single-column artwork](paper-composition.md#fit-a-single-column), verify the visible left and right edges against the actual text column in the compiled PDF. Measure standalone padding separately from class spacing. Respect the requested class and article type.
 
 Use the [2026-12-16 journal and submission checks](aps-format.md) for the current article type, declarations and source files. Distinguish requirements, recommendations, production examples and author preferences.
 

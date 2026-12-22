@@ -63,6 +63,6 @@ For a comparison using different lines or symbols, first try a [frameless key in
 
 ## Check the finished figure
 
-Read the [figures with the paper](whole-figures.md) at final size. Repeat the [panel decision](#does-this-panel-need-a-figure) using the final neighbors and caption. Compare the result with the sample. What draws the eye first, and is it the effect or comparison that matters here? If detail is hard to follow, try changing the scale, arrangement or emphasis. Keep sources, transformations, relevant uncertainty and limits clear.
+Read the [figures with the paper](whole-figures.md) at final size. [Compare single-column figures together](paper-composition.md#fit-a-single-column) to check visible margins, title and tick positions, and thin aligned frames. Repeat the [panel decision](#does-this-panel-need-a-figure) using the final neighbors and caption. Compare the result with the sample. What draws the eye first, and is it the effect or comparison that matters here? If detail is hard to follow, try changing the scale, arrangement or emphasis. Keep sources, transformations, relevant uncertainty and limits clear.
 
 Choose the relevant [quantum example](quantum-figure-recipes.md), [color and layout](color-and-layout.md), [print checks](figure-style.md) or [plotting tools](physics-tools.md). Structured records are optional. Decide explicitly which physical object each visual cue identifies. For a full paper, offer the author the [section-by-section choice](branch-planning.md#choose-figures-and-tables-by-section) before drafting.

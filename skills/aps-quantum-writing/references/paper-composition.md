@@ -1,6 +1,6 @@
 # Local profile for new scientific plots
 
-These are the paper profile defaults for version 2.0. An author's supplied figure choices, an explicit width or a reproduction request take priority. Apply them to data graphics, including quantitative insets. A diagram can use its natural boundaries.
+These are the paper profile defaults for version 2.0.1. An author's supplied figure choices, an explicit width or a reproduction request take priority. Apply them to data graphics, including quantitative insets. A diagram can use its natural boundaries.
 
 ## Choose the comparison before the grid
 
@@ -30,6 +30,18 @@ key = data_legend(ax, ncols="auto")
 ~~~
 
 Use the optional `inside_only=True` when testing a particular panel without changing its geometry. If there is no room, the call raises a placement error and restores the previous legend. Try a panel with the same mapping or another readable arrangement. Verify the final export in color and grayscale. The numbered figure caption remains below the artwork.
+
+## Fit a single column
+
+Use the actual text edges of the target column in the final manuscript. This is the author's layout preference. A full-width `\includegraphics` box can still contain substantial side padding.
+
+- **Both margins.** Bring the leftmost visible label close to the left text edge and the rightmost label, scale or frame close to the right text edge. Leave just enough clearance for the complete glyphs and strokes. Include minus signs, exponents and units. If an endpoint tick overhangs, allow for it or anchor its text inward while keeping the tick in place.
+- **Titles and numbers.** Compare panels and separate figures at the same printed width, lining up their column edges. Allow small optical shifts between y-axis titles. Viewed down the page, the titles should form a narrow band outside all the y-tick numbers. A title in one plot must never fall over the numbers in another. Size the shared space for the widest rendered number, such as `−0.05` alongside `6`. Mirror the check for right-hand axes.
+- **Frames.** Give the main panels in each vertical stack identical left and right frame coordinates. Insets have their own geometry. Keep the original thin strokes (0.66 pt in the paper preset). Do not thicken borders or draw a second outline to mask a mismatch.
+
+In Matplotlib, draw with the final fonts and tick formatters. Reserve room for the title and tick labels separately. Set common frame bounds, then adjust a drifting title with `ax.yaxis.set_label_coords` in figure coordinates if needed. Equal `labelpad` alone follows each panel's tick widths. Recheck after any automatic layout pass. Preserve the data limits, scale and type size.
+
+Overlay vertical guides at the text edges in a proof or compare rendered crops at the same scale. Check each panel's outer ink, the separation of titles and numbers across figures, and both frame edges independently. Correct padding inside the artwork at its source. If the whole image is displaced, correct placement in the manuscript. Recompile and inspect again at reading size. The [optional checks](color-and-layout.md#fit-the-page-then-the-panel) can locate discrepancies.
 
 ## Trial at inserted size
 

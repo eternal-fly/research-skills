@@ -81,9 +81,16 @@ If position already carries a quantity clearly, an additional color scale may be
 
 Use the target class's `\columnwidth`, `\textwidth` and usable height with the caption in place. A local REVTeX proof measured 246 and 510 TeX pt, about 86.46 and 179.25 mm. The familiar 85 and 178 mm presets only approximate these. A single map may benefit from the full page width. Several panels can fit a column. APS also describes 1.5-column figures for detailed content. Check that the template supports the placement you choose.
 
-When planning space, estimate label and tick extents before assigning the data area. One 85 mm example uses 13 mm for labels, 69 mm for the plotted area and 3 mm for a safe outer margin. An adjacent colorbar might use 13 + 53 + 2 + 3 + 14 mm for label, frame, gap, bar and ticks. These allocations are examples. Preserve meaningful empty regions in the data.
+Fit [single-column artwork](paper-composition.md#fit-a-single-column) to the text edges. Budget for the widest ticks, axis titles and any colorbar before assigning the frame width. Preserve meaningful empty regions in the data.
 
-If panels are meant to align, use common scale lengths where appropriate. The optional [alignment checker](../scripts/alignment.py) accepts `alignment(fig, width_mm=85, stacks=[(a,b)], vertical_keys=[(a,bar.ax)])`. Specify only intended peers. Local spacing guides include 1–3 mm of outer clearance and 2–5 mm between decorated panels. A difference above 0.5 mm between corresponding edges may merit inspection.
+To check two figures at one printed width, pass each stack of main axes separately to the optional [alignment checker](../scripts/alignment.py). Omit insets. Use the actual inserted width if it differs from the canvas.
+
+```python
+from scripts.alignment import column_report
+review = column_report((a, b), (c, d, e), width_mm=column_mm)
+```
+
+Check `frame_spread_mm` within each stack. Under `sides`, a positive `title_to_ticks_mm` means every y-title box on that side clears the tick numbers in both figures. A nonpositive gap identifies the limiting pair as figure.panel, even if the two figures pass separately. `review_mm` (default 1 mm) prompts inspection of excess padding or title drift. Choose it for the proof at hand. Small optical differences are welcome. This check uses Matplotlib text boxes and assumes each canvas fills the column. The existing `alignment` helper also reviews rows and colorbar lengths.
 
 The [technical baseline](figure-style.md) gives adjustable type and stroke suggestions. For APS verify minimum printed heights of 2 mm for capitals and numerals, 1 mm point diameter and 0.18 mm curve width. APS advises avoiding small open symbols, shading and cross-hatching. Consider the meaning of continuous calibrated fields separately from decorative shading. Use a legend, shared key or local labels wherever they are clearest.
 
@@ -97,7 +104,9 @@ python scripts/print_audit.py paper.pdf --inventory
 python scripts/print_audit.py paper.pdf --page 1 --figure 1 --left 111.84 --right 198.3 --top 51 --dpi 600
 ```
 
-Those coordinates are for one proof only. The optional audit requires NumPy, pdfplumber and pypdfium2. With the [worked plots](worked-plots.md), changing only the lower axes geometry shortened the three ink-to-caption gaps from 7.705-9.821 to 5.715-5.800 mm in local PRB/PRL reprint trials at 600 dpi. Caption label font sizes stayed at approximately 8.97 PDF pt. One raster pixel is about 0.042 mm. These results document a local fix. They do not establish typical journal spacing or validate a complete manuscript.
+Those coordinates are for one proof only. For a stack, repeat `--panel TOP BOTTOM` using millimetres down from the page top. Choose a band for each main panel that contains the side labels and excludes the caption and adjacent panels. Measure from the actual text edges supplied as `--left` and `--right`. For example, use `--art --panel 0 63 --panel 65 101` on the standalone 102 mm tall column example. Review `panel_margins_mm` for both sides. These are distances to the outermost ink in each band. Check which mark produced the edge and compare the titles to the numbers visually. A passing caption gap alone says nothing about that alignment.
+
+The optional audit requires NumPy, pdfplumber and pypdfium2. With the [worked plots](worked-plots.md), changing only the lower axes geometry shortened the three ink-to-caption gaps from 7.705-9.821 to 5.715-5.800 mm in local PRB/PRL reprint trials at 600 dpi. Caption label font sizes stayed at approximately 8.97 PDF pt. One raster pixel is about 0.042 mm. These results document a local fix. They do not establish typical journal spacing or validate a complete manuscript.
 
 ## Review the whole comparison
 

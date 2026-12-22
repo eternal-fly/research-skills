@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1 (2026-12-22)
+
+- Fit visible single-column artwork to both text edges. Align stacked frames and preserve thin strokes. Allow small optical shifts of y-axis titles while keeping them separate from the tick numbers of every same-width figure.
+- Update the single-column spectrum example. Add optional checks for title and tick positions across figures and for individual panel margins in the typeset PDF.
+
 ## 2.0 (2026-12-19)
 
 - Plan which observations to preserve before reducing data. Compare competing explanations and show the physical difference that separates them.
