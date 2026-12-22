@@ -80,6 +80,13 @@ def draw(data, wide=False):
         # These dimensions suit this example's type and tick strings.
         # Leave the final tick at its true position and take its label inward.
         fig.canvas.draw()
+        # Math text extents vary across renderers. Keep the lower label
+        # inside the page without moving the shared left and right edges.
+        bottom = cut.xaxis.label.get_window_extent().y0 / fig.bbox.height
+        extra = .25 / h - bottom
+        if extra > 0:
+            pos = cut.get_position()
+            cut.set_position([pos.x0, pos.y0 + extra, pos.width, pos.height - extra])
         title_width = max(ax.yaxis.label.get_window_extent().width for ax in (main, cut))
         title_x = title_width / fig.bbox.width + .65 / w
         for ax in (main, cut):

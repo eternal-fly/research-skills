@@ -135,6 +135,15 @@ class PaperArtwork(unittest.TestCase):
             with self.assertRaises(ValueError):
                 column_report([main, wide.axes[0]])
 
+    def test_column_reserves_space_for_taller_bottom_labels(self):
+        # Simulate extra vertical space used by a different type renderer.
+        with style(preset="paper"), mpl.rc_context({"xtick.major.pad": 9.0}):
+            fig = draw(synthetic_spectrum())
+            report = layout_report(fig)
+            self.assertFalse(report["flags"], report)
+            self.assertGreaterEqual(report["margins_mm"]["bottom"], .2)
+            self.assertFalse(column_report(fig.axes)["warnings"])
+
     def test_same_samples_in_aligned_and_stacked_prints(self):
         q, energy, response, index = data = synthetic_spectrum()
         with style(preset="paper"):
