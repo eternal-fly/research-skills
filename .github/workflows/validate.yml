@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: skills/aps-quantum-writing
+        working-directory: research-skills/skills/aps-quantum-writing
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,5 +23,5 @@ jobs:
       - name: Test numerical examples and distribution
         run: python -m unittest discover -s tests -v
       - name: Test release source consistency
-        working-directory: .
+        working-directory: research-skills
         run: python -m unittest discover -s scripts -p 'test_build_release*.py' -v
