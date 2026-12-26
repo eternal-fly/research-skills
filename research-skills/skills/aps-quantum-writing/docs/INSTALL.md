@@ -6,11 +6,11 @@ This is a file-based agent skill, not a desktop executable or a Python package. 
 
 ### A. Current source or historical ZIP
 
-For 2.0.1, use the supplied skill directory or open the [source folder](https://github.com/eternal-fly/research-skills/tree/main/skills/aps-quantum-writing) in a matching checkout as described in section D. Check `VERSION` and verify the files against `SHA256SUMS` from inside that folder, for example with `sha256sum -c SHA256SUMS` on Linux. Continue with section B or C.
+For 2.1.0, use the supplied skill directory or open the [source folder](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) in a matching checkout as described in section D. Check `VERSION` and verify the files against `SHA256SUMS` from inside that folder, for example with `sha256sum -c SHA256SUMS` on Linux. Continue with section B or C.
 
 For the historical 1.4 package only, follow these steps.
 
-1. Download `aps-quantum-writing-1.4.zip` and `SHA256SUMS` from the repository's [v1.4 release](https://github.com/eternal-fly/research-skills/releases/tag/v1.4).
+1. Download `aps-quantum-writing-1.4.zip` and `SHA256SUMS` from the repository's [v1.4 release](https://github.com/eternal-fly/skills-git/releases/tag/v1.4).
 2. Verify the checksum using your operating system's checksum utility.
 3. Extract the ZIP. The resulting folder must contain `SKILL.md` directly, with `references`, `assets`, `scripts`, `docs`, and the license beside it.
 4. Place the complete folder in a location supported by your agent, or use the manual route below.
@@ -48,7 +48,7 @@ A chat interface that cannot read the folder cannot automatically follow its rel
 
 ### D. Source checkout
 
-Clone the [public repository](https://github.com/eternal-fly/research-skills) into a new directory. The default branch holds the latest source. Select a specific commit to reproduce a version. Copy the complete `skills/aps-quantum-writing` directory, including `SHA256SUMS` and `LICENSE`.
+Clone the [public repository](https://github.com/eternal-fly/skills-git) into a new directory. The default branch holds the latest source. Select a specific commit to reproduce a version. From the repository root, copy the complete `research-skills/skills/aps-quantum-writing` directory, including `SHA256SUMS` and `LICENSE`.
 
 ## Requirements by task
 

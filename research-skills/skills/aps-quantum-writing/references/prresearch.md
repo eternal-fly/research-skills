@@ -19,9 +19,9 @@ Load this reference as needed once Physical Review Research (PRR/PRResearch) is 
 
 ## Introduction and conclusion
 
-Carry the same discriminating comparison across the two passages. The introduction explains why the observable, control, or normalization can separate two explanations. The conclusion gives the outcome on those same terms. When a gain has two possible sources, identify which quantity changed and what the comparison held fixed. A number is worth repeating when its comparator makes that distinction legible.
+In the [Introduction](branch-writing.md#introduction), carry a physical comparison from the earliest measurements to the observable, control or normalization that makes the present distinction possible. State how the work resolves that distinction and how the tests fit together.
 
-For a model-based comparison, the measured quantity can come first and the inferred parameter second. In a continuous Letter, check where the physical interpretation actually occurs. A closing Methods passage can retain its own purpose without acquiring a summary paragraph. [Physical Review Research passages](../evidence/paragraph-order-review.md#physical-review-research)
+In [Conclusions](branch-writing.md#conclusion), explain which quantity changed and what stayed fixed. Distinguish what was measured from what the model infers. Connect this interpretation to a regime or measurement where a further distinction would matter. Keep a separate Methods passage technical. [Physical Review Research passages](../evidence/paragraph-order-review.md#physical-review-research)
 
 ## Figures
 

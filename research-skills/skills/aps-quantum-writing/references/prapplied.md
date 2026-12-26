@@ -20,9 +20,9 @@ Load this reference as needed when the target is Physical Review Applied (PR App
 
 ## Introduction and conclusion
 
-At the end of the introduction, connect the practical bottleneck to the physical design variable and the metric that can judge it. The comparison can be specified here even when the numerical performance belongs with the results. For a shared control line, for example, the relevant sequence was the interference problem, the frequency spacing, and the predicted gate fidelity.
+Near the end of the [Introduction](branch-writing.md#introduction), connect the practical bottleneck to the physical design variable and the metric that can judge it. Give the outcome and explain why this comparison answers the question. Detailed performance curves belong with the results.
 
-When a device or design is the contribution, open the conclusion with the capability and its decisive comparison. If the verdict hinges on how advantage is counted, define the operational metric first, then give the conditioned verdict, including a measured or calculated null. Preserve the difference between modeled design performance and a demonstrated device capability. [Physical Review Applied passages](../evidence/paragraph-order-review.md#physical-review-applied)
+In [Conclusions](branch-writing.md#conclusion), give the answer under the relevant metric and operating conditions, including a measured or calculated null. Explain which design choice, comparator or cost determines it. The next useful question can concern the physical change needed to alter that verdict. [Physical Review Applied passages](../evidence/paragraph-order-review.md#physical-review-applied)
 
 ## Figures
 

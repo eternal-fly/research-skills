@@ -10,13 +10,13 @@ Use visible italic, unnumbered run-in `Introduction—` and `Conclusions—` in 
 
 For a complete introduction or conclusion, first use the [WRITING branch](branch-writing.md) to develop the problem, closest literature, and central physical proposition. [PLANNING](branch-planning.md) coordinates the title/abstract and layout.
 
-Provide enough background to make the problem intelligible, and bring the central finding into view early. Organize the core space around the most explanatory evidence. Mathematically necessary definitions may precede the research gap, and a figure or table may carry a key comparison.
+Give the central finding early in the abstract. In the Introduction, build toward it through the development of the field. Organize the core space around the most explanatory evidence. Use a specific reference to the End Matter for supporting derivations or numerical tables placed there. Check that the destination exists and use its actual heading. Mathematically necessary definitions may precede the research gap, and a figure or table may carry a key comparison.
 
 ## Introduction and conclusion
 
-When the advance is a physical relation, the close of the introduction can state it before the model. Keep a defining distinction, such as directional versus total emission, beside the relation it qualifies. For a theorem, the definition of the event being bounded can earn that space first.
+Develop one physical contrast across the [Introduction](branch-writing.md#introduction). For a short Letter, keep each step of the history focused on what the next experiment or argument inherited. When the system is controllable, make clear which knob could distinguish the competing accounts. State the answer and the logic of the test before the body.
 
-In the closing passage, a law that the reader can now interpret can lead directly. When control of an experimental system makes the phenomenon visible, briefly identify what was varied and give the observed change next. Both orders work in continuous text. [PRL passages](../evidence/paragraph-order-review.md#physical-review-letters)
+Open [Conclusions](branch-writing.md#conclusion) with the answer in terms a neighboring physicist can interpret. Explain why varying the control supports that interpretation. End with the next distinction that control could reveal. [PRL passages](../evidence/paragraph-order-review.md#physical-review-letters)
 
 The reviewed examples include short abstracts, different main-text sequences, and theoretical papers with no main figures. Choose the form that serves the argument rather than prescribing sentence or figure counts. See [APS formatting](aps-format.md) for specific requirements.
 

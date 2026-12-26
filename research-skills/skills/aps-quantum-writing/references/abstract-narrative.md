@@ -1,14 +1,16 @@
 # Abstracts: make the physical answer intelligible
 
-For the relationship between the abstract, introduction and final synthesis, use [paragraph progression](argument-and-paragraphs.md). The [current format matrix](aps-format.md) governs venue-specific constraints. Check the meaning again after meeting length.
+Compare the abstract with the [Introduction and Conclusions](branch-writing.md) and the decisive result. Consult the [format matrix](aps-format.md) for submission work.
 
 Integrated in APS Quantum Writing 1.1.0 from the user-supplied revision-3 supplement dated 2026-10-21. This reference belongs to WRITING. Consult the journal profile relevant to the requested abstract.
 
 ## Purpose and precedence
 
-An abstract is a short, self-contained scientific argument, not a miniature table of contents or a list of completed tasks. Its reader should understand what question is answered, what is established, and why that answer changes physical understanding or a well-defined scientific capability. Connect these elements through the actual reasoning in the paper.
+In every technical abstract, give the reader a specific reason to care about the answer. A familiar measurement may admit two interpretations, a prediction may fail in an accessible regime, or an attractive theoretical gain may disappear in the quantity that is actually measured. State the difficulty economically. Bring the work and its strongest supported finding into view early, show which idea or comparison makes the answer credible and make the consequence explicit. A result can lead when the contrast is clear from the result itself.
 
-Scientific accuracy comes first; current journal/article-type requirements come next. The narrative choices here are editorial recommendations informed by identified examples, not universal properties of APS articles or predictors of acceptance. Article type and contribution type matter as much as the journal. A direct result-first opening, a necessary enumeration, or an ending on a measurement can be excellent. A rigid background–gap–method–result–impact template cannot accommodate every paper.
+The tension comes from what was genuinely difficult to distinguish or achieve. A null result, a bound or a newly resolved mechanism can change a decision. State that change in concrete terms. Remove generic importance claims, lists of techniques and promises of broad impact. Let the science determine the number of sentences. See the [seven journal examples](writing-examples.md) for different ways to make the stakes visible.
+
+**Write for understanding before counting.** For all journals and article types, including Letters and abstract-only revisions, keep the language concise without enforcing a word or character quota during composition. Never let a target erase the contribution, its necessary conditions or its value. The [submission check](#format-and-source-conflicts) is separate.
 
 “Physical significance” does not require a new microscopic mechanism. It can be an explanation, a new phenomenon, a distinction between physical regimes, a conceptual relation, a measurement or control capability, an impossibility result, or a resource/accuracy boundary that changes what is achievable. Translate mathematics or performance into its actual scientific consequence. Do not append an invented mechanism or a speculative application to make the result sound more physical.
 
@@ -166,14 +168,16 @@ A short test for drafts dominated by validation is to ask how much of the scient
 
 Compare the final abstract with the actual results and the evidence for them. If omitting a finding changes the answer, restore it, even when the previous abstract omitted it. A regime in which an apparent gain reverses may be essential.
 
-Can a reader identify what was found, the decisive idea or comparison, and why the evidence supports the answer? Trace each substantive claim in the delivered abstract to its source. Keep evidence type, assumptions, units and comparators where they affect meaning. A predicted crossover and a measured gain at one setting require distinct verbs.
+Can a reader say what was at stake, what the authors actually did, what was learned and which judgment or capability changed? Trace each claim to its source. Keep evidence type, assumptions, units and comparators where they affect meaning. A predicted crossover and a measured gain at one setting require distinct verbs.
 
 Recheck essential results and their scope after shortening or typesetting. For an abstract-only revision, deliver the complete paragraph unless the user requests a narrower edit. If the central outcome is absent from the source, identify that gap outside the manuscript. A narrower supported answer may settle a real part of the question.
 
 ## Format and source conflicts
 
-Follow current official requirements rather than deriving limits from sample lengths. For these seven targets, the technical abstract is normally a self-contained single paragraph without displayed equations or tables; explain indispensable abbreviations. Normally avoid citations. If one is indispensable, follow current APS guidance for a self-contained citation rather than relying on a main-text reference number. Other APS journals/article types can have different conventions.
+For ordinary writing and revision, an abstract that needs a little more room can keep it. A journal name or a request for a concise abstract alone does not impose a hard cap. When the user requests a specific maximum, meet it while preserving the scientific answer. For an explicit submission check, verify the current instructions, count the actual text and flag any conflict outside the manuscript. For a submission-ready version, resolve the conflict before claiming compliance. Cut repetition and secondary detail first. If the claims cannot be stated accurately within the verified limit, identify what needs the author's decision.
 
-The November 2026 APS guide, II.E, specifies at most 600 characters for PRL. For a submission draft, count characters in the final visible paragraph, including spaces, punctuation and inline symbols. Confirm how the submission form counts mathematical notation when that affects the limit. For the other six journals the guide gives about 5% of article length and fewer than 500 words. Recent published PRL abstracts can be longer. For submission use the written limit or a documented current journal instruction. Compress background and repeated detail before cutting an essential result or its condition. [APS Journals Style Guide](https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf)
+The technical abstract is normally one self-contained paragraph. Explain indispensable abbreviations. Keep displayed equations, tables and numbered citations out of it. Follow current APS instructions if a self-contained attribution is essential. A Popular Summary or a suitability statement has a separate purpose and length policy.
+
+For reference at submission, the November 2026 [APS Journals Style Guide, II.E](https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf#page=11) lists 600 characters for PRL and about 5% of the article length and fewer than 500 words for the other six journals. Check the current article type and portal. Include spaces and punctuation when estimating visible characters and verify the handling of inline mathematics where material.
 
 See the [November 2026 seven-journal comparison](../evidence/abstract-and-heading-review-2026-11-27.md) and the [October abstract evidence](abstract-evidence.md) for the different review samples.

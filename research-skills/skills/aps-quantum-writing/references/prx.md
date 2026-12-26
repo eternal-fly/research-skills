@@ -20,9 +20,9 @@ Load this reference as needed when the target is Physical Review X (PRX), and co
 
 ## Introduction and conclusion
 
-The introduction can end on the specific physical origin or comparison at stake when Results begins by establishing where that distinction can be observed. A first paragraph identifying a material surface or a working point can be part of the answer's development. When the claim already has a compact formulation, state it and use a roadmap to distinguish the reasoning from the tests.
+Use the [Introduction](branch-writing.md#introduction) to establish the broader physical problem and explain which earlier assumptions still control the closest account. Give the answer even when Results must first teach readers to interpret a new quantity. Explain how theory and independent tests contribute to that answer.
 
-Lead the closing passage with the physical judgment the evidence changes. Explain how each observation or calculation bears on it. For a platform paper, measured scale and performance may carry that judgment, while projected performance belongs to a separate claim. A summary embedded in Results and an Outlook that opens with a demonstrated capability are both viable. [Physical Review X passages](../evidence/paragraph-order-review.md#physical-review-x)
+In [Conclusions](branch-writing.md#conclusion), synthesize the physical judgment that the different observations or calculations jointly support. Distinguish a measured capability from a projection. Explain what might change when the theory is tested in a new regime and why the distinction matters. [Physical Review X passages](../evidence/paragraph-order-review.md#physical-review-x)
 
 ## Figures
 

@@ -4,6 +4,8 @@ Use this reference when prose is templated, awkwardly translated, inflated, or e
 
 For main-text and supporting-prose punctuation and citation introductions, apply [prose conventions](prose-conventions.md), even when the original sentence is otherwise natural. Preserve mathematical, heading and reference roles while rewriting narrative colons, explanatory dashes, preprint identifiers and publication-status labels into connected scientific statements.
 
+For a complete paper, preserve the [development of the question](branch-writing.md#introduction) and the [research direction grounded in the answer](branch-writing.md#the-last-paragraph). Keep their wording natural and specific to the work.
+
 ## Repair the logic before changing the voice
 
 Identify the judgment readers should gain from the paragraph: what is known, which evidence changes the understanding, and how far the resulting claim can reach. Let each sentence take up a physical object, contradiction, quantity, or question from the preceding one. Connectives mark genuine relationships; they cannot replace reasoning. Causal words require causal evidence. A paragraph may include definitions, explanations, counterexamples, or turns in the argument; it need not always resolve into the same three-sentence rhythm.

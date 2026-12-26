@@ -4,7 +4,7 @@ Scope covers original research in PRL, PRA, PRB, PRX Quantum, Physical Review Ap
 
 ## Headings for a complete manuscript
 
-For full drafts and full formatting revisions, print **Introduction** at the beginning of the main text and **Conclusions** at the end of the scientific argument. Group the intervening material under headings that identify actual parts of the work, such as a physical model, an experimental comparison or a proof. Choose their number and wording from the science. Shortening a Letter preserves its titled opening and closing. This standing manuscript preference selects a sectioned layout. APS permits editorial discretion over the presence of headings.
+For full drafts and full formatting revisions, print **Introduction** at the beginning of the main text and **Conclusions** at the end of the scientific argument. Group the intervening material under headings that identify actual parts of the work, such as a physical model, an experimental comparison or a proof. Choose their number and wording from the science. Shortening a Letter preserves both headings and the author's [Introduction](branch-writing.md#introduction) and [Conclusions](branch-writing.md#conclusion) requirements. The typesetting examples illustrate headings only. This standing manuscript preference selects a sectioned layout. APS permits editorial discretion over the presence of headings.
 
 | Journal | Article type | Opening and closing in the manuscript |
 |---|---|---|

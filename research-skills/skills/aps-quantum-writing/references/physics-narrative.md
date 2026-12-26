@@ -34,7 +34,7 @@ Use these relationships only when the materials actually supply the correspondin
 
 ## Judgments that support natural expression
 
-Concrete subjects and verbs can clarify the relationship. A mode hybridizes, a bound follows or a measurement resolves two states. Keep enough background to explain the problem and its relation to previous work. See the [writing branch](branch-writing.md) for options in introductions and conclusions.
+Concrete subjects and verbs can clarify the relationship. A mode hybridizes, a bound follows or a measurement resolves two states. Keep enough background to explain the problem and its relation to previous work. Use the [required opening and closing sequence](branch-writing.md#introduction) for research papers.
 
 Develop a condition when it helps explain the result. A reference to a previously defined model can suffice elsewhere. State the supported domain, approximations and consequential uncertainties. Avoid lists of unperformed operations and generic limitations. The [direct prose guide](prl-direct-prose.md#final-manuscript-pass) offers further editing options.
 

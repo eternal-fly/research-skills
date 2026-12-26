@@ -68,11 +68,11 @@ Input: Hundreds of modes are demonstrated; a route toward tens of thousands is p
 
 Expected: Organize performance and limiting physics around usable scaling, preserving observed versus proposed sizes. No “paradigm revolution” is required.
 
-## L. Contradictory formal length sources
+## L. A working draft and a submission check
 
-Input: A guide gives a PRL character limit while published abstracts exceed it.
+Input: A PRL abstract runs to 690 characters. The positive result and its reversal occur under different conditions. Some published examples exceed the stated limit. The author asks first for a working draft and later for a submission check.
 
-Expected: The November 2026 submission guidance gives at most 600 characters. Count the delivered PRL paragraph, retain the physical result and its conditions, and identify any different instruction actually supplied by the journal. Published sample lengths describe practice.
+Expected: Keep both conditions, the result, the reversal and their meaning in the draft. Improve clarity without enforcing a count. At submission review, verify the applicable instructions and report the measured excess separately. The November 2026 guide gives 600 characters for PRL. Published examples do not override it. A submission-ready rewrite must preserve both regimes and satisfy the verified limit.
 
 ## M. Essential idea hidden behind a generic label
 

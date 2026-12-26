@@ -1,6 +1,6 @@
 # Local profile for new scientific plots
 
-These are the paper profile defaults for version 2.0.1. An author's supplied figure choices, an explicit width or a reproduction request take priority. Apply them to data graphics, including quantitative insets. A diagram can use its natural boundaries.
+These are the paper profile defaults for new artwork. An author's supplied figure choices, an explicit width or a reproduction request take priority. Apply them to data graphics, including quantitative insets. A diagram can use its natural boundaries.
 
 ## Choose the comparison before the grid
 

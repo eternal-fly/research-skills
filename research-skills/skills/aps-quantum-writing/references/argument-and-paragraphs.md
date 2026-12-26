@@ -8,25 +8,25 @@ Before rhetoric, identify the strongest previous answer, one unresolved distinct
 
 Check removal twice. Would the preceding work already entail this result under the same conditions? If yes, narrow novelty. Which central statement, explanation or boundary would a reader lose the ability to check if this result disappeared? A decisive explanation may leave every word of the title intact. Identify the missing evidence or move a redundant result. An independent control can be indispensable. If two groups of results survive separation without a loss of explanatory or predictive content, reconsider scope. Keep these checks independent from journal prestige and prose quality.
 
-## Choose an opening for this problem
+## From the field to the particular problem
 
-| Situation | Productive first paragraph | What the introduction can lead toward |
+Follow the [required Introduction sequence](branch-writing.md#introduction). Establish the physical background in the first sentence and the original work in that paragraph. Use the remaining development paragraphs to explain how each advance made the next comparison meaningful. The table offers possible connections. The present paper enters only after the three or four development paragraphs and the paragraph that states the problem.
+
+| Study | Development in the literature | Question and answer to develop next |
 |---|---|---|
-| Measurement protocol | Explain what an otherwise inaccessible quantity distinguishes. Name the routine data or controllable resource only once the obstacle is clear. | Expose the identity or intervention that converts the resource into the quantity. Distinguish the proposed protocol, the model test and any demonstrated implementation. |
-| Materials calculation | Bring two plausible responses or conflicting predictions into contact. Establish which physical distinction makes that disagreement consequential. | Name the approximation and the changed variable. Identify the comparison that tests a possible reconciliation. If competing models remain viable, state the sensitivity or unresolved distinction. |
-| Theory and bounds | Show the decision that current bounds leave open in a specified access model. A small example can reveal the missing quantifier. | State what is proved and for whom, identify the proof obstacle and the idea that removes it. Only claim tightness where upper and lower bounds match in access, quantifiers, resource, error convention and a nonempty common regime. |
-| QEC and algorithms | State the failure or resource trade-off at fixed task and target. Distinguish logical performance from a surrogate. | Commit to the matched comparator, scope of the guarantee or benchmark and the condition at which the gain is lost. |
-| Learning and representation | Explain which competing explanations fit the same score or which deployment choice the score leaves unresolved. | Name the intervention, transfer task or resource comparison that separates them. Do not infer transferable representations from an in-domain gain. |
+| Measurement | From the phenomenon to the original readout and the measurements it enabled | Which alternatives give that same signal, and which operation distinguishes them? |
+| Materials | From the observed response to the microscopic model and its refinements | Where do predictions separate, and which observable tests that difference? |
+| Theory | From the physical task to the assumptions behind earlier bounds | Which cases are left undecided, and what construction or obstruction settles them? |
+| QEC or algorithms | From the task and the initial protocol to the best matched comparison | Which resource controls the attainable performance, and when does the advantage hold? |
+| Learning | From the scientific prediction task to the representations and training methods in use | What does a matched score conceal, and what does an intervention or transfer test reveal? |
 
-These openings illustrate possibilities. An anomaly, a compact derivation or a specific disagreement can give readers a reason to care. A longer history can be useful where the sequence of discoveries explains which alternatives remain viable.
-
-Discuss prior work where its contribution matters. Present the closest competing answer fairly and show what the present question adds. If the reader cannot see why the first result matters, consider clarifying the unresolved issue or an unusual dependency at the end of the introduction.
+Identify the result that made each reference necessary. When several papers extend the same idea, keep their contributions and chronology clear. Use the questions to plan the argument and express it naturally in the prose.
 
 ## Abstract and first-pass reading
 
 A useful diagnostic is to compare the title and abstract with the most informative figure or theorem and the conclusion. Would readers infer the same object, answer, evidence type and domain of validity? Published examples offer no universal ranking of editors' preferences.
 
-A short abstract may open with a contested physical outcome, a useful capability, or a theorem under exact assumptions. Include the idea that changes the answer, a decisive result and the consequence at the right scope. Keep quantitative contrasts that determine the meaning. An estimator detail can go when it cannot alter the interpretation. For the [target article](aps-format.md) enforce the actual rules, particularly PRA Letter order and PRL length. Follow [abstract verification](abstract-narrative.md). After compression restore any missing independent component of the central result before adding a broad opening sentence.
+A short abstract may open with a contested physical outcome, a useful capability, or a theorem under exact assumptions. Include the idea that changes the answer, a decisive result and the consequence at the right scope. Keep quantitative contrasts that determine the meaning. An estimator detail can go when it cannot alter the interpretation. Check [abstract completeness](abstract-narrative.md#check-the-delivered-abstract-against-the-paper) in every version. Reserve formal [length checks](abstract-narrative.md#format-and-source-conflicts) for an explicit limit or submission review. After compression restore any missing independent component of the central result before adding a broad opening sentence.
 
 ## Revise a validation-led draft
 
@@ -65,7 +65,7 @@ If adjoining paragraphs seem unrelated, look for a shared object or an implicit 
 
 A Discussion might start from the most informative disagreement or from the interpretation that survives the evidence. Compare that interpretation against the closest earlier answer under matched assumptions. If evidence disagrees, locate the disagreement in the observable, regime, resource model or omitted mechanism. Identify what the data leave equivalent. A discriminating prediction can close the discussion when it follows from the model and is labeled as a prediction. A measured null or impossibility can be the endpoint.
 
-Interleaved Results and Discussion can interpret each finding in place. A compact synthesis in Conclusions may suffice for a Letter. Preserve the author's standing heading preference. Give the ending the strongest supported consequence without extending the claim beyond the evidence.
+Interleaved Results and Discussion can interpret each finding in place. Retain the [three-paragraph minimum and the final research question](branch-writing.md#conclusion) even in a Letter. Make the question arise from a concrete consequence of the finding.
 
 ## Final two-way check
 

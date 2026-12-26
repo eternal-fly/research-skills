@@ -6,6 +6,8 @@ Use the public policy checks of 2026-12-16 for [PRL, PRA, PRB and Applied](paper
 
 ## Article-type matrix
 
+Use these length figures for submission planning and compliance. Allow a modest overrun in a first draft. In all abstracts prioritize a clear, concise account of what the authors did, what they established and why it matters. Avoid automatic cuts to meet a count.
+
 | Target | Length | Materials to distinguish |
 |---|---|---|
 | PRL Letter | Core article: 3,750 APS-equivalent words; up to 2 additional pages of End Matter | End Matter follows the references; submit a separate suitability statement of 100 words |
@@ -28,7 +30,7 @@ The technical abstract is one self-contained paragraph. Keep displayed equations
 
 ## Abstract length and content
 
-Apply the [current abstract guidance](abstract-narrative.md#format-and-source-conflicts). The November 2026 APS guide gives PRL a 600-character limit including spaces. For the other six journals it gives about 5% of the article length and fewer than 500 words. Check the paragraph again for scientific completeness after meeting the relevant limit. [APS Journals Style Guide, II.E](https://res.cloudinary.com/apsphysics/image/upload/APS_Journals_Style_Guide_Authors022326_guzwhx.pdf)
+Use [the abstract guide](abstract-narrative.md#format-and-source-conflicts) for the distinction between drafting and a requested submission check, including the dated limits and source. Never impose those counts on ordinary abstract writing or transfer a Popular Summary limit to a technical abstract.
 
 ## REVTeX: select the correct class options first
 
@@ -90,4 +92,4 @@ Use the [stage-specific checklist](paper-studies/official-b.md) and [journal-spe
 
 1. Supply a truthful [Data Availability Statement](https://journals.aps.org/authors/data-availability-statements) and obtain actual conflict information. Cite shared data and software where required. Source disclosure language from the authors and records. Never assume an absence of conflicts or unrestricted release rights.
 2. Log AI use. The [dedicated APS policy](https://journals.aps.org/authors/appropriate-use-ai-tools) calls for substantive use to be reported under **AI Use Disclosure** after **Conflicts of Interest**, following **Data Availability**. This includes substantive scientific drafting, reasoning, analysis and figure generation. Describe the tool, actual version, task, direction and human checks. Research use also belongs in methods and generated figures need caption information. Light editing alone is exempt from disclosure. The current dedicated policy and the November guide II.J and II.P supersede inconsistent acknowledgment advice. Flag unavailable facts for the author.
-3. Keep every central result convincing in the paper. If using [Supplemental Material](https://journals.aps.org/authors/supplemental-material-instructions), provide the actual files and README.TXT with description, a cited numbered entry for the deposit, and include sources cited there in the main bibliography. Recheck numbering and cross-links in the finished PDF. A supplement cannot rescue an incomplete argument.
+3. Keep every central result convincing in the paper. If using [Supplemental Material](https://journals.aps.org/authors/supplemental-material-instructions), provide the actual files and README.TXT with description, a cited numbered entry for the deposit, and include sources cited there in the main bibliography. Check [supporting citations and issue numbers](prose-conventions.md#citations-in-supporting-material) in both rendered documents. Recheck numbering and cross-links in the finished PDF. A supplement cannot rescue an incomplete argument.

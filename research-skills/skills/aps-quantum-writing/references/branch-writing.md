@@ -8,7 +8,7 @@ Apply [prose punctuation and literature wording](prose-conventions.md) in local 
 
 ## Continue from the background, target, and argument
 
-Start where the manuscript needs work. Preserve a sound structure. A new draft might take shape around the closest unresolved problem, an unexpected observation, a proof or a useful method. For a full paper check the title and abstract against the completed argument.
+Use the author's [Introduction](#introduction) and [Conclusions](#conclusion) structure for a research paper. It governs the finished argument. Draft whichever part the evidence makes clearest first. Allow a modest overrun in the first draft so the reasoning is complete. Reports, faithful translations, proofreading and edits of a single passage retain their requested scope.
 
 ## Show what gives rise to the result
 
@@ -26,28 +26,29 @@ Before outlining, use [conceptual unity](conceptual-unity.md) to select and prio
 
 ## Abstract: develop the physical answer into a continuous argument
 
-In a complete research manuscript give the Introduction and Conclusions visible headings in the target journal's form. For the abstract, read the title, central results and concluding judgment together. After shortening, recover each indispensable finding, its decisive method or comparison, and the condition that makes the finding true from the final paragraph alone.
+Lead the reader to a consequential contrast. What could not be decided before, what did this work establish, and why does that change the interpretation or a practical capability? Give the key idea and result in concise language. Make their significance clear from the science. Apply this to every abstract, including a stand-alone revision. Treat [length](abstract-narrative.md#format-and-source-conflicts) separately.
 
 Apply the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper) and the target journal profile, including when tightening a supplied abstract. Preserve the scope of a request limited to proofreading.
 
-## Introduction: develop the problem fully, rather than expanding the abstract
+## Introduction
 
-Build the introduction around what a reader needs to understand the problem. These considerations can overlap or appear in any order. Keep the background and literature that make the contribution intelligible.
+**Write at least five substantive paragraphs.** This author requirement applies to a new or substantively rewritten Introduction, including a Letter. Follow one line of discovery. A reader arriving from a neighboring field should understand why this particular problem arose and why it can now be answered.
 
-- **Physical stakes.** Identify the relevant system, observable or theoretical relation and the consequence of the difficulty for understanding or capability. Give adjacent readers enough context to follow the argument.
-- **Earlier work.** Explain which approaches already answer part of the question and where their applicability ends. A physical mechanism, assumption, capability or methodological choice can organize the comparison.
-- **Unresolved issue.** Distinguish the present question from the closest results under their actual assumptions. Verify any claim of priority.
-- **Contribution.** Show why the idea, observation or calculation can address the issue. The result may be clear immediately or may need a definition or comparison first.
+### Development of the field
+
+Devote the first **three or four** paragraphs entirely to relevant theoretical or experimental developments. Keep the present study, its findings and the explicit statement of its central question for the paragraphs that follow.
+
+- **Paragraph 1.** Start the first sentence with the actual phenomenon, physical system or scientific capability in the broader field. Explain what it lets physicists understand, measure or control. Introduce the foundational observation or idea and its original source here. Avoid a generic declaration of importance or an opening about our method.
+- **Paragraphs 2 and 3.** Move from that starting point to the developments that changed the explanation, the measurement or the accessible regime. Narrow toward the closest model, experiment or competing account. Explain what each step established and what made the next step possible. Introduce the original work before later refinements. Use a review to locate the primary papers and verify the relevant contributions. Avoid an unsupported claim of priority.
+- **Optional paragraph 4 of development.** Give another essential advance room when a distinct line of theory or experiment needs to meet the first. End the background with what the nearest work actually resolves, under its own conditions. Retain the historical order within each line. A string of names or dates cannot supply this connection.
 
 ### Closing the introduction
 
-When the answer is already intelligible, a short statement of the contribution can anchor the reader. A roadmap helps if it clarifies where a difficult derivation, control or benchmark fits. Describe what the reader will learn there.
+**Paragraph 4 after three development paragraphs, or paragraph 5 after four**, begins from a concrete difficulty in that progress. Identify what the closest results still cannot distinguish, predict or explain, why that distinction matters and the precise problem the paper takes up. The question can be stated in declarative prose. Verify the comparison before describing a gap in the field.
 
-When the answer depends on unfamiliar evidence, the introduction can leave the reader with the precise alternatives, observable or operating condition at stake. Check whether the next section makes the purpose of the first result clear.
+**In the next paragraph**, say how this work answers the problem. Name the central finding and what we did to establish it. Explain why the decisive idea works, then briefly trace how the argument unfolds. The overview can complete that paragraph or continue in further paragraphs. Tell the reader what each major step resolves. Give section numbers only when useful. An unanswered question or a list of section titles is an incomplete ending.
 
-If only broad background precedes the contribution, check whether readers can see what prior work leaves unresolved and why this paper can address it. Return to the materials and relevant sources where needed. Identify genuine gaps outside the manuscript.
-
-Concision removes synonymous repetition, irrelevant history, and self-evaluation; it does not remove the literature and explanation needed to understand the science. Address PRL's short format through an evidence hierarchy and a whole-manuscript space budget, rather than sacrificing the introduction's logical chain first.
+The short route therefore needs at least five paragraphs and the longer route at least six. Use [the examples](writing-examples.md) to see how a change in the observable, model or experimental control can carry this progression. When the literature or result is missing, recover it within scope or flag the precise gap outside the draft. Never supply invented history or an unsupported answer to fill a paragraph.
 
 For short conference or journal manuscripts using a reference's fuller material, retain the original scientific statement and the correct citation without adding extended/expanded-version labels. Follow [short-format prose conventions](prose-conventions.md#short-conference-and-journal-manuscripts); a source's additional detail does not require a version-history sentence in the paper.
 
@@ -57,11 +58,19 @@ If the draft follows the computation log, try the [prose revision pass](argument
 
 Organize the body around the relationships that make the result understandable. A construction may need intuition before technical detail. An anomaly may motivate the very comparison that explains it. Independent findings can answer the same question without a causal connection.
 
-Where a transition is unclear, ask which observation or unresolved issue connects the passages. Explain the significance of an equation, table or figure where the inference depends on it. Keep the central idea, decisive conditions and necessary reasoning in the main text. Supporting material can carry longer derivations and implementation records.
+Where a transition is unclear, ask which observation or unresolved issue connects the passages. Explain the significance of an equation, table or figure where the inference depends on it. Keep the central idea, decisive conditions and necessary reasoning in the main text.
 
 A paragraph may introduce a definition, develop a proof, compare systems or explain a result. A parameter sweep can establish a dependence. Causal language needs a discriminating intervention, control or derivation. A negative result, counterexample or boundary of applicability may be central.
 
 Remove repeated qualifications already established locally. Keep necessary approximations, finite-size conditions, and the fitted nature of results next to those results. For concrete editing actions and examples, see [direct scientific prose](prl-direct-prose.md). When prose sounds templated, awkwardly translated, inflated, or excessively compressed, consult [natural scientific prose and original prompts](natural-prose.md) as needed; preserve language that is already natural.
+
+### Core equations and numerical detail
+
+Keep the core equations that define the physics, expose the mechanism, establish a claim or connect a prediction to the observable. Explain the term, limit or competition responsible for the change. If the data establish a pattern but leave its cause open, explain what the comparison can distinguish.
+
+Collect long numerical series, full parameter grids, intermediate algebra, secondary formulas and routine convergence records by result in a **cited appendix**. Use the appropriate journal equivalent such as PRL End Matter when an ordinary appendix is unavailable. Reserve separate Supplemental Material for suitable supporting content. A new method or proof still needs its essential argument in the paper.
+
+For example, if two lines appear to split, compare their separation with the resolving power of the measurement. Give the physical relation, decisive comparison and uncertainty where that distinction is made. Put the fits, calibration formulas and scan table in the appendix. If changing the fitting window reverses the conclusion, report that sensitivity beside the result.
 
 ### Results and reproducibility
 
@@ -83,27 +92,33 @@ Prefer standard, concrete, readily understandable terminology. When a new mathem
 
 ## Appendices and Supplemental Material: extend the same argument
 
+Check every [supporting citation](prose-conventions.md#citations-in-supporting-material), including those in captions and table notes. Use numbered citations at the claim and keep the bibliographic record in the reference list.
+
 Apply the main text's direct scientific style to appendices, End Matter, Supplemental Material, supplementary captions, and technical notes. Introduce a supporting derivation or check through the result it establishes and its connection to the main text, then develop the definitions, assumptions, steps, and interpretation needed to use it. Preserve traceable equation and section references. An independently readable derivation may restate its own assumptions.
 
 State approximation orders, noise models, finite sizes, sampling units, convergence evidence, proof conditions, and genuine negative results where they affect the inference. Keep those scientific statements and omit inventories of unperformed operations or unsolved extensions, whether related or unrelated. Removed self-defense does not become a supplementary limitations list or an impersonal "remains unresolved" sentence. Internal figure-plan challenges and delivery audit notes do not automatically belong in the scientific prose. Use [direct scientific prose](prl-direct-prose.md#appendices-and-supplemental-material) for the same retain/rewrite/delete decisions across all these locations.
 
 ## Conclusion
 
-Discussion can draw out the physical consequence, connect independent observations, compare an interpretation with earlier work or locate the limits of a method. State what the evidence leaves indistinguishable when it matters. In a report, a justified next decision may help the intended audience.
+**Write at least three substantive paragraphs** when drafting or substantively rewriting the Conclusions, including for a Letter. Use the visible Conclusions heading in a complete manuscript. The Introduction explains why the question arose. The closing argument uses what the reader has learned from the body to resolve it. A separate Discussion or a final Methods passage cannot substitute for this synthesis.
 
 ### Opening the conclusion
 
-Choose the first piece of information the reader needs to understand the answer. A source article or a user-specified format can place the closing argument in Discussion, Outlook or the last passage of Results. Preserve that structure for local edits. For a complete research manuscript use the standing visible Conclusions heading unless directed otherwise. For a report use the requested format. Fold interpretation into that section when a separate Discussion would repeat it. A final Methods paragraph can keep its technical purpose.
+**Paragraph 1.** Give the answer to the central question in physical terms. Name the decisive result, how it was established and the condition that changes its meaning. Explain which interpretation of the phenomenon or capability the evidence now supports. Retain a null result, reversal or bound when it is the answer.
 
-- **Work first** can help when a device, construction or intervention is itself the advance. Explain what it enables, establishes or measures.
-- **Result first** when a relationship, mechanism, or observation is already intelligible. Give it with any condition that changes its meaning, then bring in the evidence that distinguishes it from the nearest alternative. A sentence that starts with “we found” can still lead with a physical result.
-- **Question or criterion first** may help when an operational definition, constraint or particular comparison determines the meaning of the answer.
+**Paragraph 2.** Bring the specific contributions together and say what each adds to the answer. For example, explain what a theory predicts, which feature of an experimental design distinguishes it from an alternative and what the data resolve. Keep proposals, predictions and measurements distinct. A theory-only paper can connect a construction to its consequence or a proof to its limiting case. Give an experiment the same specificity about control, readout and interpretation. Use only the kinds of work actually done.
 
-Choose the order that clarifies what the evidence now lets the reader infer. A control can motivate a reinterpretation, or the result itself can prompt the question of where it holds. If a proof supplies a bound, simulations explore its range and measurements test one setting, attach each to its own claim. Explain what complementary measurements jointly establish.
+Use additional paragraphs when an independent contribution or a difficult implication needs development. Avoid replaying the abstract, the historical introduction or the order of the figures. An effective synthesis explains a connection the reader can appreciate only after seeing the results.
 
-Repeat a number when it defines a capability, resolves a comparison, or marks the edge of a regime. Keep its units, comparator, and relevant conditions close. A qualitative answer can be complete on its own. [Paired reading notes from seven journals](../evidence/paragraph-order-review.md)
+### The last paragraph
 
-A physical consequence, an operational limit or the decisive observation can provide a natural ending. Preserve conditions that change the conclusion. When several explanations fit, state the supported relationship and what remains indistinguishable. Avoid speculative promises and generic inventories of unstudied extensions.
+Show what the finding changes for future understanding, measurement, design or control. Develop a concrete research question or a small set of connected questions that follow from the result. Make their stakes clear. For example, explain which competing predictions a newly accessible measurement could separate, or why a regime where a theory fails could reveal another process. Distinguish a possibility from an achieved capability. Check prior work before calling a question open across the field. Phrase a natural next question as a statement when that reads better.
+
+Read the last paragraph with the system and result removed. If it could close an unrelated paper, replace the generic promise with the specific consequence and the problem it raises. Keep [lists of unfinished tasks](prl-direct-prose.md) out of the manuscript. [Seven journal readings and a worked example](writing-examples.md) illustrate the distinction.
+
+### Check the complete paper
+
+Count the prose paragraphs in the Introduction and Conclusions and reread their sequence. Headings, displays, captions, list items and forced line breaks do not count as prose paragraphs. A run-in heading belongs to the paragraph it opens. Repair a missing step with substance before delivery. Preserve the author's [heading style](microtypography.md#headings-for-a-complete-manuscript). Do not print drafting labels or paragraph counts in the paper. For proofreading, a limited edit or faithful translation, retain the requested scope and flag a larger structural issue separately if useful.
 
 After completing and checking a full manuscript, provide a separate concise substantive assessment following [conceptual unity](conceptual-unity.md). Do not turn that assessment into authorial self-defense inside the paper. First repair structural problems that can be fixed with existing or newly established evidence within scope, then deliver the judgment.
 

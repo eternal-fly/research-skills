@@ -1,8 +1,10 @@
 # User guide
 
-Use the material selectively. Start from the current work and skip irrelevant steps. Editorial suggestions can be set aside without an explanation. The optional [review commands](references/physics-tools.md#optional-review-of-evidence) accept short records. Use `--strict` only for a detailed record check.
+Use the material selectively. Start from the current work and skip irrelevant steps. For full research writing, use the author's [Introduction](references/branch-writing.md#introduction) and [Conclusions](references/branch-writing.md#conclusion) structure. Examples and editorial suggestions leave room for the science. The optional [review commands](references/physics-tools.md#optional-review-of-evidence) accept short records. Use `--strict` only for a detailed record check.
 
 Before drafting a paper, [list all recommended figures and tables by section](references/branch-planning.md#choose-figures-and-tables-by-section) and ask the author to choose. Honor prior choices and delegation. This conversation is separate from the optional technical records.
+
+Write a [clear abstract](references/abstract-narrative.md) before checking submission length. See [a worked example and seven journal readings](references/writing-examples.md). Keep the physics and [core equations](references/branch-writing.md#core-equations-and-numerical-detail) together. Check [supporting citations](references/prose-conventions.md#citations-in-supporting-material) in the rendered files.
 
 For [figures](references/branch-figures.md), look for the [physical observation or operation](references/mechanism-evidence.md) that helps the reader understand the paper's central question. Follow it through a flowchart, data plot or several complementary views as appropriate. Before recommending or drawing a figure, [open a related sample and inspect the image](references/branch-figures.md#inspect-a-sample-figure). Optional tables offer ideas [by physical quantity](references/observable-views.md) or [by field](references/figures-by-field.md), with links to examples.
 

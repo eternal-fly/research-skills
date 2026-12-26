@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0 (2026-12-26)
+
+- Require a literature-led Introduction of at least five paragraphs and a Conclusions section of at least three paragraphs. Develop the implications and a concrete research question from the result.
+- Separate abstract writing and early drafts from submission length checks. Add readings across seven journals and a worked example.
+- Keep core equations and their physical interpretation in the body. Collect numerical and algebraic detail in a linked appendix and check supporting citations against the reference list.
+
 ## 2.0.1 (2026-12-22)
 
 - Fit visible single-column artwork to both text edges. Align stacked frames and preserve thin strokes. Allow small optical shifts of y-axis titles while keeping them separate from the tick numbers of every same-width figure.

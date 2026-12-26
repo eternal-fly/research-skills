@@ -8,7 +8,7 @@ For artwork, [choose the explanatory observation](branch-figures.md#choose-by-th
 
 For a full draft or a structural revision, decide which findings belong together before imposing an outline. A useful test is whether the same evidence also supports a simpler explanation. Keep genuinely independent contributions separate if the link is only topical. Plan a location and a real cross-reference for detailed numerical records using [results and reproducibility](branch-writing.md#results-and-reproducibility). Check that removing the supporting pages leaves the main evidence, assumptions and limitations intelligible.
 
-Follow the author's standing choice of visible Introduction and Conclusions headings for a complete research manuscript. Let the evidence guide the intervening divisions and their descriptive headings. See the [journal heading table](microtypography.md#headings-for-a-complete-manuscript) and check the rendered manuscript.
+For a research manuscript, plan the [Introduction](branch-writing.md#introduction) and [Conclusions](branch-writing.md#conclusion) before dividing the middle. Reserve three or four opening paragraphs for the relevant line of discovery and put the paper's question in the next one. Leave room for the answer, its rationale and a short guide to the work. Identify what the ending can now explain beyond the abstract. Use the [journal heading table](microtypography.md#headings-for-a-complete-manuscript). A Letter can use shorter paragraphs while retaining the same progression.
 
 Additional references cover [writing](branch-writing.md), [figures](branch-figures.md) and [manuscript format](branch-format.md).
 
@@ -31,7 +31,7 @@ After selection, develop the approved views and prose together. Carry out the [c
 
 ## Complete-manuscript tasks: continue from the available materials
 
-Build on the available manuscript, model, data, figures and literature. Keep sound choices. The most useful point of entry might be a result, a proof, a puzzling comparison or a gap in the draft. An outline, working title or sketch of the figures can evolve alongside the argument. Revisit the title and abstract in light of the completed results.
+Build on the available manuscript, model, data, figures and literature. Keep sound choices. The most useful point of entry might be a result, a proof, a puzzling comparison or a gap in the draft. An outline, working title or sketch of the figures can evolve alongside the argument. Revisit the title and abstract in light of the completed results. The first draft may run modestly over the target. Treat length as a planning estimate. Protect the development of the question, the explanation of the physics and the significance of the answer. Apply [submission checks](aps-format.md#abstract-length-and-content) at the appropriate stage.
 
 For substantive work, check [novelty and conceptual unity](conceptual-unity.md) before settling on an outline. Identify what each major result contributes to the central question. Test what removing it costs in understanding or evidence, whether the study would survive splitting and whether the closest work already supplies the answer. Distinguish necessary dependencies from complementary evidence. Readers may benefit from seeing a result before its derivation. Check the derivation in its actual logical order.
 
